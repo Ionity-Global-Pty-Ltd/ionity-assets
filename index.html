@@ -1,15 +1,31 @@
 <!doctype html>
-<html lang="en">
+<!--
+========================================================================================
+AEDI - IONITY GLOBAL (PTY) LTD - OFFICIAL PUBLIC DIGITAL ASSET DIRECTORY
+Author: Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd | AEDI | Policy 986 AED
+(c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd - All Rights Reserved - TM2
+Web: https://www.ionity.today | Ref: https://www.ionity.co.za
+========================================================================================
+-->
+<html lang="en" data-theme="dark">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ionity Assets | Official Digital Asset Directory</title>
-    <meta name="description" content="Search, preview, copy, and download official Ionity Global brand assets, media, documents, and machine-readable metadata.">
-    <meta name="keywords" content="Ionity Global assets, Ionity logo, brand assets, media kit, official assets, AI asset catalog">
+    <title>Ionity Assets | Official Public Digital Asset Directory</title>
+    <meta name="description" content="Search, preview, inspect, copy, and download official Ionity Global (Pty) Ltd &amp; AEDI brand logos, icons, animated stickers, 4K wallpapers, digital business cards, media, and machine-readable metadata.">
+    <meta name="keywords" content="Ionity Global assets, Ionity logo, AEDI brand assets, media kit, digital asset directory, official assets, AI asset catalog, Policy 986 AED">
     <meta name="robots" content="index, follow">
-    <meta name="theme-color" content="#101820">
+    <meta name="theme-color" content="#0b0d12">
     <link rel="canonical" href="https://ionity-global-pty-ltd.github.io/ionity-assets/">
     <link rel="icon" href="ionity_logo.ico">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Ionity Assets | Official Digital Asset Directory">
+    <meta property="og:description" content="5,300+ indexed official Ionity Global &amp; AEDI logos, stickers, 4K wallpapers, digital cards, audio, video, and design tokens.">
+    <meta property="og:url" content="https://ionity-global-pty-ltd.github.io/ionity-assets/">
+    <meta property="og:image" content="https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity_Banner.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
     <link rel="alternate" type="application/json" title="Ionity Assets catalog" href="assets.json">
     <script type="application/ld+json">
@@ -17,102 +33,353 @@
         "@context": "https://schema.org",
         "@type": "DataCatalog",
         "name": "Ionity Assets",
-        "description": "Official public digital asset catalog for Ionity Global (Pty) Ltd.",
+        "description": "Official public digital asset directory for Ionity Global (Pty) Ltd / AEDI.",
         "url": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
         "sameAs": "https://github.com/Ionity-Global-Pty-Ltd/ionity-assets",
-        "provider": { "@type": "Organization", "name": "Ionity Global (Pty) Ltd", "url": "https://www.ionity.today" },
-        "dataset": { "@type": "Dataset", "name": "Ionity public digital assets", "distribution": { "@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json" } }
+        "provider": {
+          "@type": "Organization",
+          "name": "Ionity Global (Pty) Ltd",
+          "url": "https://www.ionity.today"
+        },
+        "dataset": {
+          "@type": "Dataset",
+          "name": "Ionity Global public digital assets",
+          "distribution": {
+            "@type": "DataDownload",
+            "encodingFormat": "application/json",
+            "contentUrl": "https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json"
+          }
+        }
       }
     </script>
     <script src="app.js" type="module"></script>
   </head>
   <body>
+    <div class="brand-accent-bar" aria-hidden="true"></div>
+
     <header class="masthead">
       <a class="brand" href="./" aria-label="Ionity Assets home">
         <img src="Ionity_Global_Pty_LTD_Transparrent_optimized_1000.png" alt="Ionity Global">
-        <span>Asset Directory</span>
+        <span class="brand-badge">Assets Index</span>
       </a>
-      <nav aria-label="Repository links">
-        <a href="assets.json">JSON catalog</a>
-        <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki">Documentation</a>
-        <a class="github-link" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-assets">GitHub <span aria-hidden="true">↗</span></a>
+      <nav aria-label="Primary navigation">
+        <a href="#collections">Collections</a>
+        <a href="#catalog">Catalog</a>
+        <a href="card/">Digital Cards</a>
+        <a href="wiki/Home.html">Docs</a>
+        <a href="assets.json">JSON</a>
+        <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+        </button>
+        <a class="github-link" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-assets" target="_blank" rel="noreferrer">
+          <span>GitHub</span>
+          <span aria-hidden="true">↗</span>
+        </a>
       </nav>
     </header>
 
     <main>
-      <section class="intro" aria-labelledby="page-title">
-        <div class="intro-copy">
-          <p class="eyebrow">Official public registry</p>
-          <h1 id="page-title">Ionity Assets</h1>
-          <p class="lede">A direct, searchable index of official Ionity Global media. Find the file, inspect its details, then copy the raw URL or download it.</p>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-grid-bg" aria-hidden="true"></div>
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow">
+              <span class="pulse-dot" aria-hidden="true"></span>
+              Ionity Global (Pty) Ltd · Policy 986 AED · Public Index
+            </p>
+            <h1 id="page-title">Ionity Assets</h1>
+            <p class="lede">
+              The complete, searchable public registry of official Ionity Global &amp; AEDI media — logos, vector marks,
+              animated stickers, 4K wallpapers, web &amp; social kits, digital business cards, portfolios, audio, video, and design tokens.
+            </p>
+            <div class="quick-jumps" id="quick-jumps" aria-label="Quick filters">
+              <button type="button" class="jump-pill" data-col="brand">Brand Logos</button>
+              <button type="button" class="jump-pill" data-col="business-pack">Business Pack</button>
+              <button type="button" class="jump-pill" data-col="Ionity GIF">Animated Stickers</button>
+              <button type="button" class="jump-pill" data-col="4k Walls">4K Wallpapers</button>
+              <button type="button" class="jump-pill" data-fmt="pdf">Portfolios &amp; PDFs</button>
+              <a class="jump-pill jump-pill--accent" href="card/">Live Digital Cards ↗</a>
+            </div>
+          </div>
+
+          <dl class="stats-panel" aria-label="Catalog statistics">
+            <div class="stat-tile">
+              <dt id="stat-assets">—</dt>
+              <dd>Indexed Files</dd>
+            </div>
+            <div class="stat-tile">
+              <dt id="stat-collections">—</dt>
+              <dd>Collections</dd>
+            </div>
+            <div class="stat-tile">
+              <dt id="stat-formats">—</dt>
+              <dd>File Formats</dd>
+            </div>
+            <div class="stat-tile">
+              <dt id="stat-size">—</dt>
+              <dd>Total Archive</dd>
+            </div>
+          </dl>
         </div>
-        <dl class="catalog-stats" aria-label="Catalog statistics">
-          <div><dt id="asset-count">—</dt><dd>indexed files</dd></div>
-          <div><dt id="format-count">—</dt><dd>file formats</dd></div>
-          <div><dt>Public</dt><dd>access level</dd></div>
-        </dl>
       </section>
 
-      <section class="catalog" aria-labelledby="catalog-title">
-        <div class="catalog-heading">
+      <section class="collections-section container" id="collections" aria-labelledby="collections-title">
+        <div class="section-head">
           <div>
-            <p class="eyebrow">Browse the repository</p>
-            <h2 id="catalog-title">Asset catalog</h2>
+            <p class="eyebrow">Browse by folder</p>
+            <h2 id="collections-title">Collections</h2>
           </div>
-          <p id="result-count" aria-live="polite">Loading assets…</p>
+          <button type="button" class="ghost-btn" id="toggle-collections" aria-expanded="true">Collapse</button>
+        </div>
+        <div class="collections-grid" id="collections-grid"></div>
+      </section>
+
+      <section class="catalog-section container" id="catalog" aria-labelledby="catalog-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Full searchable index</p>
+            <h2 id="catalog-title">Asset Directory</h2>
+          </div>
+          <p class="result-meta" id="result-count" aria-live="polite">Loading catalog…</p>
         </div>
 
-        <div class="toolbar">
-          <label class="search-field">
-            <span class="sr-only">Search assets</span>
-            <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
-            <input id="search" type="search" placeholder="Search filenames, paths, formats…" autocomplete="off">
-            <kbd>/</kbd>
-          </label>
-          <div class="filters" id="filters" aria-label="Filter by asset type"></div>
+        <div class="toolbar" role="region" aria-label="Search and filter controls">
+          <div class="toolbar-primary">
+            <label class="search-field">
+              <span class="sr-only">Search assets</span>
+              <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
+              <input id="search" type="search" placeholder="Search assets by name, path, or format…" autocomplete="off" spellcheck="false">
+              <button type="button" id="clear-search" class="clear-search" hidden aria-label="Clear search">×</button>
+              <kbd title="Press / to focus search">/</kbd>
+            </label>
+
+            <div class="toolbar-controls">
+              <label class="select-wrap" title="Filter by collection">
+                <span class="sr-only">Collection</span>
+                <select id="collection-select">
+                  <option value="all">All collections</option>
+                </select>
+              </label>
+
+              <label class="select-wrap" title="Filter by format">
+                <span class="sr-only">Format</span>
+                <select id="format-select">
+                  <option value="all">All formats</option>
+                </select>
+              </label>
+
+              <label class="select-wrap" title="Sort assets">
+                <span class="sr-only">Sort order</span>
+                <select id="sort-select">
+                  <option value="featured">Sort: Featured first</option>
+                  <option value="name-asc">Sort: Name A → Z</option>
+                  <option value="name-desc">Sort: Name Z → A</option>
+                  <option value="size-desc">Sort: Largest first</option>
+                  <option value="size-asc">Sort: Smallest first</option>
+                  <option value="format">Sort: Format</option>
+                </select>
+              </label>
+
+              <div class="segmented" role="group" aria-label="Preview backdrop">
+                <button type="button" data-bg="checker" class="active" title="Checkerboard preview background">Grid</button>
+                <button type="button" data-bg="dark" title="Dark preview background">Dark</button>
+                <button type="button" data-bg="light" title="Light preview background">Light</button>
+              </div>
+
+              <div class="segmented" role="group" aria-label="View layout">
+                <button type="button" data-view="grid" class="active" title="Card grid view" aria-label="Grid view">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"></rect><rect x="14" y="3" width="7" height="7" rx="1"></rect><rect x="3" y="14" width="7" height="7" rx="1"></rect><rect x="14" y="14" width="7" height="7" rx="1"></rect></svg>
+                </button>
+                <button type="button" data-view="table" title="Compact index table view" aria-label="Table view">
+                  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <div class="toolbar-secondary">
+            <div class="filters" id="filters" role="tablist" aria-label="Filter by asset category"></div>
+            <div class="active-chips" id="active-chips" hidden></div>
+          </div>
         </div>
 
-        <div class="asset-grid" id="asset-grid" aria-busy="true"></div>
+        <div class="asset-grid" id="asset-grid" data-preview-bg="checker" aria-busy="true"></div>
+
+        <div class="asset-table-wrap" id="asset-table-wrap" hidden>
+          <table class="asset-table">
+            <thead>
+              <tr>
+                <th>Asset</th>
+                <th>Collection</th>
+                <th>Category</th>
+                <th>Format</th>
+                <th class="num">Size</th>
+                <th class="num">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="asset-tbody"></tbody>
+          </table>
+        </div>
+
         <div class="empty-state" id="empty-state" hidden>
           <strong>No matching assets</strong>
-          <span>Try a shorter filename, format, or category.</span>
+          <span>Try broadening your keywords, switching collections, or clearing active filters.</span>
+          <button type="button" class="primary-btn" id="reset-filters-btn">Reset all filters</button>
         </div>
-        <button class="load-more" id="load-more" type="button" hidden>Show more assets</button>
+
+        <div class="pagination-bar" id="pagination-bar" hidden>
+          <p class="pagination-meta" id="pagination-meta"></p>
+          <div class="pagination-actions">
+            <button class="primary-btn" id="load-more" type="button">Show more assets</button>
+            <button class="ghost-btn" id="load-more-big" type="button">+240 more</button>
+          </div>
+        </div>
       </section>
 
       <section class="machine-access" aria-labelledby="machine-title">
-        <div>
-          <p class="eyebrow">For agents and integrations</p>
-          <h2 id="machine-title">Machine-readable by design</h2>
-          <p>Every record includes a stable repository path, category, format, byte size, raw URL, and GitHub source URL.</p>
-        </div>
-        <div class="machine-links">
-          <a href="assets.json"><span>Catalog</span><strong>assets.json</strong></a>
-          <a href="assets.schema.json"><span>JSON Schema</span><strong>assets.schema.json</strong></a>
-          <a href="llms.txt"><span>AI guidance</span><strong>llms.txt</strong></a>
+        <div class="container machine-inner">
+          <div>
+            <p class="eyebrow">For developers, pipelines &amp; AI agents</p>
+            <h2 id="machine-title">Machine-Readable by Design</h2>
+            <p class="machine-copy">
+              Every file in this public repository is indexed with its stable path, collection, category, format, byte size,
+              GitHub Pages URL, direct raw URL (and Git LFS media endpoint when applicable), and repository source link.
+            </p>
+          </div>
+          <div class="machine-links">
+            <a href="assets.json">
+              <span>Full JSON Index</span>
+              <strong>assets.json</strong>
+              <small id="catalog-updated">Machine catalog</small>
+            </a>
+            <a href="assets.schema.json">
+              <span>JSON Schema 2020-12</span>
+              <strong>assets.schema.json</strong>
+              <small>Contract spec</small>
+            </a>
+            <a href="llms.txt">
+              <span>AI Discovery Guide</span>
+              <strong>llms.txt</strong>
+              <small>Agent entry point</small>
+            </a>
+            <a href="wiki/Home.html">
+              <span>Documentation</span>
+              <strong>wiki/Home.html</strong>
+              <small>Brand &amp; Policy 986 AED</small>
+            </a>
+            <a href="card/">
+              <span>Interactive Cards</span>
+              <strong>card/</strong>
+              <small>Team digital vCards</small>
+            </a>
+            <a href="sitemap.xml">
+              <span>Search Indexing</span>
+              <strong>sitemap.xml</strong>
+              <small>XML sitemap</small>
+            </a>
+          </div>
         </div>
       </section>
     </main>
 
     <footer>
-      <span>Ionity Global (Pty) Ltd · Building Tomorrow, Today.</span>
-      <span>Assets remain subject to the repository's licensing and usage notices.</span>
+      <div class="container footer-inner">
+        <div>
+          <strong>Ionity Global (Pty) Ltd · AEDI</strong> · Building Tomorrow, Today. ·
+          <a href="https://www.ionity.today" target="_blank" rel="noreferrer">ionity.today</a> ·
+          <a href="https://www.ionity.co.za" target="_blank" rel="noreferrer">ionity.co.za</a>
+        </div>
+        <div class="footer-legal">
+          © 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM2 · Governed by
+          <a href="wiki/Brand-and-Licensing.html">Policy 986 AED</a> · Not affiliated with ionity.com.
+        </div>
+      </div>
     </footer>
+
+    <!-- Asset Inspector Lightbox Modal -->
+    <dialog class="inspector-modal" id="inspector-modal" aria-labelledby="modal-title">
+      <div class="modal-shell">
+        <header class="modal-header">
+          <div class="modal-title-group">
+            <span class="modal-badge" id="modal-format"></span>
+            <h3 id="modal-title"></h3>
+          </div>
+          <div class="modal-nav-actions">
+            <button type="button" class="icon-btn" id="modal-prev" title="Previous asset (←)" aria-label="Previous asset">←</button>
+            <button type="button" class="icon-btn" id="modal-next" title="Next asset (→)" aria-label="Next asset">→</button>
+            <button type="button" class="icon-btn" id="modal-close" title="Close (Esc)" aria-label="Close inspector">×</button>
+          </div>
+        </header>
+
+        <div class="modal-body">
+          <div class="modal-stage-wrap">
+            <div class="modal-stage" id="modal-stage" data-preview-bg="checker"></div>
+            <div class="stage-controls">
+              <span class="stage-dims" id="modal-dims"></span>
+              <div class="segmented" id="modal-bg-switch" role="group" aria-label="Modal preview background">
+                <button type="button" data-bg="checker" class="active">Checker</button>
+                <button type="button" data-bg="dark">Dark</button>
+                <button type="button" data-bg="light">Light</button>
+                <button type="button" data-bg="navy">Ionity Navy</button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="modal-meta">
+            <dl class="meta-list">
+              <div><dt>Path</dt><dd class="mono" id="modal-path"></dd></div>
+              <div><dt>Collection</dt><dd id="modal-collection"></dd></div>
+              <div><dt>Category</dt><dd id="modal-category"></dd></div>
+              <div><dt>File Size</dt><dd id="modal-size"></dd></div>
+            </dl>
+
+            <div class="copy-group">
+              <p class="copy-label">Quick Copy</p>
+              <div class="copy-grid">
+                <button type="button" class="copy-chip" data-copy="raw">Copy Raw URL</button>
+                <button type="button" class="copy-chip" data-copy="pages">Copy Pages URL</button>
+                <button type="button" class="copy-chip" data-copy="md">Copy Markdown</button>
+                <button type="button" class="copy-chip" data-copy="html">Copy HTML</button>
+              </div>
+            </div>
+
+            <div class="modal-primary-actions">
+              <a class="primary-btn" id="modal-download" download>Download File</a>
+              <a class="ghost-btn" id="modal-open-raw" target="_blank" rel="noreferrer">Open Direct ↗</a>
+              <a class="ghost-btn" id="modal-github" target="_blank" rel="noreferrer">View on GitHub ↗</a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
     <template id="asset-template">
       <article class="asset-card">
-        <a class="preview" target="_blank" rel="noreferrer">
-          <img alt="" loading="lazy">
-          <span class="file-symbol" aria-hidden="true"></span>
+        <button class="preview" type="button" aria-label="Inspect asset">
+          <img alt="" loading="lazy" decoding="async" hidden>
+          <div class="preview-placeholder" hidden>
+            <span class="placeholder-icon"></span>
+            <span class="placeholder-label"></span>
+            <span class="placeholder-sub"></span>
+          </div>
           <span class="format-badge"></span>
-        </a>
+          <span class="lfs-badge" hidden>LFS</span>
+        </button>
         <div class="asset-info">
-          <div class="asset-title-row"><h3></h3><span class="size"></span></div>
+          <div class="asset-title-row">
+            <h3 class="asset-name"></h3>
+            <span class="size"></span>
+          </div>
           <p class="path"></p>
           <div class="asset-actions">
-            <button class="copy-button" type="button">Copy raw URL</button>
-            <a class="download-link" download>Download</a>
-            <a class="source-link" target="_blank" rel="noreferrer" aria-label="View source on GitHub">↗</a>
+            <button class="inspect-btn" type="button">Inspect</button>
+            <button class="copy-button" type="button">Copy URL</button>
+            <a class="download-link" download title="Download file" aria-label="Download file">↓</a>
+            <a class="source-link" target="_blank" rel="noreferrer" title="View source on GitHub" aria-label="View source on GitHub">↗</a>
           </div>
         </div>
       </article>

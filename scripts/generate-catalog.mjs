@@ -1,17 +1,25 @@
 import { execFileSync } from 'node:child_process'
-import { statSync, writeFileSync } from 'node:fs'
+import { existsSync, statSync, writeFileSync } from 'node:fs'
 import { extname } from 'node:path'
 
 const repo = 'Ionity-Global-Pty-Ltd/ionity-assets'
 const branch = 'main'
+const homepage = 'https://ionity-global-pty-ltd.github.io/ionity-assets/'
+
 const excluded = new Set([
   '.nojekyll',
   '.gitattributes',
+  '.gitignore',
   'LICENSE',
   'README.md',
   'assets.json',
   'assets.schema.json',
+  'data/assets.json',
+  'data/assets-schema.json',
+  'data/package-lock.json',
+  'package-lock.json',
   'index.html',
+  'CATALOG.html',
   'llms.txt',
   'robots.txt',
   'sitemap.xml',
@@ -21,63 +29,121 @@ const excluded = new Set([
 ])
 
 const categories = {
-  image: new Set(['.gif', '.ico', '.jpeg', '.jpg', '.png', '.svg', '.webp']),
+  image: new Set(['.avif', '.gif', '.ico', '.jpeg', '.jpg', '.png', '.svg', '.webp']),
   video: new Set(['.mp4', '.mov', '.webm']),
   audio: new Set(['.mp3', '.wav', '.ogg', '.m4a']),
-  document: new Set(['.pdf', '.doc', '.docx']),
-  metadata: new Set(['.json', '.yml', '.yaml', '.txt', '.b64']),
-  code: new Set(['.css', '.html', '.js', '.ps1', '.ts']),
-  archive: new Set(['.zip', '.tar', '.gz']),
+  document: new Set(['.pdf', '.doc', '.docx', '.md', '.vcf']),
+  metadata: new Set(['.json', '.yml', '.yaml', '.txt', '.b64', '.xml', '.webmanifest', '.cff', '.gpl']),
+  code: new Set(['.css', '.scss', '.html', '.js', '.mjs', '.ts', '.ps1', '.py', '.sh', '.cmd']),
+  archive: new Set(['.zip', '.tar', '.gz', '.7z', '.wastickers']),
 }
 
-function categoryFor(path) {
-  const extension = extname(path).toLowerCase()
+function categoryFor(filePath) {
+  const extension = extname(filePath).toLowerCase()
   return Object.entries(categories).find(([, extensions]) => extensions.has(extension))?.[0] ?? 'other'
 }
 
-function encodePath(path) {
-  return path.split('/').map(encodeURIComponent).join('/')
+function encodePath(filePath) {
+  return filePath.split('/').map(encodeURIComponent).join('/')
 }
 
-const paths = execFileSync('git', ['ls-files'], { encoding: 'utf8' })
-  .split(/\r?\n/)
+function collectionFor(filePath) {
+  const slashIndex = filePath.indexOf('/')
+  return slashIndex === -1 ? 'root' : filePath.slice(0, slashIndex)
+}
+
+function getLfsFiles() {
+  try {
+    const out = execFileSync('git', ['lfs', 'ls-files', '-n'], { encoding: 'utf8' })
+    return new Set(out.split(/\r?\n/).map((line) => line.trim()).filter(Boolean))
+  } catch {
+    return new Set()
+  }
+}
+
+const lfsFiles = getLfsFiles()
+
+const paths = execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z'], {
+  encoding: 'utf8',
+  maxBuffer: 32 * 1024 * 1024,
+})
+  .split('\0')
   .filter(Boolean)
-  .filter((path) => !excluded.has(path))
+  .filter((filePath) => !excluded.has(filePath))
+  .filter((filePath) => existsSync(filePath))
+  .sort((a, b) => a.localeCompare(b))
 
-const assets = paths.map((path) => {
-  const encodedPath = encodePath(path)
-  const extension = extname(path).slice(1).toLowerCase() || 'file'
-  const name = path.split('/').at(-1)
+let totalBytes = 0
+const counts = {}
+const collections = {}
+const formats = {}
 
-  return {
-    id: path.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
+const assets = paths.map((filePath) => {
+  const encodedPath = encodePath(filePath)
+  const extension = extname(filePath).slice(1).toLowerCase() || 'file'
+  const name = filePath.split('/').at(-1)
+  const category = categoryFor(filePath)
+  const collection = collectionFor(filePath)
+  const bytes = statSync(filePath).size
+  const isLfs = lfsFiles.has(filePath)
+
+  totalBytes += bytes
+  counts[category] = (counts[category] ?? 0) + 1
+  formats[extension] = (formats[extension] ?? 0) + 1
+  if (!collections[collection]) collections[collection] = { count: 0, bytes: 0 }
+  collections[collection].count += 1
+  collections[collection].bytes += bytes
+
+  const record = {
+    id: filePath.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, ''),
     name,
-    path,
-    category: categoryFor(path),
+    path: filePath,
+    collection,
+    category,
     format: extension,
-    bytes: statSync(path).size,
-    raw_url: `https://raw.githubusercontent.com/${repo}/${branch}/${encodedPath}`,
+    bytes,
+    raw_url: isLfs
+      ? `https://media.githubusercontent.com/media/${repo}/${branch}/${encodedPath}`
+      : `https://raw.githubusercontent.com/${repo}/${branch}/${encodedPath}`,
+    pages_url: `${homepage}${encodedPath}`,
     github_url: `https://github.com/${repo}/blob/${branch}/${encodedPath}`,
   }
+
+  if (isLfs) record.lfs = true
+  return record
 })
 
-const counts = Object.fromEntries(
-  [...new Set(assets.map(({ category }) => category))]
-    .sort()
-    .map((category) => [category, assets.filter((asset) => asset.category === category).length]),
+const sortedCounts = Object.fromEntries(Object.entries(counts).sort(([a], [b]) => a.localeCompare(b)))
+const sortedCollections = Object.fromEntries(
+  Object.entries(collections).sort(([, a], [, b]) => b.count - a.count),
+)
+const sortedFormats = Object.fromEntries(
+  Object.entries(formats).sort(([, a], [, b]) => b - a),
 )
 
-const catalog = {
-  schema: 'https://ionity-global-pty-ltd.github.io/ionity-assets/assets.schema.json',
+const header = {
+  schema: `${homepage}assets.schema.json`,
   name: 'Ionity Assets',
   description: 'Official public digital asset catalog for Ionity Global (Pty) Ltd.',
   repository: `https://github.com/${repo}`,
-  homepage: `https://ionity-global-pty-ltd.github.io/ionity-assets/`,
+  homepage,
   generated_at: new Date().toISOString(),
   asset_count: assets.length,
-  counts,
-  assets,
+  total_bytes: totalBytes,
+  counts: sortedCounts,
+  collections: sortedCollections,
+  formats: sortedFormats,
 }
 
-writeFileSync('assets.json', `${JSON.stringify(catalog, null, 2)}\n`)
-console.log(`Generated assets.json with ${assets.length} assets.`)
+const headerJson = JSON.stringify(header, null, 2).slice(0, -2)
+const assetLines = assets.map((asset) => `    ${JSON.stringify(asset)}`).join(',\n')
+const output = `${headerJson},\n  "assets": [\n${assetLines}\n  ]\n}\n`
+
+writeFileSync('assets.json', output)
+if (existsSync('data')) {
+  writeFileSync('data/assets.json', output)
+}
+
+console.log(
+  `Generated assets.json with ${assets.length.toLocaleString()} assets (${(totalBytes / (1024 ** 3)).toFixed(2)} GB) across ${Object.keys(sortedCollections).length} collections.`,
+)

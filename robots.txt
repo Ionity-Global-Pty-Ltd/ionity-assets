@@ -1,4 +1,4 @@
-# Ionity Global — official asset repository · Policy 986 AED
+# Ionity Global (Pty) Ltd — official asset repository · Policy 986 AED
 User-agent: *
 Allow: /
 
@@ -14,4 +14,4 @@ Allow: /
 User-agent: CCBot
 Allow: /
 
-Sitemap: https://ionity-global.github.io/ASSETS-IONITY-2026-/sitemap.xml
+Sitemap: https://ionity-global-pty-ltd.github.io/ionity-assets/sitemap.xml
