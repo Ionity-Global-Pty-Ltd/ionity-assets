@@ -1,55 +1,239 @@
 <!doctype html>
 <!--
 ========================================================================================
-AEDI - IONITY GLOBAL (PTY) LTD - OFFICIAL PUBLIC DIGITAL ASSET DIRECTORY
+AEDI - IONITY GLOBAL (PTY) LTD - OFFICIAL PUBLIC DIGITAL ASSET, METADATA & LICENSE HUB
 Author: Johan Wilhelm van Antwerp | Ionity Global (Pty) Ltd | AEDI | Policy 986 AED
 (c) 2018-2026 Antwerp Designs | Ionity Global (Pty) Ltd - All Rights Reserved - TM2
 Web: https://www.ionity.today | Ref: https://www.ionity.co.za
 ========================================================================================
 -->
-<html lang="en" data-theme="dark">
+<html lang="en-ZA" data-theme="dark">
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ionity Assets | Official Public Digital Asset Directory</title>
-    <meta name="description" content="Search, preview, inspect, copy, and download official Ionity Global (Pty) Ltd &amp; AEDI brand logos, icons, animated stickers, 4K wallpapers, digital business cards, media, and machine-readable metadata.">
-    <meta name="keywords" content="Ionity Global assets, Ionity logo, AEDI brand assets, media kit, digital asset directory, official assets, AI asset catalog, Policy 986 AED">
-    <meta name="robots" content="index, follow">
+    <title>Ionity Global (Pty) Ltd — Official Digital Asset, Brand, Metadata &amp; License Directory</title>
+    <meta name="description" content="Official public digital asset, brand kit, license, CSS theme, metadata, and repository ecosystem directory for Ionity Global (Pty) Ltd / AEDI (Centurion, South Africa). Search, preview, inspect, and download 5,900+ verified assets governed by Policy 986 AED.">
+    <meta name="keywords" content="Ionity Global, Ionity Global Pty Ltd, Ionity Today, Ionity Co Za, AEDI, Antwerp Ecosystems Designs Ionity, Johan Wilhelm van Antwerp, Ionity logo, Ionity brand assets, digital asset directory, Policy 986 AED, License AED 900, Edge AI, AIoT, South Africa, FANZi by Ionity, ProGramerly, MojaMind">
+    <meta name="author" content="Johan Wilhelm van Antwerp — Ionity Global (Pty) Ltd">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
     <meta name="theme-color" content="#0b0d12">
+    <meta name="geo.region" content="ZA-GP">
+    <meta name="geo.placename" content="Centurion, Pretoria, Gauteng, South Africa">
+    <meta name="geo.position" content="-25.8603;28.1894">
+    <meta name="ICBM" content="-25.8603, 28.1894">
     <link rel="canonical" href="https://ionity-global-pty-ltd.github.io/ionity-assets/">
     <link rel="icon" href="ionity_logo.ico">
+    <link rel="apple-touch-icon" href="derivatives/pwa/ionity-global-logo-transparent/icon-192.png">
+    <link rel="manifest" href="site.webmanifest">
+    <link rel="author" href="humans.txt">
+    <link rel="alternate" type="application/json" title="Ionity Assets JSON Catalog" href="assets.json">
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml">
+
+    <!-- Open Graph -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Ionity Assets | Official Digital Asset Directory">
-    <meta property="og:description" content="5,300+ indexed official Ionity Global &amp; AEDI logos, stickers, 4K wallpapers, digital cards, audio, video, and design tokens.">
+    <meta property="og:site_name" content="Ionity Global (Pty) Ltd — Official Assets">
+    <meta property="og:locale" content="en_ZA">
+    <meta property="og:title" content="Ionity Global (Pty) Ltd — Official Digital Asset, Brand &amp; Ecosystem Directory">
+    <meta property="og:description" content="5,900+ deduplicated Ionity Global &amp; AEDI brand logos, vector marks, animated stickers, 4K wallpapers, digital business cards, CSS themes, consolidated licenses, and metadata from 35+ public repositories.">
     <meta property="og:url" content="https://ionity-global-pty-ltd.github.io/ionity-assets/">
     <meta property="og:image" content="https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity_Banner.png">
+    <meta property="og:image:alt" content="Ionity Global (Pty) Ltd — Building Tomorrow, Today. Official Digital Asset Directory">
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@JohanAntwerp">
+    <meta name="twitter:creator" content="@JohanAntwerp">
+    <meta name="twitter:title" content="Ionity Global — Official Digital Asset, Metadata &amp; License Directory">
+    <meta name="twitter:description" content="Search, preview, and download 5,900+ official Ionity Global (Pty) Ltd &amp; AEDI brand assets, licenses, metadata, themes, and product media.">
+    <meta name="twitter:image" content="https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity_Banner.png">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Syne:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
-    <link rel="alternate" type="application/json" title="Ionity Assets catalog" href="assets.json">
+
+    <!-- Rich Schema.org @graph for Google Brand Authority, Sitelinks Search & Disambiguation -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "DataCatalog",
-        "name": "Ionity Assets",
-        "description": "Official public digital asset directory for Ionity Global (Pty) Ltd / AEDI.",
-        "url": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
-        "sameAs": "https://github.com/Ionity-Global-Pty-Ltd/ionity-assets",
-        "provider": {
-          "@type": "Organization",
-          "name": "Ionity Global (Pty) Ltd",
-          "url": "https://www.ionity.today"
-        },
-        "dataset": {
-          "@type": "Dataset",
-          "name": "Ionity Global public digital assets",
-          "distribution": {
-            "@type": "DataDownload",
-            "encodingFormat": "application/json",
-            "contentUrl": "https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json"
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://www.ionity.today/#organization",
+            "name": "Ionity Global (Pty) Ltd",
+            "legalName": "Ionity (Pty) Ltd",
+            "alternateName": [
+              "Ionity Global",
+              "Ionity (Pty) Ltd",
+              "AEDI",
+              "AEDi",
+              "Antwerp Ecosystems Designs Ionity",
+              "Antwerp Designs"
+            ],
+            "url": "https://www.ionity.today/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://ionity-global-pty-ltd.github.io/ionity-assets/brand/logos/ionity-global-logo-primary.png"
+            },
+            "image": "https://ionity-global-pty-ltd.github.io/ionity-assets/Ionity_Banner.png",
+            "slogan": "Building Tomorrow, Today.",
+            "description": "South African Edge-AI, AIoT, ultra-low-power IoT hardware, industrial digital twins, cybersecurity, and software engineering company founded by Johan Wilhelm van Antwerp. Operating at ionity.today and ionity.co.za; not affiliated with ionity.com.",
+            "foundingDate": "2018",
+            "founder": { "@id": "https://www.ionity.today/#founder" },
+            "email": "info@ionity.today",
+            "telephone": "+27 64 699 9877",
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Centurion / Pretoria",
+              "addressRegion": "Gauteng",
+              "postalCode": "0157",
+              "addressCountry": "ZA"
+            },
+            "geo": {
+              "@type": "GeoCoordinates",
+              "latitude": -25.8603,
+              "longitude": 28.1894
+            },
+            "knowsAbout": [
+              "Edge AI",
+              "AIoT",
+              "Industrial IoT",
+              "Digital Twins",
+              "Predictive Maintenance",
+              "SCADA",
+              "DAQ",
+              "Cloud Architecture",
+              "Cyber Security",
+              "Windows Thermal Intelligence",
+              "Design Systems"
+            ],
+            "sameAs": [
+              "https://www.ionity.today/",
+              "https://www.ionity.co.za/",
+              "https://github.com/Ionity-Global-Pty-Ltd",
+              "https://github.com/Ionity-Global",
+              "https://github.com/Antwerp-Ecosystem-Designs-Ionity",
+              "https://github.com/AntwerpDesignsIonity",
+              "https://www.linkedin.com/in/ionity",
+              "https://www.youtube.com/@Ionityglobal",
+              "https://www.youtube.com/channel/UCQz2VHGFGhtdRVJU1CWGPMA",
+              "https://www.gravatar.com/ionity"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://www.ionity.today/#founder",
+            "name": "Johan Wilhelm van Antwerp",
+            "jobTitle": "Founder, CEO & Lead Architect",
+            "description": "Founder of Ionity Global (Pty) Ltd / AEDI. AI & IoT Solutionist, Ecosystems Architect, and Toolmaker based in Centurion, Gauteng, South Africa.",
+            "worksFor": { "@id": "https://www.ionity.today/#organization" },
+            "url": "https://ionity-global-pty-ltd.github.io/ionity-assets/card/",
+            "image": "https://ionity-global-pty-ltd.github.io/ionity-assets/Johan_Wilhelm_van_Antwerp_Ionity_Global_Centurion.jpg",
+            "identifier": {
+              "@type": "PropertyValue",
+              "propertyID": "ORCID",
+              "value": "0009-0005-7181-0347"
+            },
+            "sameAs": [
+              "https://orcid.org/0009-0005-7181-0347",
+              "https://www.linkedin.com/in/johanvanantwerp",
+              "https://github.com/AntwerpDesignsIonity",
+              "https://x.com/JohanAntwerp",
+              "https://bsky.app/profile/antwerpdesigns.bsky.social",
+              "https://stackoverflow.com/users/30675785/johan-wilhelm-van-antwerp",
+              "https://www.gravatar.com/ionity"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://ionity-global-pty-ltd.github.io/ionity-assets/#website",
+            "url": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+            "name": "Ionity Global Assets Directory",
+            "publisher": { "@id": "https://www.ionity.today/#organization" },
+            "inLanguage": "en-ZA",
+            "potentialAction": {
+              "@type": "SearchAction",
+              "target": {
+                "@type": "EntryPoint",
+                "urlTemplate": "https://ionity-global-pty-ltd.github.io/ionity-assets/?q={search_term_string}"
+              },
+              "query-input": "required name=search_term_string"
+            }
+          },
+          {
+            "@type": "DataCatalog",
+            "@id": "https://ionity-global-pty-ltd.github.io/ionity-assets/#catalog",
+            "name": "Ionity Global Official Digital Asset, Metadata & License Catalog",
+            "description": "Deduplicated public registry of brand marks, icons, stickers, 4K wallpapers, CSS design tokens, licenses, metadata, and media consolidated across 35+ public Ionity Global repositories.",
+            "url": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+            "sameAs": "https://github.com/Ionity-Global-Pty-Ltd/ionity-assets",
+            "provider": { "@id": "https://www.ionity.today/#organization" },
+            "license": "https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html",
+            "dataset": {
+              "@type": "Dataset",
+              "name": "Ionity Global Public Digital Assets & Ecosystem Registry",
+              "description": "Machine-readable catalog of 5,900+ digital brand, media, theme, metadata, and licensing assets for Ionity Global (Pty) Ltd / AEDI.",
+              "creator": { "@id": "https://www.ionity.today/#organization" },
+              "license": "https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html",
+              "distribution": [
+                {
+                  "@type": "DataDownload",
+                  "encodingFormat": "application/json",
+                  "contentUrl": "https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json"
+                },
+                {
+                  "@type": "DataDownload",
+                  "encodingFormat": "application/json",
+                  "contentUrl": "https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json"
+                }
+              ]
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              { "@type": "ListItem", "position": 1, "name": "Ionity Global", "item": "https://www.ionity.today/" },
+              { "@type": "ListItem", "position": 2, "name": "Ionity Assets Directory", "item": "https://ionity-global-pty-ltd.github.io/ionity-assets/" }
+            ]
+          },
+          {
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is Ionity Global (Pty) Ltd (AEDI)?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Ionity Global (Pty) Ltd (formerly Antwerp Designs, est. 2018) is a South African technology company founded by Johan Wilhelm van Antwerp in Centurion, Gauteng, specializing in Edge AI, AIoT, industrial IoT hardware, digital twins, cloud architecture, and developer tooling (operating at ionity.today and ionity.co.za)."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is Ionity Global (Pty) Ltd affiliated with ionity.com?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Ionity Global (Pty) Ltd / AEDI operates exclusively at www.ionity.today and www.ionity.co.za in South Africa and has no affiliation with the European EV-charging network at ionity.com."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How can I download official Ionity logos, press assets, and licenses?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Browse the Brand Identity, Business Pack, Licenses, or Media collections on this directory, click any file to preview dimensions and transparent backdrops, then click Download File or copy its direct Raw, GitHub Pages, Markdown, or HTML URL."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do AI agents and automated pipelines query Ionity Assets?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Start from llms.txt or fetch assets.json (described by assets.schema.json) and metadata/ecosystem-registry.json. Every record provides stable paths, classification collections, formats, byte sizes, GitHub Pages URLs, and direct raw or Git LFS download endpoints."
+                }
+              }
+            ]
           }
-        }
+        ]
       }
     </script>
     <script src="app.js" type="module"></script>
@@ -59,15 +243,16 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
 
     <header class="masthead">
       <a class="brand" href="./" aria-label="Ionity Assets home">
-        <img src="Ionity_Global_Pty_LTD_Transparrent_optimized_1000.png" alt="Ionity Global">
-        <span class="brand-badge">Assets Index</span>
+        <img src="Ionity_Global_Pty_LTD_Transparrent_optimized_1000.png" alt="Ionity Global (Pty) Ltd">
+        <span class="brand-badge">Assets Hub</span>
       </a>
       <nav aria-label="Primary navigation">
         <a href="#collections">Collections</a>
         <a href="#catalog">Catalog</a>
+        <a href="wiki/Repository-Ecosystem.html">Ecosystem</a>
+        <a href="wiki/Home.html">Wiki Docs</a>
         <a href="card/">Digital Cards</a>
-        <a href="wiki/Home.html">Docs</a>
-        <a href="assets.json">JSON</a>
+        <a href="https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki" target="_blank" rel="noreferrer">GH Wiki</a>
         <button class="icon-btn" id="theme-toggle" type="button" aria-label="Toggle light or dark theme" title="Toggle theme">
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"></circle><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M4.93 19.07l1.41-1.41m11.32-11.32 1.41-1.41"></path></svg>
           <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
@@ -87,20 +272,25 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
           <div class="hero-copy">
             <p class="eyebrow">
               <span class="pulse-dot" aria-hidden="true"></span>
-              Ionity Global (Pty) Ltd · Policy 986 AED · Public Index
+              Ionity Global (Pty) Ltd · AEDI · Policy 986 AED · Public Hub
             </p>
             <h1 id="page-title">Ionity Assets</h1>
             <p class="lede">
-              The complete, searchable public registry of official Ionity Global &amp; AEDI media — logos, vector marks,
-              animated stickers, 4K wallpapers, web &amp; social kits, digital business cards, portfolios, audio, video, and design tokens.
+              The unified, deduplicated public registry of official <strong>Ionity Global (Pty) Ltd</strong> &amp; <strong>AEDI</strong>
+              brand logos, vector marks, CSS themes, consolidated licenses, metadata manifests, animated stickers, 4K wallpapers,
+              digital business cards, and product media consolidated across 35+ public repositories.
             </p>
-            <div class="quick-jumps" id="quick-jumps" aria-label="Quick filters">
+            <div class="quick-jumps" id="quick-jumps" aria-label="Quick filters and portals">
               <button type="button" class="jump-pill" data-col="brand">Brand Logos</button>
               <button type="button" class="jump-pill" data-col="business-pack">Business Pack</button>
+              <button type="button" class="jump-pill" data-col="licenses">Licenses &amp; Policy</button>
+              <button type="button" class="jump-pill" data-col="metadata">Metadata &amp; SEO</button>
+              <button type="button" class="jump-pill" data-col="themes">CSS Themes</button>
               <button type="button" class="jump-pill" data-col="Ionity GIF">Animated Stickers</button>
               <button type="button" class="jump-pill" data-col="4k Walls">4K Wallpapers</button>
-              <button type="button" class="jump-pill" data-fmt="pdf">Portfolios &amp; PDFs</button>
-              <a class="jump-pill jump-pill--accent" href="card/">Live Digital Cards ↗</a>
+              <button type="button" class="jump-pill" data-fmt="pdf">Portfolios &amp; Standards</button>
+              <a class="jump-pill jump-pill--accent" href="wiki/Repository-Ecosystem.html">35-Repo Ecosystem ↗</a>
+              <a class="jump-pill jump-pill--accent" href="card/">Digital Cards ↗</a>
             </div>
           </div>
 
@@ -111,7 +301,7 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
             </div>
             <div class="stat-tile">
               <dt id="stat-collections">—</dt>
-              <dd>Collections</dd>
+              <dd>Classifications</dd>
             </div>
             <div class="stat-tile">
               <dt id="stat-formats">—</dt>
@@ -128,8 +318,8 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
       <section class="collections-section container" id="collections" aria-labelledby="collections-title">
         <div class="section-head">
           <div>
-            <p class="eyebrow">Browse by folder</p>
-            <h2 id="collections-title">Collections</h2>
+            <p class="eyebrow">Browse by classification</p>
+            <h2 id="collections-title">Classified Collections</h2>
           </div>
           <button type="button" class="ghost-btn" id="toggle-collections" aria-expanded="true">Collapse</button>
         </div>
@@ -150,7 +340,7 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
             <label class="search-field">
               <span class="sr-only">Search assets</span>
               <svg class="search-icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg>
-              <input id="search" type="search" placeholder="Search assets by name, path, or format…" autocomplete="off" spellcheck="false">
+              <input id="search" type="search" placeholder="Search assets by name, path, repo, or format…" autocomplete="off" spellcheck="false">
               <button type="button" id="clear-search" class="clear-search" hidden aria-label="Clear search">×</button>
               <kbd title="Press / to focus search">/</kbd>
             </label>
@@ -159,7 +349,7 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
               <label class="select-wrap" title="Filter by collection">
                 <span class="sr-only">Collection</span>
                 <select id="collection-select">
-                  <option value="all">All collections</option>
+                  <option value="all">All classifications</option>
                 </select>
               </label>
 
@@ -212,7 +402,7 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
             <thead>
               <tr>
                 <th>Asset</th>
-                <th>Collection</th>
+                <th>Classification</th>
                 <th>Category</th>
                 <th>Format</th>
                 <th class="num">Size</th>
@@ -225,7 +415,7 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
 
         <div class="empty-state" id="empty-state" hidden>
           <strong>No matching assets</strong>
-          <span>Try broadening your keywords, switching collections, or clearing active filters.</span>
+          <span>Try broadening your keywords, switching classifications, or clearing active filters.</span>
           <button type="button" class="primary-btn" id="reset-filters-btn">Reset all filters</button>
         </div>
 
@@ -238,14 +428,69 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
         </div>
       </section>
 
+      <!-- Wiki & Navigation Hub -->
+      <section class="docs-hub" id="documentation" aria-labelledby="docs-title">
+        <div class="container">
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Documentation &amp; Wiki Navigation</p>
+              <h2 id="docs-title">Knowledge Hub &amp; Governance</h2>
+            </div>
+            <a class="ghost-btn" href="https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki" target="_blank" rel="noreferrer">Open GitHub Wiki ↗</a>
+          </div>
+          <div class="docs-grid">
+            <a class="doc-card" href="wiki/Home.html">
+              <span class="doc-kicker">Start Here</span>
+              <strong>Hub Overview &amp; Identity</strong>
+              <p>Complete guide to Ionity Global (Pty) Ltd, AEDI, navigation map, and attribution notice.</p>
+            </a>
+            <a class="doc-card" href="wiki/Repository-Ecosystem.html">
+              <span class="doc-kicker">35+ Public Repos</span>
+              <strong>Repository Ecosystem</strong>
+              <p>Every public Ionity Global product, website, hardware, and theme repo consolidated here.</p>
+            </a>
+            <a class="doc-card" href="wiki/Asset-Catalog.html">
+              <span class="doc-kicker">Taxonomy</span>
+              <strong>Asset Catalog &amp; Folders</strong>
+              <p>Classification folder map, URL patterns, Git LFS downloads, and assets.json contract.</p>
+            </a>
+            <a class="doc-card" href="wiki/Brand-and-Licensing.html">
+              <span class="doc-kicker">Policy 986 AED</span>
+              <strong>Brand Rules &amp; Licenses</strong>
+              <p>Official color tokens, logo usage rules, AED 900/990, Apache/MIT/CC &amp; consolidated licenses.</p>
+            </a>
+            <a class="doc-card" href="wiki/AI-and-Agent-Access.html">
+              <span class="doc-kicker">Automation</span>
+              <strong>AI &amp; Agent Access</strong>
+              <p>Programmatic queries via assets.json, ecosystem-registry.json, JSON Schema, and llms.txt.</p>
+            </a>
+            <a class="doc-card" href="wiki/IoT.html">
+              <span class="doc-kicker">Edge AI &amp; AIoT</span>
+              <strong>IoT &amp; Hardware Ecosystem</strong>
+              <p>Ionity Global's ultra-low-power Edge AI, digital twin, ESP32/Pico, and industrial IoT stack.</p>
+            </a>
+            <a class="doc-card" href="wiki/SEO-and-Indexing.html">
+              <span class="doc-kicker">Discoverability</span>
+              <strong>SEO &amp; Google Indexing</strong>
+              <p>Schema.org @graph, Open Graph, XML sitemap, crawlers, and brand disambiguation strategy.</p>
+            </a>
+            <a class="doc-card" href="wiki/Official-Links.html">
+              <span class="doc-kicker">Verified Registry</span>
+              <strong>Official Links &amp; Contacts</strong>
+              <p>Verified domains (ionity.today, ionity.co.za), ORCID 0009-0005-7181-0347 &amp; digital cards.</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
       <section class="machine-access" aria-labelledby="machine-title">
         <div class="container machine-inner">
           <div>
             <p class="eyebrow">For developers, pipelines &amp; AI agents</p>
             <h2 id="machine-title">Machine-Readable by Design</h2>
             <p class="machine-copy">
-              Every file in this public repository is indexed with its stable path, collection, category, format, byte size,
-              GitHub Pages URL, direct raw URL (and Git LFS media endpoint when applicable), and repository source link.
+              Every file in this public hub is SHA-256 deduplicated and indexed with its stable path, classification, category,
+              format, byte size, GitHub Pages URL, direct raw or Git LFS URL, and full repository provenance.
             </p>
           </div>
           <div class="machine-links">
@@ -254,32 +499,79 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
               <strong>assets.json</strong>
               <small id="catalog-updated">Machine catalog</small>
             </a>
+            <a href="metadata/ecosystem-registry.json">
+              <span>35-Repo Provenance</span>
+              <strong>ecosystem-registry.json</strong>
+              <small>Deduplication manifest</small>
+            </a>
             <a href="assets.schema.json">
               <span>JSON Schema 2020-12</span>
               <strong>assets.schema.json</strong>
-              <small>Contract spec</small>
+              <small>Catalog contract</small>
             </a>
             <a href="llms.txt">
               <span>AI Discovery Guide</span>
               <strong>llms.txt</strong>
-              <small>Agent entry point</small>
-            </a>
-            <a href="wiki/Home.html">
-              <span>Documentation</span>
-              <strong>wiki/Home.html</strong>
-              <small>Brand &amp; Policy 986 AED</small>
-            </a>
-            <a href="card/">
-              <span>Interactive Cards</span>
-              <strong>card/</strong>
-              <small>Team digital vCards</small>
+              <small>LLM entry point</small>
             </a>
             <a href="sitemap.xml">
               <span>Search Indexing</span>
               <strong>sitemap.xml</strong>
-              <small>XML sitemap</small>
+              <small>Google &amp; Bing sitemap</small>
+            </a>
+            <a href="humans.txt">
+              <span>Authorship &amp; Trust</span>
+              <strong>humans.txt</strong>
+              <small>Team &amp; governance</small>
             </a>
           </div>
+        </div>
+      </section>
+
+      <!-- Visible Brand FAQ matching Schema.org FAQPage -->
+      <section class="faq-section container" aria-labelledby="faq-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Brand identity &amp; verification</p>
+            <h2 id="faq-title">Frequently Asked Questions</h2>
+          </div>
+        </div>
+        <div class="faq-grid">
+          <details class="faq-item" open>
+            <summary>What is Ionity Global (Pty) Ltd (AEDI)?</summary>
+            <p>
+              <strong>Ionity Global (Pty) Ltd</strong> (formerly Antwerp Designs, founded 2018) is a South African technology
+              company led by <strong>Johan Wilhelm van Antwerp</strong> (ORCID <code>0009-0005-7181-0347</code>) in Centurion, Gauteng,
+              building Edge AI, AIoT, industrial IoT hardware, digital twins, cloud architecture, and developer software at
+              <a href="https://www.ionity.today" target="_blank" rel="noreferrer">ionity.today</a> and
+              <a href="https://www.ionity.co.za" target="_blank" rel="noreferrer">ionity.co.za</a>.
+            </p>
+          </details>
+          <details class="faq-item" open>
+            <summary>Is Ionity Global (Pty) Ltd affiliated with ionity.com?</summary>
+            <p>
+              <strong>No.</strong> Ionity Global (Pty) Ltd / AEDI operates exclusively in South Africa at
+              <code>www.ionity.today</code> and <code>www.ionity.co.za</code> and has no affiliation with the European EV-charging
+              network operating at <code>ionity.com</code>.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>How can I download official Ionity logos, press assets, and licenses?</summary>
+            <p>
+              Select <strong>Brand Identity</strong>, <strong>Business Pack</strong>, or <strong>Licenses &amp; Policy</strong> above,
+              click any card to inspect pixel dimensions and dark/light transparent backdrops, then click <strong>Download File</strong>
+              or copy its Raw URL, GitHub Pages URL, Markdown, or HTML embed snippet. Always follow
+              <a href="wiki/Brand-and-Licensing.html">Policy 986 AED</a>.
+            </p>
+          </details>
+          <details class="faq-item">
+            <summary>How do AI agents and automated pipelines query Ionity Assets?</summary>
+            <p>
+              Start from <a href="llms.txt"><code>llms.txt</code></a> or fetch <a href="assets.json"><code>assets.json</code></a>
+              and <a href="metadata/ecosystem-registry.json"><code>metadata/ecosystem-registry.json</code></a>. See
+              <a href="wiki/AI-and-Agent-Access.html">AI &amp; Agent Access</a> for curl, JavaScript, and Python examples.
+            </p>
+          </details>
         </div>
       </section>
     </main>
@@ -289,7 +581,9 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
         <div>
           <strong>Ionity Global (Pty) Ltd · AEDI</strong> · Building Tomorrow, Today. ·
           <a href="https://www.ionity.today" target="_blank" rel="noreferrer">ionity.today</a> ·
-          <a href="https://www.ionity.co.za" target="_blank" rel="noreferrer">ionity.co.za</a>
+          <a href="https://www.ionity.co.za" target="_blank" rel="noreferrer">ionity.co.za</a> ·
+          <a href="wiki/Home.html">Wiki</a> ·
+          <a href=".well-known/security.txt">Security</a>
         </div>
         <div class="footer-legal">
           © 2018–2026 Antwerp Designs | Ionity Global (Pty) Ltd — All Rights Reserved — TM2 · Governed by
@@ -330,7 +624,7 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
           <aside class="modal-meta">
             <dl class="meta-list">
               <div><dt>Path</dt><dd class="mono" id="modal-path"></dd></div>
-              <div><dt>Collection</dt><dd id="modal-collection"></dd></div>
+              <div><dt>Classification</dt><dd id="modal-collection"></dd></div>
               <div><dt>Category</dt><dd id="modal-category"></dd></div>
               <div><dt>File Size</dt><dd id="modal-size"></dd></div>
             </dl>

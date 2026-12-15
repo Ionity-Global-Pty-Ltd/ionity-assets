@@ -1,115 +1,48 @@
-<!--
-========================================================================================
-AEDI - IONITY GLOBAL - ASSETS WIKI - ASSET CATALOG
-Author: Johan Wilhelm van Antwerp | Ionity (Pty) Ltd | AEDI
-Document ID: DOC-2026-10-002 | Version: 1.0 | Updated: 2026-10-25 SAST
-Governance: Policy 986 AED | License: AED 900 | CC BY-NC-SA 4.0 where stated
-(c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd - All Rights Reserved - TM2
-Classification: PUBLIC | Building Tomorrow, Today.
-========================================================================================
--->
+# Asset Catalog & Classification Folder Map
 
-# Asset Catalog
+Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-Global-Pty-Ltd/ionity-assets) is classified and indexed in [`assets.json`](https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json) (**5 921 files · 3.7 GB**).
 
-The repository holds roughly **5,300 files (≈4.7 GB)** across brand, product, media, document and web assets. This page is the human map; the machine map is [`assets.json`](https://ionity-global.github.io/ASSETS-IONITY-2026-/assets.json) (contract: [`assets.schema.json`](https://ionity-global.github.io/ASSETS-IONITY-2026-/assets.schema.json)).
+## Classified Collections (23)
 
-## Folder map
+| Classification | Files | Size | Browse Live | Purpose |
+|---|---:|---:|---|---|
+| `derivatives/` | 2 982 | 359.0 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=derivatives#catalog) | Web-ready PNG, AVIF, PWA, favicon, ICO, poster & social-platform exports. |
+| `Ionity GIF/` | 1 079 | 1.3 GB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=Ionity%20GIF#catalog) | Official animated GIF stickers, WhatsApp/Telegram/Discord packs, emoji sets & Git LFS master archive. |
+| `ansi/` | 425 | 30.4 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=ansi#catalog) | ANSI & ASCII terminal art banners, logos & shell scripts. |
+| `media/images/` | 358 | 106.1 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fimages#catalog) | Non-duplicate PNG, JPG, WEBP & AVIF product logos, artwork, banners & screenshots across 35 public repos. |
+| `business-pack/` | 343 | 194.5 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=business-pack#catalog) | Curated 12-folder press & partner kit (logos, marks, favicons, social, team, portfolios, motion, brand system, terminal, vectors, modern formats). |
+| `assets/` | 197 | 395.8 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=assets#catalog) | Core web media, videos, audio clips & governance texts. |
+| `/` | 113 | 478.6 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=root#catalog) | Top-level portfolios, software standards PDFs, animated cards, banners & icons. |
+| `brand/` | 101 | 150.7 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=brand#catalog) | Canonical Ionity Global & AEDI logos, marks, product marks, swatches, design tokens, music & brand clips. |
+| `metadata/` | 50 | 494 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=metadata#catalog) | Consolidated manifests, ionity-metadata, Meta-Data-AEDI, org profiles, SEO snippets & ecosystem-registry.json. |
+| `licenses/` | 46 | 502 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=licenses#catalog) | Deduplicated licenses, Policy 986 AED, AED 900/990, EULAs, SECURITY.md, PRIVACY.md & CITATION.cff from all public repos. |
+| `media/motion/` | 45 | 169.2 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fmotion#catalog) | Non-duplicate GIF, MP4 & WEBM animations and clips. |
+| `card/` | 40 | 8.9 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=card#catalog) | Interactive digital business cards, QR codes, signatures & vCards for Johan, Ian, Dennis, Robin & William. |
+| `4k Walls/` | 29 | 386.0 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=4k%20Walls#catalog) | High-resolution 4K Ionity wallpapers & desktop backdrops. |
+| `media/vectors/` | 26 | 1.8 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fvectors#catalog) | Non-duplicate SVG vector graphics, icons & diagrams across public Ionity repos. |
+| `wiki/` | 19 | 170 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=wiki#catalog) | Indexable HTML & Markdown documentation mirroring the GitHub Wiki. |
+| `data/` | 18 | 131 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=data#catalog) | Official link registries & mirror JSON catalog. |
+| `media/icons/` | 15 | 528 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Ficons#catalog) | Non-duplicate Windows .ico icons & web favicons across public Ionity apps. |
+| `media/documents/` | 10 | 4.7 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fdocuments#catalog) | Non-duplicate PDF & DOCX standards, guides & specifications. |
+| `Mario Sounds/` | 7 | 244 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=Mario%20Sounds#catalog) | Retro sound-effect assets. |
+| `themes/` | 6 | 29 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=themes#catalog) | Ionity CSS design system (ionity-css-and-theme), color variables & cross-repo UI themes. |
+| `media/fonts/` | 5 | 303 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Ffonts#catalog) | Non-duplicate typography & font files. |
+| `archives/` | 4 | 82.5 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=archives#catalog) | Packaged media & asset archive bundles. |
+| `process/` | 3 | 13.4 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=process#catalog) | Scope visualisations, briefings & architecture diagrams. |
 
-| Folder | Files | Size | Purpose |
-|---|---:|---:|---|
-| `Ionity GIF/` | ~1,080 | ~1.37 GB | Ionity sticker & emoji pack v2.0 and all platform exports |
-| `derivatives/` | ~2,980 | ~360 MB | Generated size ladders and platform scopes for every master mark |
-| `assets/` | ~200 | ~395 MB | Legacy web asset tree (images, css, js, favicon, audio, videos, licences) |
-| `4k Walls/` | 29 | ~385 MB | 4K wallpapers and hero backgrounds |
-| `business-pack/` | ~340 | ~185 MB | Curated, ready-to-send brand pack |
-| `brand/` | ~100 | ~150 MB | Master logos, marks, icons, tokens, guidelines, music, clips |
-| `archives/` | 4 | ~82 MB | Packed archives (e.g. `assets.7z`) |
-| `ansi/` | ~425 | ~30 MB | Terminal art and players |
-| `process/` | 3 | ~13 MB | Process documentation and working files |
-| `data/` | 21 | <1 MB | Links registry (`data/links/`) and misc structured data |
-| `Mario Sounds/` | 7 | <1 MB | Retro sound effects used by Ionity terminal / game projects |
-| `scripts/` | 1 | <1 MB | `generate-catalog.mjs` — rebuilds `assets.json` |
+## URL Contracts
 
-### `brand/`
-`brand/logos` · `brand/marks` · `brand/product-marks` · `brand/icons` · `brand/swatches` · `brand/tokens` · `brand/guidelines` · `brand/clips` · `brand/music` (AEDI.mp4, IONITY.mp4, IoT.mp4, instrumental and vocal tracks in `.m4a`).
+- **GitHub Pages:** `https://ionity-global-pty-ltd.github.io/ionity-assets/<encoded-path>`
+- **Raw GitHub:** `https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/<encoded-path>`
+- **Git LFS Media (> 100 MB):** `https://media.githubusercontent.com/media/Ionity-Global-Pty-Ltd/ionity-assets/main/<encoded-path>`
+- **JSON Catalog:** `https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json` (schema: `https://ionity-global-pty-ltd.github.io/ionity-assets/assets.schema.json`)
 
-### `business-pack/`
-Numbered for hand-off: `01-logos` · `02-marks` · `03-favicon-web` · `04-social` · `05-team` · `06-documents` · `07-motion` · `08-brand-system` · `09-terminal` · `10-vector` · `11-modern-formats` · `12-terminal`.
-
-### `derivatives/`
-`png` (20-step ladder) · `png-square` · `avif` (256/512/1024) · `ico` · `favicon` · `pwa` · `social` (20 platform-exact sizes) · `posters` · `people` · `animation`. Everything here is generated from a master in `brand/` and is marked `linguist-generated`.
-
-### `Ionity GIF/` — sticker & emoji pack v2.0
-| Sub-folder | Target |
-|---|---|
-| `stickers-512-whatsapp-telegram/` | WhatsApp / Telegram 512 px (WebP / WebM) |
-| `stickers-320-discord/` | Discord 320 px |
-| `emoji-128/`, `emoji-128-png/` | Emoji 128 px |
-| `web-800/` | Web 800 px GIF / WebP (ion-orbit, edge-node, chip, ai-pulse, ai-loader …) |
-| `v2/` | v2 masters, `with-card/` business-card variants, zipped platform packs, `ionity-stickers-v2.wastickers` |
-| `ionity-sticker-emoji-pack-v2.0/` | Assembled v2.0 release folder |
-| `preview/` | Preview sheets |
-| `Ionity-Stickers-Emojis-ALL.zip` | Everything in one archive (706 MB — stored with **Git LFS**) |
-
-### Root-level highlights
-| File | Use |
-|---|---|
-| `Ionity_Global_Pty_LTD_Transparrent.png` / `_optimized_1000.png` | Primary transparent logo (full / web-optimised) |
-| `AEDi.svg`, `AEDi.png`, `AEDi-AntwerpDesigns-Ionityglobal.png` | AEDI mark |
-| `ionity_logo.ico` | Favicon |
-| `Ionity_Banner.png`, `Banner_ionity_YT.png`, `ionity_banner_YT_2.png` | Banners (YouTube / social) |
-| `ionity_animation.gif`, `ionity_animation_transp.gif`, `ionity-card-electric.gif` | Animated marks |
-| `*-Business-Card-ANIMATED.gif`, `*Business card*.png` | Team business cards |
-| `Ionity Global Portfolio V7. REV 1 Johan.pdf` | Company portfolio |
-| `IONITY_INTRO_POWERSHELL.ps1` | Terminal intro script |
-| `ionity-links.{json,yml,txt,b64.txt}` + `.checksums.txt` | Official links registry (see [Official Links](Official-Links)) |
-| `License-Ionity Global.txt`, `Lisence governing AEDI.txt`, `LICENSE` | Licensing (see [Brand and Licensing](Brand-and-Licensing)) |
-
-## Categories and formats
-
-Catalogue categories: `image` · `video` · `audio` · `document` · `metadata` · `code` · `archive` · `other`.
-
-Common formats: PNG, JPG/JPEG, SVG, WebP, AVIF, GIF, ICO, MP4, WebM, MP3, M4A, WAV, PDF, DOCX, JSON, YAML, TXT, ANS, ZIP, 7z.
-
-## Linking to an asset
-
-| Need | URL pattern |
-|---|---|
-| Raw bytes (hot-link, `<img src>`, fetch) | `https://raw.githubusercontent.com/Ionity-Global/ASSETS-IONITY-2026-/main/<path>` |
-| Human view with history | `https://github.com/Ionity-Global/ASSETS-IONITY-2026-/blob/main/<path>` |
-| Pages-hosted copy | `https://ionity-global.github.io/ASSETS-IONITY-2026-/<path>` |
-
-URL-encode spaces as `%20` (e.g. `Ionity%20GIF/web-800/ionity-chip.gif`).
-
-## `assets.json` contract
-
-Each record in the `assets` array contains:
-
-```json
-{
-  "name": "Ionity_Global_Pty_LTD_Transparrent.png",
-  "path": "Ionity_Global_Pty_LTD_Transparrent.png",
-  "category": "image",
-  "format": "png",
-  "bytes": 2082820,
-  "raw_url": "https://raw.githubusercontent.com/.../main/Ionity_Global_Pty_LTD_Transparrent.png",
-  "github_url": "https://github.com/.../blob/main/Ionity_Global_Pty_LTD_Transparrent.png"
-}
-```
-
-Agents should fetch `assets.json`, filter on `name` / `path` / `category` / `format`, use `raw_url` for bytes and `github_url` for context.
-
-## Regenerating the catalogue
+## Regenerating
 
 ```console
 node scripts/generate-catalog.mjs
+node scripts/build-wiki.mjs
 ```
 
-Run after staging new files (the generator inventories tracked files), then commit the updated `assets.json` together with the asset changes.
-
-## Large files
-
-GitHub's hard limit is 100 MB per file. Files above that are tracked with **Git LFS** (currently `Ionity GIF/Ionity-Stickers-Emojis-ALL.zip`). Clone with `git lfs install` first if you need those archives; everything else clones normally.
-
 ---
-*Ionity (Pty) Ltd · AEDI · Policy 986 AED · (c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd — All Rights Reserved — TM2*
+*Ionity Global (Pty) Ltd · AEDI · Policy 986 AED · (c) 2018–2026 Antwerp Designs — All Rights Reserved — TM2 · [Hosted Directory](https://ionity-global-pty-ltd.github.io/ionity-assets/) · Not affiliated with ionity.com.*

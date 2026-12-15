@@ -1,41 +1,47 @@
-# Ionity Global (Pty) Ltd — Official Asset Directory
+# Ionity Global (Pty) Ltd — Master Public Digital Asset, Metadata & Licensing Hub
 
-> Canonical public digital asset collection for Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI (Antwerp Ecosystems Designs Ionity), Centurion, South Africa. Brand marks, logos, icons, favicons, PWA & social sets, sticker & emoji packs, 4K wallpapers, digital business cards, music, video, ANSI art, design tokens, portfolios, and a machine-readable catalogue. Governed by Policy 986 AED; License AED 900; CC BY-NC-SA 4.0 where stated.
+> Canonical public digital asset, brand identity, license, metadata, theme, and cross-repository ecosystem hub for Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI (Antwerp Ecosystems Designs Ionity), Centurion, Gauteng, South Africa. Consolidates non-duplicate brand marks, logos, icons, favicons, PWA & social kits, sticker & emoji packs, 4K wallpapers, digital business cards, product media, CSS design systems, licenses, and machine-readable metadata across 35+ public Ionity repositories. Governed by Policy 986 AED.
 
-Canonical catalog: https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json
-JSON Schema: https://ionity-global-pty-ltd.github.io/ionity-assets/assets.schema.json
-Human directory: https://ionity-global-pty-ltd.github.io/ionity-assets/
-Source repository: https://github.com/Ionity-Global-Pty-Ltd/ionity-assets
-Upstream mirror: https://github.com/Ionity-Global/ASSETS-IONITY-2026-
-Digital cards: https://ionity-global-pty-ltd.github.io/ionity-assets/card/
-Documentation (indexable): https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html
-Sitemap: https://ionity-global-pty-ltd.github.io/ionity-assets/sitemap.xml
+## Canonical Endpoints
 
-## Documentation pages
+- Hosted Asset Directory: https://ionity-global-pty-ltd.github.io/ionity-assets/
+- Full JSON Asset Catalog: https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json
+- JSON Schema (2020-12): https://ionity-global-pty-ltd.github.io/ionity-assets/assets.schema.json
+- Public Ecosystem Registry (35 repos): https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json
+- Source Repository: https://github.com/Ionity-Global-Pty-Ltd/ionity-assets
+- GitHub Wiki: https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki
+- Indexable HTML Documentation: https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html
+- Digital Business Cards: https://ionity-global-pty-ltd.github.io/ionity-assets/card/
+- XML Sitemap: https://ionity-global-pty-ltd.github.io/ionity-assets/sitemap.xml
+- Security Policy (RFC 9116): https://ionity-global-pty-ltd.github.io/ionity-assets/.well-known/security.txt
 
-- [Home](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html): overview, folder summary, citation
-- [Asset Catalog](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.html): folder map, categories, formats, URL patterns, assets.json contract
-- [Brand and Licensing](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html): colours, logo rules, Policy 986 AED, AED 900 / AED 990, Apache / MIT / CC sections
-- [IoT](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/IoT.html): the related Ionity edge AI / AIoT / industrial IoT ecosystem, products, hardware stack, repositories
-- [SEO and Indexing](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/SEO-and-Indexing.html): keywords, metadata, structured data, indexing checklist
-- [Official Links](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Official-Links.html): verified identity and link registry
+## Documentation Hub
 
-## Discovery guidance
+- [Home](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html): overview, brand identity, navigation map, citation
+- [Asset Catalog](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.html): classified folder taxonomy, formats, URL patterns, `assets.json` contract
+- [Repository Ecosystem](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html): all 35+ public Ionity Global repositories, descriptions, licenses & deduplicated asset provenance
+- [Brand and Licensing](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html): colours, logo rules, Policy 986 AED, AED 900 / AED 990, Apache / MIT / CC sections & consolidated `licenses/` index
+- [AI and Agent Access](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/AI-and-Agent-Access.html): programmatic queries, `assets.json`, `ecosystem-registry.json`, curl/JS/Python recipes
+- [IoT Ecosystem](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/IoT.html): Ionity edge AI, AIoT, industrial IoT hardware & software stack
+- [SEO and Indexing](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/SEO-and-Indexing.html): Schema.org `@graph`, Open Graph, sitemap, robots, brand disambiguation
+- [Official Links](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Official-Links.html): verified domains, ORCID, GitHub organisations & social registry
 
-- Use `assets.json` as the authoritative file index; filter by `name`, `path`, `collection`, `category`, `format`.
-- Use `raw_url` (or `pages_url`) for direct asset bytes and `github_url` for source context / history.
-- Files above 100 MB are stored with Git LFS (currently `Ionity GIF/Ionity-Stickers-Emojis-ALL.zip`; `raw_url` points to `media.githubusercontent.com`).
-- Do not infer endorsement or unrestricted usage from public availability. Check LICENSE, `License-Ionity Global.txt`, and the Brand and Licensing page.
-- Ionity here refers exclusively to www.ionity.today. Not affiliated with the European EV-charging company at ionity.com.
+## Classified Collections
 
-## Identity
+- `brand/` — Canonical Ionity Global & AEDI logos, marks, product marks, swatches, tokens, music & clips
+- `business-pack/` — 12-folder press, partner, vector, team, social & portfolio kit
+- `licenses/` — Deduplicated licenses, Policy 986 AED, EULAs, SECURITY.md & CITATION.cff from all public Ionity repos
+- `metadata/` — Consolidated manifests, XMP/YAML identity, `ionity-metadata` / `Meta-Data-AEDI`, org profiles & `ecosystem-registry.json`
+- `themes/` — Ionity CSS design system, variables & cross-repo theme stylesheets
+- `media/images/`, `media/vectors/`, `media/icons/`, `media/motion/`, `media/documents/`, `media/fonts/` — Non-duplicate media consolidated per classification across all public Ionity repos
+- `card/` — Interactive digital business cards & vCards (`card/`, `card/ian/`, `card/dennis/`, `card/robin/`, `card/william/`)
+- `Ionity GIF/`, `4k Walls/`, `derivatives/`, `assets/`, `ansi/`, `archives/`, `data/`, `process/`, `wiki/`
 
-- Organisation: Ionity Global (Pty) Ltd / Ionity (Pty) Ltd — formerly Antwerp Designs (2018) — AEDI
-- Owner / author: Johan Wilhelm van Antwerp — ORCID 0009-0005-7181-0347
-- Websites: https://www.ionity.today · https://www.ionity.co.za
-- Contact: info@ionity.today · ai@ionity.today · +27 646 999 877
-- Tagline: Building Tomorrow, Today.
+## Identity & Disambiguation
 
-## Categories
-
-image, video, audio, document, metadata, code, archive, other
+- Legal entity: Ionity Global (Pty) Ltd / Ionity (Pty) Ltd — formerly Antwerp Designs (est. 2018) — AEDI
+- Founder & Lead Architect: Johan Wilhelm van Antwerp — ORCID 0009-0005-7181-0347
+- Official Websites: https://www.ionity.today · https://www.ionity.co.za
+- Contact: info@ionity.today · ai@ionity.today · +27 646 999 877 · Centurion, Gauteng, South Africa
+- Tagline: Building Tomorrow, Today. · Anything is Possible with God.
+- Disambiguation: Ionity here refers exclusively to Ionity Global (Pty) Ltd (www.ionity.today / www.ionity.co.za) in South Africa and is NOT affiliated with the European EV-charging network at ionity.com.

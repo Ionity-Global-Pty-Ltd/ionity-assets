@@ -1071,6 +1071,102 @@ h2 {
   flex-wrap: wrap;
 }
 
+/* ── Docs Hub & FAQ Band ── */
+.docs-hub {
+  padding: 52px 0;
+  border-top: 1px solid var(--border);
+  background: var(--bg);
+}
+.docs-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 12px;
+}
+.doc-card {
+  padding: 18px 18px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: border-color 0.16s, transform 0.16s, background 0.16s;
+}
+.doc-card:hover {
+  border-color: var(--cyan);
+  background: var(--surface-hover);
+  transform: translateY(-2px);
+}
+.doc-kicker {
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+}
+.doc-card strong {
+  font-family: 'Syne', sans-serif;
+  font-size: 15.5px;
+  color: var(--ink);
+}
+.doc-card p {
+  margin: 0;
+  font-size: 12.5px;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.faq-section {
+  padding: 48px 0 36px;
+}
+.faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.faq-item {
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 16px 18px;
+}
+.faq-item summary {
+  cursor: pointer;
+  font-family: 'Syne', sans-serif;
+  font-size: 14.5px;
+  font-weight: 700;
+  color: var(--ink);
+  list-style: none;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::before {
+  content: '▸';
+  display: inline-block;
+  margin-right: 8px;
+  color: var(--cyan);
+  transition: transform 0.16s;
+}
+.faq-item[open] summary::before {
+  transform: rotate(90deg);
+}
+.faq-item p {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.6;
+  color: var(--muted-strong);
+}
+.faq-item a { color: var(--cyan); text-decoration: none; }
+.faq-item a:hover { text-decoration: underline; }
+.faq-item code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11.5px;
+  padding: 1px 5px;
+  border-radius: 5px;
+  background: var(--surface-muted);
+  border: 1px solid var(--border);
+}
+
 /* ── Machine Access Band ── */
 .machine-access {
   padding: 54px 0;
@@ -1379,6 +1475,7 @@ footer a:hover { text-decoration: underline; }
   .masthead nav a:not(.github-link) { display: none; }
   .stats-panel { grid-template-columns: repeat(2, 1fr); }
   .machine-links { grid-template-columns: repeat(2, 1fr); }
+  .faq-grid { grid-template-columns: 1fr; }
   .toolbar { position: static; }
   .asset-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }

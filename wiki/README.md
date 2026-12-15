@@ -1,12 +1,12 @@
-# Ionity Global — Documentation (wiki mirror)
+# Ionity Global Assets Documentation Wiki
 
-Source pages for the GitHub Wiki and the indexable HTML copies served on GitHub Pages at https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Home.html
+Browse the styled HTML hub at https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html or the GitHub Wiki at https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki.
 
-- [Home](Home.md) · [HTML](https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Home.html)
-- [Asset Catalog](Asset-Catalog.md) · [HTML](https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Asset-Catalog.html)
-- [Brand and Licensing](Brand-and-Licensing.md) · [HTML](https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Brand-and-Licensing.html)
-- [IoT](IoT.md) · [HTML](https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/IoT.html)
-- [SEO and Indexing](SEO-and-Indexing.md) · [HTML](https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/SEO-and-Indexing.html)
-- [Official Links](Official-Links.md) · [HTML](https://ionity-global.github.io/ASSETS-IONITY-2026-/wiki/Official-Links.html)
-
-Policy 986 AED · (c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd — All Rights Reserved — TM2
+- [Home & Overview](Home.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html))
+- [Repository Ecosystem](Repository-Ecosystem.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html))
+- [Asset Catalog & Folders](Asset-Catalog.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.html))
+- [Brand & Licensing](Brand-and-Licensing.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html))
+- [AI & Agent Access](AI-and-Agent-Access.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/AI-and-Agent-Access.html))
+- [IoT & Edge AI Ecosystem](IoT.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/IoT.html))
+- [SEO & Google Indexing](SEO-and-Indexing.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/SEO-and-Indexing.html))
+- [Official Links & Contacts](Official-Links.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Official-Links.html))

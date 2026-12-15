@@ -1,78 +1,40 @@
-<!--
-========================================================================================
-AEDI - IONITY GLOBAL - ASSETS WIKI - HOME
-Author: Johan Wilhelm van Antwerp | Ionity (Pty) Ltd | AEDI
-Document ID: DOC-2026-10-001 | Version: 1.0 | Updated: 2026-10-25 SAST
-Governance: Policy 986 AED | License: AED 900 | CC BY-NC-SA 4.0 where stated
-(c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd - All Rights Reserved - TM2
-Web: https://www.ionity.today | Ref: https://www.ionity.co.za
-Classification: PUBLIC | Building Tomorrow, Today. | Anything is Possible with God.
-========================================================================================
--->
+# Ionity Global (Pty) Ltd — Official Asset & Ecosystem Hub
 
-# Ionity Global — Official Asset Repository (2026)
+> **Brand Disambiguation:** *Ionity* here refers exclusively to **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd** (https://www.ionity.today · https://www.ionity.co.za) in Centurion, Gauteng, South Africa. It is **not affiliated** with the European EV-charging company at `ionity.com`.
 
-> **ASSETS-IONITY-2026-** is the canonical, public, de-duplicated collection of every Ionity Global / AEDI brand, product, media, document and web asset — logos, marks, icons, favicons, PWA sets, social scopes, sticker and emoji packs, music, video clips, business cards, terminal (ANSI) art, design tokens and a machine-readable catalogue. It is governed by **Policy 986 AED**.
+Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — consolidating **5 921 indexed files (3.7 GB)** across **23 classified collections** and **35 public Ionity repositories** (1 481 exact duplicates automatically skipped via Git SHA & SHA-256).
 
-| | |
+## Hub at a Glance
+
+| Resource | Link |
 |---|---|
-| **Organisation** | Ionity (Pty) Ltd — formerly Antwerp Designs — AEDI (Antwerp Ecosystems Designs Ionity) |
-| **Author / Owner** | Johan Wilhelm van Antwerp · ORCID [0009-0005-7181-0347](https://orcid.org/0009-0005-7181-0347) |
-| **Location** | Centurion, Gauteng, South Africa (remote, global intent) |
-| **Tagline** | *Building Tomorrow, Today.* |
-| **Primary site** | https://www.ionity.today |
-| **Reference site** | https://www.ionity.co.za |
-| **Canonical repo** | https://github.com/Ionity-Global/ASSETS-IONITY-2026- |
-| **Public mirror** | https://github.com/AntwerpDesignsIonity/ASSETS-IONITY-2026- |
-| **Asset directory (GitHub Pages)** | https://ionity-global.github.io/ASSETS-IONITY-2026-/ |
-| **Governance** | Policy 986 AED · License AED 900 · CC BY-NC-SA 4.0 where stated |
-| **Classification** | PUBLIC |
+| **Hosted Interactive Directory (GitHub Pages)** | https://ionity-global-pty-ltd.github.io/ionity-assets/ |
+| **Indexable HTML Documentation** | https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html |
+| **GitHub Wiki** | https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki |
+| **Full JSON Catalog (`5 921` assets)** | https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json |
+| **35-Repo Ecosystem Provenance** | https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json |
+| **Digital Business Cards** | https://ionity-global-pty-ltd.github.io/ionity-assets/card/ |
+| **AI Discovery Guide (`llms.txt`)** | https://ionity-global-pty-ltd.github.io/ionity-assets/llms.txt |
 
-## Pages in this wiki
+## Wiki Guide Map
 
-| Page | What it covers |
-|---|---|
-| [Asset Catalog](Asset-Catalog) | Folder map, categories, formats, how to find and link to an asset, `assets.json` contract |
-| [Brand and Licensing](Brand-and-Licensing) | Brand colours, logo usage rules, Policy 986 AED, License AED 900 / AED 990, MIT / Apache / CC BY-NC-SA sections, trademark notice |
-| [IoT](IoT) | The related Ionity IoT · Edge AI · AIoT ecosystem these assets belong to — products, hardware stack, repositories |
-| [SEO and Indexing](SEO-and-Indexing) | Keywords, metadata, sitemap / robots / llms.txt, structured data, how search engines and AI agents should index this repository |
-| [Official Links](Official-Links) | The verified registry of every official Ionity / AEDI / Johan Wilhelm van Antwerp link |
+- [[Repository-Ecosystem]] — All 35 public Ionity Global repositories audited & consolidated
+- [[Asset-Catalog]] — Full 23-collection folder taxonomy, formats, URLs & `assets.json` schema
+- [[Brand-and-Licensing]] — Official brand colors, logo rules, Policy 986 AED & 46 consolidated licenses
+- [[AI-and-Agent-Access]] — Programmatic APIs, `assets.json`, `ecosystem-registry.json` & `llms.txt`
+- [[IoT]] — Edge AI, AIoT, IO // WAY gateway & industrial IoT hardware stack
+- [[SEO-and-Indexing]] — Schema.org `@graph`, Open Graph, XML sitemap & Google brand authority
+- [[Official-Links]] — Verified domains, ORCID `0009-0005-7181-0347`, GitHub orgs & social profiles
 
-## Quick start
+## Citation
 
-1. Open the searchable [asset directory](https://ionity-global.github.io/ASSETS-IONITY-2026-/) and search by filename, path, format or category.
-2. Use **Copy raw URL** for code and integrations, or **Download** for a local copy. Raw files resolve from `https://raw.githubusercontent.com/Ionity-Global/ASSETS-IONITY-2026-/main/<path>`.
-3. Read [Brand and Licensing](Brand-and-Licensing) before publishing, redistributing or remixing any asset.
-
-## What is in the repository
-
-| Folder | Contents |
-|---|---|
-| `brand/` | Master logos, marks, product marks, icons, swatches, design tokens, guidelines, clips and music |
-| `business-pack/` | Ready-to-use pack: logos, marks, favicon/web, social, team, documents, motion, brand system, terminal, vector, modern formats |
-| `derivatives/` | Generated size ladders — PNG, square PNG, AVIF, ICO, favicon, PWA, social scopes, posters, people, animation |
-| `assets/` | Legacy web asset tree (images, css, js, favicon, audio, videos, cookies, licences/policy/EULA text) |
-| `Ionity GIF/` | Ionity sticker & emoji packs v2.0 — WhatsApp/Telegram 512, Discord 320, emoji 128, web 800, with-card variants, `.wastickers` |
-| `ansi/` | ANSI / ASCII terminal art, banners, MOTD and bash / PowerShell / Python players |
-| `4k Walls/` | 4K wallpapers and hero backgrounds |
-| `data/` | Links registry and miscellaneous structured data |
-| `archives/`, `process/`, `scripts/` | Packed archives, process notes, catalogue generator |
-| root | Catalogue (`assets.json`, `assets.schema.json`, `CATALOG.html`), site (`index.html`, `app.js`, `styles.css`), SEO (`sitemap.xml`, `robots.txt`, `llms.txt`), licences, `CITATION.cff`, `CHANGELOG.md` |
-
-See [Asset Catalog](Asset-Catalog) for the full map.
-
-## Citing this repository
-
+```text
+Ionity Global (Pty) Ltd / AEDI (2026). Official Public Digital Asset, Metadata & License Directory.
+Author: Johan Wilhelm van Antwerp (ORCID: 0009-0005-7181-0347).
+URL: https://ionity-global-pty-ltd.github.io/ionity-assets/
+Repository: https://github.com/Ionity-Global-Pty-Ltd/ionity-assets
+Governance: Policy 986 AED | Building Tomorrow, Today.
 ```
-van Antwerp, J. W. (2026). Ionity Global / AEDI — Master Asset Repository (Version 2026) [Data set].
-Ionity (Pty) Ltd — AEDI. https://github.com/Ionity-Global/ASSETS-IONITY-2026-
-```
-
-A `CITATION.cff` is included in the repository root.
-
-## Not affiliated
-
-**Ionity** in this repository refers exclusively to **www.ionity.today** (Ionity (Pty) Ltd, South Africa). It is **not affiliated** with the European EV-charging company operating at ionity.com or related domains.
 
 ---
-*Ionity (Pty) Ltd · AEDI · Policy 986 AED · (c) 2018-2026 Antwerp Designs | Ionity (Pty) Ltd — All Rights Reserved — TM2 · Building Tomorrow, Today. · Anything is Possible with God.*
+*Ionity Global (Pty) Ltd · AEDI · Policy 986 AED · (c) 2018–2026 Antwerp Designs — All Rights Reserved — TM2 · [Hosted Directory](https://ionity-global-pty-ltd.github.io/ionity-assets/) · Not affiliated with ionity.com.*

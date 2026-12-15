@@ -1,11 +1,21 @@
-# Ionity Global (Pty) Ltd — official asset repository · Policy 986 AED
+# Ionity Global (Pty) Ltd — Official Asset & Brand Directory · Policy 986 AED
 User-agent: *
 Allow: /
 
-# AI / LLM crawlers are welcome; usage is subject to the licence terms in wiki/Brand-and-Licensing.html
+# Search & AI / LLM crawlers welcome — usage governed by Policy 986 AED (wiki/Brand-and-Licensing.html)
+User-agent: Googlebot
+Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: Bingbot
+Allow: /
 User-agent: GPTBot
 Allow: /
+User-agent: OAI-SearchBot
+Allow: /
 User-agent: ClaudeBot
+Allow: /
+User-agent: anthropic-ai
 Allow: /
 User-agent: Google-Extended
 Allow: /

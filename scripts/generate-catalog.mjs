@@ -1,6 +1,6 @@
 import { execFileSync } from 'node:child_process'
 import { existsSync, statSync, writeFileSync } from 'node:fs'
-import { extname } from 'node:path'
+import { basename, extname } from 'node:path'
 
 const repo = 'Ionity-Global-Pty-Ltd/ionity-assets'
 const branch = 'main'
@@ -23,9 +23,13 @@ const excluded = new Set([
   'llms.txt',
   'robots.txt',
   'sitemap.xml',
+  'humans.txt',
+  '.well-known/security.txt',
+  'site.webmanifest',
   'styles.css',
   'app.js',
   'scripts/generate-catalog.mjs',
+  'scripts/build-wiki.mjs',
 ])
 
 const categories = {
@@ -33,13 +37,17 @@ const categories = {
   video: new Set(['.mp4', '.mov', '.webm']),
   audio: new Set(['.mp3', '.wav', '.ogg', '.m4a']),
   document: new Set(['.pdf', '.doc', '.docx', '.md', '.vcf']),
-  metadata: new Set(['.json', '.yml', '.yaml', '.txt', '.b64', '.xml', '.webmanifest', '.cff', '.gpl']),
+  metadata: new Set(['.json', '.jsonl', '.yml', '.yaml', '.txt', '.b64', '.xml', '.webmanifest', '.cff', '.gpl', '.xmp']),
   code: new Set(['.css', '.scss', '.html', '.js', '.mjs', '.ts', '.ps1', '.py', '.sh', '.cmd']),
   archive: new Set(['.zip', '.tar', '.gz', '.7z', '.wastickers']),
 }
 
 function categoryFor(filePath) {
   const extension = extname(filePath).toLowerCase()
+  if (!extension) {
+    const base = basename(filePath).toLowerCase()
+    if (/^(license|licence|copying|notice|eula)/.test(base)) return 'document'
+  }
   return Object.entries(categories).find(([, extensions]) => extensions.has(extension))?.[0] ?? 'other'
 }
 
@@ -48,8 +56,10 @@ function encodePath(filePath) {
 }
 
 function collectionFor(filePath) {
-  const slashIndex = filePath.indexOf('/')
-  return slashIndex === -1 ? 'root' : filePath.slice(0, slashIndex)
+  const parts = filePath.split('/')
+  if (parts.length === 1) return 'root'
+  if (parts[0] === 'media' && parts.length >= 2) return `media/${parts[1]}`
+  return parts[0]
 }
 
 function getLfsFiles() {
@@ -65,7 +75,7 @@ const lfsFiles = getLfsFiles()
 
 const paths = execFileSync('git', ['-c', 'core.quotepath=false', 'ls-files', '-z'], {
   encoding: 'utf8',
-  maxBuffer: 32 * 1024 * 1024,
+  maxBuffer: 64 * 1024 * 1024,
 })
   .split('\0')
   .filter(Boolean)
@@ -80,7 +90,7 @@ const formats = {}
 
 const assets = paths.map((filePath) => {
   const encodedPath = encodePath(filePath)
-  const extension = extname(filePath).slice(1).toLowerCase() || 'file'
+  const extension = extname(filePath).slice(1).toLowerCase() || (categoryFor(filePath) === 'document' ? 'txt' : 'file')
   const name = filePath.split('/').at(-1)
   const category = categoryFor(filePath)
   const collection = collectionFor(filePath)
@@ -124,7 +134,7 @@ const sortedFormats = Object.fromEntries(
 const header = {
   schema: `${homepage}assets.schema.json`,
   name: 'Ionity Assets',
-  description: 'Official public digital asset catalog for Ionity Global (Pty) Ltd.',
+  description: 'Official public digital asset, metadata, license, and brand directory for Ionity Global (Pty) Ltd / AEDI.',
   repository: `https://github.com/${repo}`,
   homepage,
   generated_at: new Date().toISOString(),

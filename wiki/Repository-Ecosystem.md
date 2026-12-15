@@ -1,0 +1,49 @@
+# Ionity Global — Public Repository Ecosystem Registry
+
+Every **public** Ionity-owned repository across `Ionity-Global-Pty-Ltd` and `Ionity-Global` was audited via Git blob SHA and SHA-256 content hashing (strictly excluding private repos and third-party forks):
+
+- **Public repositories audited:** 35
+- **Unique non-duplicate files consolidated:** 560 (283.4 MB)
+- **Exact duplicates skipped:** 1 481
+- **Machine-readable manifest:** [`metadata/ecosystem-registry.json`](https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json)
+
+| Repository | Role | Unique Imported | Duplicates Skipped | Description |
+|---|---|---|---|---|
+| [Ionity-Global/ionity-assets-ionity-global-ionity-today](https://github.com/Ionity-Global/ionity-assets-ionity-global-ionity-today) | `asset-repo` | 9 (402 KB) | 436 | Nobify — real-time human-presence detection (24GHz mmWave + WiFi CSI) on ESP32-S3. Node server, live dashboard, tray companion, OTA + browser flasher. By Ionity Global (Pty) Ltd. |
+| [Ionity-Global/ionity-assets-ionity-global-jwva](https://github.com/Ionity-Global/ionity-assets-ionity-global-jwva) | `asset-repo` | 6 (4.6 MB) | 178 | Ionity Assets \| Digital Assets ionity Global |
+| [Ionity-Global/ionity-Mario-windows](https://github.com/Ionity-Global/ionity-Mario-windows) | `asset-repo` | 14 (561 KB) | 71 | Super Mario system-sound theme for Windows/Linux/macOS/Android by Ionity - ionity.today |
+| [Ionity-Global-Pty-Ltd/ionity-metadata](https://github.com/Ionity-Global-Pty-Ltd/ionity-metadata) | `metadata-repo` | 11 (38 KB) | 7 | Ionity Global (Pty) Ltd — AEDI brand metadata, manifests & webpage config. Mirrors Ionity-Global/Meta-Data-AEDI. Policy 986 AED. |
+| [Ionity-Global/Meta-Data-AEDI](https://github.com/Ionity-Global/Meta-Data-AEDI) | `metadata-repo` | 12 (29 KB) | 20 | AEDI - Meta-data + Ionity \| JWVA \| Ionity Global (Pty) Ltd |
+| [Ionity-Global-Pty-Ltd/.github](https://github.com/Ionity-Global-Pty-Ltd/.github) | `org-profile` | 1 (2 KB) | 0 | Ionity Global (Pty) Ltd — organization profile & community health files |
+| [Ionity-Global/.github](https://github.com/Ionity-Global/.github) | `org-profile` | 1 (2 KB) | 0 | Ionity Global — organization profile & community health files |
+| [Ionity-Global-Pty-Ltd/Book-of-Code](https://github.com/Ionity-Global-Pty-Ltd/Book-of-Code) | `product` | 4 (4 KB) | 1 | Ionity Global input and Index opensource code overall  |
+| [Ionity-Global-Pty-Ltd/cach-out-ionity-app](https://github.com/Ionity-Global-Pty-Ltd/cach-out-ionity-app) | `product` | 13 (616 KB) | 6 | CACH OUT Ionity App - privacy reset PWA for IONITY.co.za |
+| [Ionity-Global-Pty-Ltd/FANZi-by-Ionity](https://github.com/Ionity-Global-Pty-Ltd/FANZi-by-Ionity) | `product` | 42 (21.5 MB) | 2 | FANZi by Ionity (v4.8.0) — Official AI Thermal Intelligence, Smart Fan Curves, NetLimiter, RGB Studio, Power & Eco Suite for Windows. By Ionity Global (Pty) Ltd. #OFFICAL |
+| [Ionity-Global-Pty-Ltd/FANZi-IO-nity](https://github.com/Ionity-Global-Pty-Ltd/FANZi-IO-nity) | `product` | 2 (1 KB) | 1 | FANZi IO-nity — AI Thermal Intelligence, Smart Fan Control, RGB Lighting & System Health Monitoring for Windows. By Ionity Global (Pty) Ltd. |
+| [Ionity-Global-Pty-Ltd/IO-Combat](https://github.com/Ionity-Global-Pty-Ltd/IO-Combat) | `product` | 29 (10.3 MB) | 4 | IO-COMBAT - original Ionity 2D arcade fighter in one HTML file. Play at ionity.fun/combat. Policy 986 AED - AED 900 |
+| [Ionity-Global-Pty-Ltd/IO-Man](https://github.com/Ionity-Global-Pty-Ltd/IO-Man) | `product` | 64 (15.8 MB) | 3 | Public Project Internal MEME |
+| [Ionity-Global-Pty-Ltd/ionity-central](https://github.com/Ionity-Global-Pty-Ltd/ionity-central) | `product` | 9 (1.5 MB) | 171 | Ionity Central — Enterprise Unified Workspace, CRM Pipeline, SCRUM Sprint Hub, Moveable Video Camera, P2P Screenshare & Local Tiny AI with Google Cloud Always-Free VM & Firebase Hosting. |
+| [Ionity-Global-Pty-Ltd/ionity-control-center-icc](https://github.com/Ionity-Global-Pty-Ltd/ionity-control-center-icc) | `product` | 4 (14 KB) | 0 | Ionity Control Center (iCC) - one unified list for everything that glows or spins in your PC. Open RGB+fan SDK, Lumina AI scene director, icc.exe CLI. Apache-2.0, by Ionity Global (Pty) Ltd. |
+| [Ionity-Global-Pty-Ltd/ionity-local-drive](https://github.com/Ionity-Global-Pty-Ltd/ionity-local-drive) | `product` | 7 (119 KB) | 4 | Ionity Local Drive — Wi-Fi share drive, PasteZone & AI file hub. Turns any Windows, Linux or Raspberry Pi machine into a secure local share drive with scan-to-pair access, encrypted vault, previews, sync & WebDAV. Source-available. |
+| [Ionity-Global-Pty-Ltd/Ionity-NoMore](https://github.com/Ionity-Global-Pty-Ltd/Ionity-NoMore) | `product` | 35 (291 KB) | 4 | Privacy-first mobile cleanup and peer-to-peer Safety Circle for South Africa |
+| [Ionity-Global-Pty-Ltd/ionity-note](https://github.com/Ionity-Global-Pty-Ltd/ionity-note) | `product` | 1 (3 KB) | 4 | Ionity Note - push notes and OTA firmware to the Ionity scripture display |
+| [Ionity-Global-Pty-Ltd/ionity-openrouter-studio](https://github.com/Ionity-Global-Pty-Ltd/ionity-openrouter-studio) | `product` | 18 (2.9 MB) | 4 | Ionity Global OpenRouter Studio - full-stack GUI for the OpenRouter API. AES-256-GCM key vault, multimodal chat with vision and reasoning (stealth/ox-alpha, o-series, R1), OCR for images, video and scanned PDFs, and retrieval-grounded RAG projects with on-device embeddings. By Ionity Global (Pty) Ltd \| AEDI \| Policy 986 AED. |
+| [Ionity-Global-Pty-Ltd/light-of-the-world](https://github.com/Ionity-Global-Pty-Ltd/light-of-the-world) | `product` | 3 (635 B) | 0 | Botanical candles and essential oils, hand-poured in Centurion, South Africa. |
+| [Ionity-Global-Pty-Ltd/MM-ionity](https://github.com/Ionity-Global-Pty-Ltd/MM-ionity) | `product` | 80 (190.8 MB) | 91 | MojaMind (MM-ionity) — Creative Resilience Intervention PWA by Ionity Global (Pty) Ltd & Antwerp Designs. |
+| [Ionity-Global-Pty-Ltd/ProGramerly](https://github.com/Ionity-Global-Pty-Ltd/ProGramerly) | `product` | 69 (21.6 MB) | 4 | Software Stack for Ai and Realted Software Dev - By Ionity Global (Pty) Ltd |
+| [Ionity-Global-Pty-Ltd/WISP](https://github.com/Ionity-Global-Pty-Ltd/WISP) | `product` | 8 (1.1 MB) | 3 | WISP - Aura Wisp by Ionity: a glowing, colour-changeable aura around the active window and active screen. Windows, macOS, Linux. Tray app, installer + portable. Policy 986 AED |
+| [Ionity-Global/ionity-bench](https://github.com/Ionity-Global/ionity-bench) | `product` | 23 (541 KB) | 5 | Ionity Bench - the Ionity Global benchmarking platform for edge, IoT, AI and server hardware. Built on the Phoronix Test Suite backend (GPL-3.0). |
+| [Ionity-Global/Ionity-EDGE-VIEW](https://github.com/Ionity-Global/Ionity-EDGE-VIEW) | `product` | 11 (662 KB) | 12 | Raspberry Pi Pico 2W + Waveshare 10.1 DVI Display - EDGE-VIEW firmware by IO-nity |
+| [Ionity-Global/ionity-k10-edge](https://github.com/Ionity-Global/ionity-k10-edge) | `product` | 8 (33 KB) | 17 | IonityEdge K10 — UNIHIKER K10 (ESP32-S3) edge-AI: sensory-frontend firmware, FastAPI Edge Brain, and web installer. Policy 986 AED. |
+| [Ionity-Global/picolink](https://github.com/Ionity-Global/picolink) | `product` | 1 (713 B) | 7 | IONITY PicoLink - turn a Raspberry Pi Pico W into a plug-and-play USB Bluetooth Classic + BLE dongle with OLED status display, logs and a cross-platform companion console. Native drivers on Windows & Linux. |
+| [Ionity-Global/the-valley-releases](https://github.com/Ionity-Global/the-valley-releases) | `product` | 2 (203 KB) | 0 | The Valley (UE5 MMORPG by Ionity) - release channel: latest.json, patch manifests, auto-updater sources and release CI. Policy 986 AED. |
+| [Ionity-Global/WRC-Record-Combat-Ionity](https://github.com/Ionity-Global/WRC-Record-Combat-Ionity) | `product` | 13 (894 KB) | 1 | WRC - WoW Record Combat by Ionity: WoW addon + Python/FFmpeg recorder that auto-records PvP when the opposite faction appears. |
+| [Ionity-Global/ionity-css-and-theme](https://github.com/Ionity-Global/ionity-css-and-theme) | `theme-repo` | 4 (18 KB) | 2 | Ionity CSS design system & theme — design tokens, components, brand colours, web and app stylesheets. POL-986-AED · ionity.today |
+| [Ionity-Global-Pty-Ltd/ionity-co-za](https://github.com/Ionity-Global-Pty-Ltd/ionity-co-za) | `website` | 8 (223 KB) | 115 | Ionity Global (Pty) Ltd — ionity.co.za website. Mirrors Ionity-Global/ionity-web. Policy 986 AED. |
+| [Ionity-Global-Pty-Ltd/ionity-today](https://github.com/Ionity-Global-Pty-Ltd/ionity-today) | `website` | 18 (1.7 MB) | 28 | Ionity Global (Pty) Ltd — www.ionity.today official website, 2026 Q3+ remaster. Mirrors Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus. Policy 986 AED. |
+| [Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus](https://github.com/Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus) | `website` | 29 (6.9 MB) | 35 | Ionity Global official website — 2026 Q3+ remaster. Native-AI · AIoT · Cloud · Edge · Audit & Forensics. Immersive build with a live on-device Edge Micro-Audit. www.ionity.today |
+| [Ionity-Global/ionity-official-website](https://github.com/Ionity-Global/ionity-official-website) | `website` | 1 (95 KB) | 122 | Ionity official website — static site (mirrored from Ionity-offical-werbsite). Served via GitHub Pages on default github.io URL. |
+| [Ionity-Global/ionity-web](https://github.com/Ionity-Global/ionity-web) | `website` | 0 (0 B) | 123 | Ionity official website — v1.1 premium B2B enhancement (premium loader, cinematic transitions, opt-in audio, crawlable ionity.co.za cross-links, Consent Mode v2 fixes). Served on GitHub Pages. |
+
+---
+*Ionity Global (Pty) Ltd · AEDI · Policy 986 AED · (c) 2018–2026 Antwerp Designs — All Rights Reserved — TM2 · [Hosted Directory](https://ionity-global-pty-ltd.github.io/ionity-assets/) · Not affiliated with ionity.com.*

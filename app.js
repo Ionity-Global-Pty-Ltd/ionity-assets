@@ -66,18 +66,27 @@ const CATEGORY_LABELS = {
 const COLLECTION_META = {
   brand: { title: 'Brand Identity', desc: 'Official Ionity Global & AEDI logos, marks, swatches, tokens, clips & music.' },
   'business-pack': { title: 'Business Pack', desc: 'Curated 12-folder press, partner, logo, vector, team & portfolio kit.' },
+  licenses: { title: 'Licenses & Policy', desc: 'Consolidated, deduplicated licenses, Policy 986 AED, EULAs, SECURITY & CITATION files.' },
+  metadata: { title: 'Metadata & Registries', desc: 'Cross-repo manifests, Meta-Data-AEDI, org profiles, SEO metadata & ecosystem registry.' },
+  themes: { title: 'CSS Themes & Tokens', desc: 'Ionity CSS design system, color palettes, CSS variables & cross-repo themes.' },
+  'media/images': { title: 'Product & Web Images', desc: 'Non-duplicate PNG, JPG, WEBP & AVIF logos, artwork & screenshots across 35 public repos.' },
+  'media/vectors': { title: 'Product Vectors (SVG)', desc: 'Scalable SVG product marks, diagrams & interface icons consolidated across repos.' },
+  'media/icons': { title: 'App Icons & Favicons', desc: 'Unique Windows .ico icons & web favicons across public Ionity apps.' },
+  'media/motion': { title: 'Motion & Video Clips', desc: 'Deduplicated GIF, MP4 & WEBM demos and animated product assets.' },
+  'media/documents': { title: 'Standards & Documents', desc: 'Consolidated PDF & DOCX manuals, standards & technical documents.' },
+  'media/fonts': { title: 'Typography & Fonts', desc: 'Bundled TTF, OTF & WOFF2 brand font files.' },
   'Ionity GIF': { title: 'Ionity GIF & Stickers', desc: 'Animated stickers, WhatsApp, Telegram & Discord packs, emojis & master ZIP.' },
   '4k Walls': { title: '4K Wallpapers', desc: 'High-resolution desktop backdrops and brand scenes.' },
   card: { title: 'Digital Cards', desc: 'Interactive HTML business cards, QR codes, signatures & vCards.' },
   derivatives: { title: 'Web & Social Derivatives', desc: 'Sized PNG, AVIF, PWA, favicon, ICO, poster & social exports.' },
   assets: { title: 'Core Media & Licenses', desc: 'Primary media assets, videos, audio clips & governance texts.' },
   ansi: { title: 'ANSI & Terminal Art', desc: 'Retro ANSI/ASCII logos, banners & terminal scripts.' },
-  wiki: { title: 'Documentation Wiki', desc: 'Indexable HTML & Markdown brand, IoT, SEO & Policy 986 AED docs.' },
+  wiki: { title: 'Documentation Wiki', desc: 'Indexable HTML & Markdown brand, Ecosystem, IoT, SEO & Policy 986 AED docs.' },
   archives: { title: 'Archives', desc: 'Packaged media and asset archive bundles.' },
   data: { title: 'Data & Link Registries', desc: 'Official verified links, manifests & machine metadata.' },
   process: { title: 'Process & Briefings', desc: 'Scope visualisations, briefings & architecture mindmaps.' },
   'Mario Sounds': { title: 'Sound Effects', desc: 'Retro sound-effect assets.' },
-  root: { title: 'Root Highlights', desc: 'Top-level portfolios, animated cards, banners, icons & license files.' },
+  root: { title: 'Root Highlights', desc: 'Top-level portfolios, software standards, animated cards, banners & icons.' },
 }
 
 const COLLECTION_ORDER = Object.keys(COLLECTION_META)
@@ -160,7 +169,9 @@ function featuredScore(asset) {
   if (asset.collection === 'root' && (asset.format === 'pdf' || asset.format === 'gif' || n.includes('ionity') || n.includes('aedi'))) return 10
   if (p.startsWith('brand/')) return 12
   if (p.startsWith('business-pack/')) return 15
+  if (p.startsWith('media/vectors/') || p.startsWith('media/images/')) return 18
   if (p.startsWith('Ionity GIF/') && asset.category === 'image') return 20
+  if (p.startsWith('themes/') || p.startsWith('licenses/') || p.startsWith('metadata/')) return 22
   if (p.startsWith('assets/') && (asset.category === 'image' || asset.category === 'video' || asset.category === 'audio')) return 24
   if (p.startsWith('derivatives/posters/') || p.startsWith('derivatives/social/')) return 30
   if (asset.category === 'image') return 40
