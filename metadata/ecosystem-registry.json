@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-15T15:04:56.560Z",
+  "generated_at": "2026-12-15T16:23:25.659Z",
   "canonical_repository": "https://github.com/Ionity-Global-Pty-Ltd/ionity-assets",
   "homepage": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
   "governance": "Policy 986 AED",
-  "public_repos_audited": 35,
+  "public_repos_audited": 60,
   "summary": {
-    "imported_unique_files": 560,
-    "imported_bytes": 297132661,
-    "duplicates_skipped_git_sha": 1477,
-    "duplicates_skipped_content_hash": 4,
-    "total_duplicates_skipped": 1481,
-    "oversized_skipped": 7,
+    "imported_unique_files": 666,
+    "imported_bytes": 326374449,
+    "duplicates_skipped_git_sha": 2355,
+    "duplicates_skipped_content_hash": 33,
+    "total_duplicates_skipped": 2388,
+    "oversized_skipped": 12,
     "failed_downloads": 0,
     "by_classification": {
-      "licenses": 45,
-      "media/images": 358,
-      "media/documents": 10,
+      "licenses": 62,
+      "media/images": 403,
+      "media/documents": 12,
       "media/motion": 45,
-      "metadata": 50,
+      "metadata": 73,
       "themes": 6,
-      "media/icons": 15,
-      "media/vectors": 26,
+      "media/icons": 16,
+      "media/vectors": 44,
       "media/fonts": 5
     }
   },
@@ -4654,6 +4654,1187 @@
       ],
       "deduplicated_files": 17,
       "imported_bytes": 33579
+    },
+    {
+      "full_name": "Antwerp-Ecosystem-Designs-Ionity/ionity-assets",
+      "owner": "Antwerp-Ecosystem-Designs-Ionity",
+      "name": "ionity-assets",
+      "slug": "aedi-ionity-assets",
+      "kind": "asset-repo",
+      "description": "general assets ionity (Pty) Ltd and Ionity Global (Pty) Ltd",
+      "homepage": "",
+      "url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity/ionity-assets",
+      "default_branch": "main-Ionity",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-06-21T10:25:08Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 417,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite",
+      "owner": "Antwerp-Ecosystem-Designs-Ionity",
+      "name": "Ionity-offical-werbsite",
+      "slug": "aedi-ionity-offical-werbsite",
+      "kind": "website",
+      "description": "Website Ionity | Ionity (Pty) Ltd | Johan Wilhelm van Antwerp",
+      "homepage": "",
+      "url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite",
+      "default_branch": "master",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-06T15:18:08Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-dashboard.webp",
+          "source_path": "assets/v2/img/hero-dashboard.webp",
+          "classification": "media/images",
+          "bytes": 21526,
+          "sha256": "e16cc9bdd2e50e02402bd40fca04c66a532071a5bf7806c91ccae8b2e877d9a3"
+        },
+        {
+          "path": "metadata/aedi-ionity-offical-werbsite/robots.txt",
+          "source_path": "robots.txt",
+          "classification": "metadata",
+          "bytes": 1196,
+          "sha256": "e7a5f90b474664922373d3ee529b7ae89f3a9c508156b0120b8a07073ebeb05a"
+        },
+        {
+          "path": "licenses/aedi-ionity-offical-werbsite/terms.html",
+          "source_path": "terms.html",
+          "classification": "licenses",
+          "bytes": 39488,
+          "sha256": "99d11b996301b02744269aa42f4a5cbbd0160f86d6d4cd58157a9cdf56df11a2"
+        },
+        {
+          "path": "licenses/aedi-ionity-offical-werbsite/privacy.html",
+          "source_path": "privacy.html",
+          "classification": "licenses",
+          "bytes": 39845,
+          "sha256": "8309a87673bb1d9288dc286a0116fb54c479de2ce6187c46b3a03d49fc3e49c3"
+        },
+        {
+          "path": "licenses/aedi-ionity-offical-werbsite/license.html",
+          "source_path": "license.html",
+          "classification": "licenses",
+          "bytes": 96071,
+          "sha256": "bff1d6a05eaa6f455188ed942fa32163b8996529488e84e9a14c4915b7c402b4"
+        },
+        {
+          "path": "media/images/aedi-ionity-offical-werbsite/assets/v2/img/hero-aim-board.webp",
+          "source_path": "assets/v2/img/hero-aim-board.webp",
+          "classification": "media/images",
+          "bytes": 65840,
+          "sha256": "42c8509f7fc8504e9ddcb381f8545ecc56d9b63259bb61fc6d6aa46e67f272f9"
+        }
+      ],
+      "deduplicated_files": 138,
+      "imported_bytes": 263966
+    },
+    {
+      "full_name": "Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI",
+      "owner": "Antwerp-Ecosystem-Designs-Ionity",
+      "name": "Meta-Data-AEDI",
+      "slug": "aedi-meta-data-aedi",
+      "kind": "metadata-repo",
+      "description": "AEDI - Meta-data + Ionity | JWVA",
+      "homepage": "",
+      "url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI",
+      "default_branch": "main",
+      "license": "MIT",
+      "pushed_at": "2026-06-10T23:46:23Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 17,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "Antwerp-Ecosystem-Designs-Ionity/-i3",
+      "owner": "Antwerp-Ecosystem-Designs-Ionity",
+      "name": "-i3",
+      "slug": "aedi--i3",
+      "kind": "product",
+      "description": "Break the Cycle | New AÏoT Browser for all.",
+      "homepage": "",
+      "url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity/-i3",
+      "default_branch": "main",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-08-19T20:06:32Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "licenses/aedi--i3/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 948,
+          "sha256": "72b203d19f6de97d4c4776143bfa5baca4bf7e2959198fc324bfbdb979a5af6d"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 948
+    },
+    {
+      "full_name": "Antwerp-Ecosystem-Designs-Ionity/Hellion-site",
+      "owner": "Antwerp-Ecosystem-Designs-Ionity",
+      "name": "Hellion-site",
+      "slug": "aedi-hellion-site",
+      "kind": "website",
+      "description": "Hellion website",
+      "homepage": "",
+      "url": "https://github.com/Antwerp-Ecosystem-Designs-Ionity/Hellion-site",
+      "default_branch": "main",
+      "license": null,
+      "pushed_at": "2026-05-18T04:33:02Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 0,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/.ionity-assets",
+      "owner": "AntwerpDesignsIonity",
+      "name": ".ionity-assets",
+      "slug": "adi-dot-ionity-assets",
+      "kind": "asset-repo",
+      "description": "Assets public of ionity.today | Ionity Global (Pty) Ltd and related",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/.ionity-assets",
+      "default_branch": "Root-Main",
+      "license": "MIT",
+      "pushed_at": "2026-05-10T23:28:23Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "media/vectors/adi-dot-ionity-assets/icons/ionity-favicon.svg",
+          "source_path": "icons/ionity-favicon.svg",
+          "classification": "media/vectors",
+          "bytes": 353,
+          "sha256": "569c092e550eafcece0c3973c84c6b759cb60c11e0a68fc410859b198ba968e6"
+        },
+        {
+          "path": "media/vectors/adi-dot-ionity-assets/logos/ionity-logo-dark.svg",
+          "source_path": "logos/ionity-logo-dark.svg",
+          "classification": "media/vectors",
+          "bytes": 564,
+          "sha256": "bd4c35cded8d0eb88c50ed68c93cbeae400fbbbddf3c9462914323902e71ad0d"
+        },
+        {
+          "path": "licenses/adi-dot-ionity-assets/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 1087,
+          "sha256": "92c914077e5b49098eecd55a4e3ef381834ce2f8c29391916992e1e4f43e31a3"
+        },
+        {
+          "path": "media/vectors/adi-dot-ionity-assets/icons/ionity-icon.svg",
+          "source_path": "icons/ionity-icon.svg",
+          "classification": "media/vectors",
+          "bytes": 348,
+          "sha256": "59831fd278803add3a53e2833495641eb91ac59e214be58e8b55719827730d0b"
+        },
+        {
+          "path": "media/vectors/adi-dot-ionity-assets/logos/ionity-logo-light.svg",
+          "source_path": "logos/ionity-logo-light.svg",
+          "classification": "media/vectors",
+          "bytes": 566,
+          "sha256": "695c43b75a9ba743c31056ff89e0dba9ed155237c9569e7e62eb139a6dd32818"
+        },
+        {
+          "path": "metadata/adi-dot-ionity-assets/manifest.json",
+          "source_path": "manifest.json",
+          "classification": "metadata",
+          "bytes": 2021,
+          "sha256": "5a4186574f0ae876c4bec6390c9aa9e0cb1fe4fc9f1e0a03ee06146a757ab123"
+        },
+        {
+          "path": "media/vectors/adi-dot-ionity-assets/logos/ionity-logo-primary.svg",
+          "source_path": "logos/ionity-logo-primary.svg",
+          "classification": "media/vectors",
+          "bytes": 550,
+          "sha256": "419a28a3892b09e37a347b8da6b844f5567bd0ef329db1f7db6a2271fd5765ff"
+        },
+        {
+          "path": "metadata/adi-dot-ionity-assets/metadata.json",
+          "source_path": "metadata.json",
+          "classification": "metadata",
+          "bytes": 1229,
+          "sha256": "aebc29ee8195fab976341bc2f96084c54cb164764b7b9048942d85bcab8273b1"
+        }
+      ],
+      "deduplicated_files": 52,
+      "imported_bytes": 6718
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/ionity-assets1",
+      "owner": "AntwerpDesignsIonity",
+      "name": "ionity-assets1",
+      "slug": "adi-ionity-assets1",
+      "kind": "asset-repo",
+      "description": "Official Ionity Global digital asset directory with human and AI-readable catalogs",
+      "homepage": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
+      "url": "https://github.com/AntwerpDesignsIonity/ionity-assets1",
+      "default_branch": "main",
+      "license": "MIT",
+      "pushed_at": "2026-08-05T22:45:25Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "metadata/adi-ionity-assets1/assets.schema.json",
+          "source_path": "assets.schema.json",
+          "classification": "metadata",
+          "bytes": 1454,
+          "sha256": "c99de7ea0b0d8c57a957466a24747ec7d8403b21beb2a34dcdadbcd701a26d15"
+        },
+        {
+          "path": "metadata/adi-ionity-assets1/assets.json",
+          "source_path": "assets.json",
+          "classification": "metadata",
+          "bytes": 127943,
+          "sha256": "4fb8e70ed3cb167e407b44bfed9b4766497a1efecf0ff85ce52ed88d9a841881"
+        },
+        {
+          "path": "metadata/adi-ionity-assets1/llms.txt",
+          "source_path": "llms.txt",
+          "classification": "metadata",
+          "bytes": 1135,
+          "sha256": "0c8e1a742cca46cde94a7b86797dafab4f6ef168d86c3caf1a46bf1e1181cd55"
+        },
+        {
+          "path": "metadata/adi-ionity-assets1/robots.txt",
+          "source_path": "robots.txt",
+          "classification": "metadata",
+          "bytes": 98,
+          "sha256": "1df01bf59102d216a2b4dcba2069fd69f8bb6098b69e454fd18c31125aeac073"
+        },
+        {
+          "path": "metadata/adi-ionity-assets1/links-ionity-global-johan-wilhelm-van-antwerp.txt",
+          "source_path": "links-ionity-global-johan-wilhelm-van-antwerp.txt",
+          "classification": "metadata",
+          "bytes": 101666,
+          "sha256": "5dc24297527b6d68bea4d3b0c6561789853d80cfb7fca708e3aafb6fd5e9dc90"
+        },
+        {
+          "path": "metadata/adi-ionity-assets1/sitemap.xml",
+          "source_path": "sitemap.xml",
+          "classification": "metadata",
+          "bytes": 531,
+          "sha256": "70d3588cca8f2073b23961a7116548841e622fdf469024c33603cf15c9692817"
+        }
+      ],
+      "deduplicated_files": 215,
+      "imported_bytes": 232827
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/Metadata",
+      "owner": "AntwerpDesignsIonity",
+      "name": "Metadata",
+      "slug": "adi-metadata",
+      "kind": "metadata-repo",
+      "description": "METADATA",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/Metadata",
+      "default_branch": "Root-Main",
+      "license": "MIT",
+      "pushed_at": "2026-07-07T05:24:54Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "metadata/adi-metadata/README.md",
+          "source_path": "README.md",
+          "classification": "metadata",
+          "bytes": 10003,
+          "sha256": "b96f1f240c2f7951113b26f165be59578c0b29ed354f2e98345f676648546347"
+        },
+        {
+          "path": "media/documents/adi-metadata/assets/Images/End-User License Agreement (EULA) Ionity.pdf",
+          "source_path": "assets/Images/End-User License Agreement (EULA) Ionity.pdf",
+          "classification": "media/documents",
+          "bytes": 777750,
+          "sha256": "79c5744801efcea4a90dbe71fc174d9570be71355b21403e17779cf38b5b2a3c"
+        },
+        {
+          "path": "licenses/adi-metadata/assets/Images/License-Ionity Global.txt",
+          "source_path": "assets/Images/License-Ionity Global.txt",
+          "classification": "licenses",
+          "bytes": 5846,
+          "sha256": "4867b358eee31474d19bbd5747b1bbacecd473b107b2a4b622e665211abe6d51"
+        },
+        {
+          "path": "media/vectors/adi-metadata/assets/Images/ai-m-custom-ionity-pcb.svg",
+          "source_path": "assets/Images/ai-m-custom-ionity-pcb.svg",
+          "classification": "media/vectors",
+          "bytes": 2177047,
+          "sha256": "0b251d4cc0151fe81365072e2f628df8d2070c588c60f2bff576e001b5d01273"
+        },
+        {
+          "path": "media/images/adi-metadata/assets/Images/johan-origin-retro.png",
+          "source_path": "assets/Images/johan-origin-retro.png",
+          "classification": "media/images",
+          "bytes": 247080,
+          "sha256": "8c5fe13f3a2b7de417966005d3095a80309c270f78ed707faf62635168885556"
+        },
+        {
+          "path": "media/icons/adi-metadata/favicon.ico",
+          "source_path": "favicon.ico",
+          "classification": "media/icons",
+          "bytes": 1266,
+          "sha256": "2ecbb12af49bf1ef8ff20c237917c4827c6c50e395ff357e7e98407cf9a4620d"
+        },
+        {
+          "path": "media/documents/adi-metadata/assets/Images/ESG-Report-2022-23.pdf",
+          "source_path": "assets/Images/ESG-Report-2022-23.pdf",
+          "classification": "media/documents",
+          "bytes": 12360293,
+          "sha256": "279e0a3b0921c32887f701db5fe006d35de6523cad4aa95600d1fb17d61bc6d8"
+        },
+        {
+          "path": "metadata/adi-metadata/gateway.html",
+          "source_path": "gateway.html",
+          "classification": "metadata",
+          "bytes": 9137,
+          "sha256": "3159ac8bccbf14627e70ea19b9e0a5f4baf5dfb4f58a02662d70ecc18b51bc03"
+        },
+        {
+          "path": "metadata/adi-metadata/index.html",
+          "source_path": "index.html",
+          "classification": "metadata",
+          "bytes": 34232,
+          "sha256": "ec166b02c89aac4ba32c7786cd77a42da4ab01f96d125b514e7027c37b9043a1"
+        },
+        {
+          "path": "metadata/adi-metadata/ionity.today.xmp",
+          "source_path": "ionity.today.xmp",
+          "classification": "metadata",
+          "bytes": 2030,
+          "sha256": "4b1ce76ca8fb7fdd9e1b60c0e3c55c11a655c7670f17ee34770ebb6e80919bfe"
+        },
+        {
+          "path": "metadata/adi-metadata/ionity.yaml",
+          "source_path": "ionity.yaml",
+          "classification": "metadata",
+          "bytes": 1566,
+          "sha256": "076fe60493e1525c60e4df2f2db6d7071a5a439d48e2445ae5fbddf5b34209bd"
+        },
+        {
+          "path": "licenses/adi-metadata/license.html",
+          "source_path": "license.html",
+          "classification": "licenses",
+          "bytes": 14225,
+          "sha256": "d16eedf44b2de6e05ad5d8e717d3a788717283ce738d628997f9c4a62ba51ee2"
+        },
+        {
+          "path": "media/vectors/adi-metadata/assets/Images/logo-ionity-clouds.svg",
+          "source_path": "assets/Images/logo-ionity-clouds.svg",
+          "classification": "media/vectors",
+          "bytes": 2199766,
+          "sha256": "3e71c9f28a9df3524ca8917dbe22ef825a721926101ea3d6f7363b161bb5b530"
+        },
+        {
+          "path": "metadata/adi-metadata/metadata.md",
+          "source_path": "metadata.md",
+          "classification": "metadata",
+          "bytes": 4586,
+          "sha256": "f2291f6f281c818f05c75fa7cce68e960b54971c704b1b39eb174ced3bc68ffd"
+        },
+        {
+          "path": "metadata/adi-metadata/requirements.md",
+          "source_path": "requirements.md",
+          "classification": "metadata",
+          "bytes": 2706,
+          "sha256": "4caa9896d7874adfed385fb28f9f293b3e331ad09b99d06fc9b30cd27f1ce533"
+        },
+        {
+          "path": "metadata/adi-metadata/policy.html",
+          "source_path": "policy.html",
+          "classification": "metadata",
+          "bytes": 13480,
+          "sha256": "7b7fb7327f83643b956b61d8b4e90bb91796b3b3b13da407d68879eb1dd0c48f"
+        },
+        {
+          "path": "metadata/adi-metadata/wiki.md",
+          "source_path": "wiki.md",
+          "classification": "metadata",
+          "bytes": 611,
+          "sha256": "80e210c51d213eb7fb021dabd1c72b120ef274cf5b3540f91cc217c0e97b690b"
+        },
+        {
+          "path": "media/vectors/adi-metadata/assets/Images/Eagle logo Ionity ECOSYSTEMS ionity world.svg",
+          "source_path": "assets/Images/Eagle logo Ionity ECOSYSTEMS ionity world.svg",
+          "classification": "media/vectors",
+          "bytes": 7252758,
+          "sha256": "7cb1f5aca21be098966362bea72af83a387656c646d1988eec7035d086c390a1"
+        }
+      ],
+      "deduplicated_files": 54,
+      "imported_bytes": 25114382
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs",
+      "owner": "AntwerpDesignsIonity",
+      "name": "POLICY-986-AED---Antwerp-Designs",
+      "slug": "adi-policy-986-aed---antwerp-designs",
+      "kind": "policy-repo",
+      "description": "Policy 986 AEDi - Creative Commons 4.0 BY-NC-SA ON PERSONAL and NON profit and/or GAIN in anyway. Commercial and  gain and use must be obtained by Author: Johan Wilhelm van Antwerp , Born Rustenburg 1990. In writing PEN. ",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs",
+      "default_branch": "Root-Main",
+      "license": "Apache-2.0",
+      "pushed_at": "2026-02-27T20:40:57Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "licenses/adi-policy-986-aed---antwerp-designs/META-DATA-Complete.md",
+          "source_path": "META-DATA-Complete.md",
+          "classification": "licenses",
+          "bytes": 4651,
+          "sha256": "7dfe87c7226f23518a6d5e942b2cf639add0fb1f42be6bb43c76f7d302238594"
+        },
+        {
+          "path": "licenses/adi-policy-986-aed---antwerp-designs/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 11357,
+          "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+        },
+        {
+          "path": "licenses/adi-policy-986-aed---antwerp-designs/README.md",
+          "source_path": "README.md",
+          "classification": "licenses",
+          "bytes": 4656,
+          "sha256": "7b304747da25e35f503e0485cf24ed11b98ea2cae6e58472b9ae2391d406f588"
+        },
+        {
+          "path": "licenses/adi-policy-986-aed---antwerp-designs/index.html",
+          "source_path": "index.html",
+          "classification": "licenses",
+          "bytes": 15803,
+          "sha256": "badd220bee9d64cd3a6adf7fe4eb3de9095ebdd1c56017a7c2c7f9e4ba87be2a"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 36467
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/AEDI-METADATAEDITOR",
+      "owner": "AntwerpDesignsIonity",
+      "name": "AEDI-METADATAEDITOR",
+      "slug": "adi-aedi-metadataeditor",
+      "kind": "metadata-repo",
+      "description": "MAD-Metadata-Antwerp-Designs Web Application  {Version 7(Starting)}",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/AEDI-METADATAEDITOR",
+      "default_branch": "Antwerpdesigns-Seed-Root-Main",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-02-10T13:51:08Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "metadata/adi-aedi-metadataeditor/README.md",
+          "source_path": "README.md",
+          "classification": "metadata",
+          "bytes": 3472,
+          "sha256": "2d83a9f69faa20c91dfcf077a005b7d6fbabbaebf0c65986889f800dc7a13050"
+        },
+        {
+          "path": "licenses/adi-aedi-metadataeditor/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 3759,
+          "sha256": "29b584875e281e93db940cefe56d238da54bce72181dc4deec799a63138e8149"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 7231
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity",
+      "owner": "AntwerpDesignsIonity",
+      "name": "AntwerpEcosystemsDesignsIonity",
+      "slug": "adi-antwerpecosystemsdesignsionity",
+      "kind": "metadata-repo",
+      "description": "AEDI",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity",
+      "default_branch": "Root-Main",
+      "license": null,
+      "pushed_at": "2025-12-15T09:37:35Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "metadata/adi-antwerpecosystemsdesignsionity/README.md",
+          "source_path": "README.md",
+          "classification": "metadata",
+          "bytes": 38,
+          "sha256": "7a518969973086bc5f2f6ec65fb0f899a19f4ed210d303b8f1a475500d9cf84e"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 38
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/FANZi",
+      "owner": "AntwerpDesignsIonity",
+      "name": "FANZi",
+      "slug": "adi-fanzi",
+      "kind": "product",
+      "description": "Fan Control and Hardware Monitoring Program | Cross Platform | Windows, Linux , Mac, No Adds. Free | Simple layout , Low System Usage",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/FANZi",
+      "default_branch": "Root-Main",
+      "license": "MIT",
+      "pushed_at": "2026-12-08T09:45:04Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 5,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/Gate-Flame",
+      "owner": "AntwerpDesignsIonity",
+      "name": "Gate-Flame",
+      "slug": "adi-gate-flame",
+      "kind": "product",
+      "description": "",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/Gate-Flame",
+      "default_branch": "main",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-08-17T11:58:47Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "licenses/adi-gate-flame/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 2166,
+          "sha256": "fac022153847b34d0dfe91901d451dd3e03ab06df278cce711c14b89710f2c70"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-land-mdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-land-mdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 7144,
+          "sha256": "d8884085307ab9a63f7437a380792124d1d6c19a4c658771237f82a945bdea95"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-land-hdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-land-hdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 13623,
+          "sha256": "66d60fee08906f33d746af2909989646e653e0ca2ed1aa3b4b1775f445f5138f"
+        },
+        {
+          "path": "licenses/adi-gate-flame/SECURITY.md",
+          "source_path": "SECURITY.md",
+          "classification": "licenses",
+          "bytes": 4763,
+          "sha256": "3fb239bdd7d40422122499909264cbbe0f6a7c8550001b84702ff2f0c8097dee"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-land-xhdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-land-xhdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 14937,
+          "sha256": "b949e93583517c04021b0a6f01b81ce83fce3b70b23945cb94271273725e4521"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-land-xxhdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-land-xxhdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 22726,
+          "sha256": "c79dc37908995efe694658c75ddd84962d79c4e57de0b6651ca97279a7002c7f"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-land-xxxhdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-land-xxxhdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 26008,
+          "sha256": "8e84699c7e2ec653b7f3191c4b4a813cb4dd3344ac316b2f1d4be051fe25184d"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-port-hdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-port-hdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 13922,
+          "sha256": "d27c7564b76150a78707940f48bd54b9b67ee207b5a184ef107bec45c570c3f4"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-port-mdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-port-mdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 7352,
+          "sha256": "f65a5f7940609d4544b50ce43ca4674cca1224d3bc18525fb56171028899bc1b"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-port-xxhdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-port-xxhdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 21017,
+          "sha256": "5cb7983b166e0398a74889213ac9697f86ff771109aa4ceda0701a4883b1c525"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-port-xxxhdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-port-xxxhdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 25883,
+          "sha256": "b9d3edd3d929998fe9a64de8c330c1e71510da1a733c6e8dafd69ab76774d158"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/drawable-port-xhdpi/splash.png",
+          "source_path": "android/app/src/main/res/drawable-port-xhdpi/splash.png",
+          "classification": "media/images",
+          "bytes": 15891,
+          "sha256": "1fc35d95919a35eeb9069950ec4346ad1b6f7c7756b04ed6ad50d8c6b4697e50"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+          "source_path": "android/app/src/main/res/mipmap-hdpi/ic_launcher.png",
+          "classification": "media/images",
+          "bytes": 4948,
+          "sha256": "beebf498a0b8f7a076c01052918a8bd9c68ac4ccd5940bf692ae6b1ef7674ccb"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+          "source_path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_foreground.png",
+          "classification": "media/images",
+          "bytes": 6132,
+          "sha256": "26475793b8c6e37a0e7236d7f5380869c05387dc19d6560cffa1763c00d8a02f"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+          "source_path": "android/app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+          "classification": "media/images",
+          "bytes": 7709,
+          "sha256": "e88f45bdab0863a9a42772fde2ba34d524a544d93f193802aa77844312c30bad"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+          "source_path": "android/app/src/main/res/mipmap-mdpi/ic_launcher.png",
+          "classification": "media/images",
+          "bytes": 3231,
+          "sha256": "e3950c799cf4a2566badc09bdbc2890eacda3b4eaf9acbc5414c753e270c07c9"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+          "source_path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_foreground.png",
+          "classification": "media/images",
+          "bytes": 3792,
+          "sha256": "ab3b936cf058860f13e805ccd037d055ef28c235e545a50fe42e21494d51d4d1"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+          "source_path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+          "classification": "media/images",
+          "bytes": 7192,
+          "sha256": "a9b2fdb2c674bc447d9da31edb982003c035ad35ae1efe93cb8b6cd1fb99587d"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+          "source_path": "android/app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+          "classification": "media/images",
+          "bytes": 4944,
+          "sha256": "9b45c1250fb36ee2d4413ffbfbfbda8400d5d8b1ebb9d7159942634fe0f8801b"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+          "source_path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_foreground.png",
+          "classification": "media/images",
+          "bytes": 8895,
+          "sha256": "ded4d951af040c189fbfbc04a49d1312c0b64aa6dd5bc6427e21b58030060637"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+          "source_path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+          "classification": "media/images",
+          "bytes": 11965,
+          "sha256": "96b9937ac83939f1fb25f6aca2a324f6fdbdedd24ec5bfe65007e58082199d4a"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+          "source_path": "android/app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+          "classification": "media/images",
+          "bytes": 11788,
+          "sha256": "c07b5df3cdb28394a76e718f1508e567cec6d0fb2446b70384a1e070aa6315f3"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+          "source_path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_foreground.png",
+          "classification": "media/images",
+          "bytes": 17617,
+          "sha256": "3c8ffb6048e062cdf06dd50697b0b7aa841ea8fff3a58942925444c67909660d"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+          "source_path": "android/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+          "classification": "media/images",
+          "bytes": 18617,
+          "sha256": "42f585c998cc2c68e68d56654a44b294109385159a6cc102e34ae24030ccfe40"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+          "source_path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+          "classification": "media/images",
+          "bytes": 16899,
+          "sha256": "927e8e390802a57193c61b499f406fd19d58a0ddfb3c072c81cfc72437a756ec"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+          "source_path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_foreground.png",
+          "classification": "media/images",
+          "bytes": 27456,
+          "sha256": "ad9e5637ab19b53ce5ac0e4622c6aadb13d09137497e8c8af53840811ed65391"
+        },
+        {
+          "path": "media/images/adi-gate-flame/android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+          "source_path": "android/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+          "classification": "media/images",
+          "bytes": 28737,
+          "sha256": "55dbe08cbfe5ee64fd820fedde7279e92c70c004db4a6f7b7cabb8857a1cfc41"
+        },
+        {
+          "path": "metadata/adi-gate-flame/metadata.json",
+          "source_path": "metadata.json",
+          "classification": "metadata",
+          "bytes": 315,
+          "sha256": "5e97b08d75047bfd141dd0e33d432e5e40da8e1c356f880647dbda858c3d4fb4"
+        }
+      ],
+      "deduplicated_files": 1,
+      "imported_bytes": 355669
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/vpn-server",
+      "owner": "AntwerpDesignsIonity",
+      "name": "vpn-server",
+      "slug": "adi-vpn-server",
+      "kind": "product",
+      "description": "Ionity VPN server: OpenVPN node bootstrap + Ionity API (Proton-compatible mini-API for the Ionity VPN Windows client)",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/vpn-server",
+      "default_branch": "master",
+      "license": null,
+      "pushed_at": "2026-08-14T01:43:00Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 0,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/Ionity-Mobile",
+      "owner": "AntwerpDesignsIonity",
+      "name": "Ionity-Mobile",
+      "slug": "adi-ionity-mobile",
+      "kind": "product",
+      "description": "application for Ionity into mobile that is Ionity (Pty) Ltd and Ionity Global (Pty) Ltd",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/Ionity-Mobile",
+      "default_branch": "Root-Main",
+      "license": "MIT",
+      "pushed_at": "2026-06-12T01:10:27Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 1,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/Ionity-CSI",
+      "owner": "AntwerpDesignsIonity",
+      "name": "Ionity-CSI",
+      "slug": "adi-ionity-csi",
+      "kind": "product",
+      "description": "CSI Metrix and relations to distance over wifi and tracking assistance for devices and Libraries custom by Ionity Global Johan Wilhelm van Antwerp",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/Ionity-CSI",
+      "default_branch": "Root-Main",
+      "license": "MIT",
+      "pushed_at": "2026-06-11T23:22:19Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 1,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/IonityFanController",
+      "owner": "AntwerpDesignsIonity",
+      "name": "IonityFanController",
+      "slug": "adi-ionityfancontroller",
+      "kind": "product",
+      "description": "",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/IonityFanController",
+      "default_branch": "main",
+      "license": null,
+      "pushed_at": "2026-03-11T00:09:17Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 0,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP",
+      "owner": "AntwerpDesignsIonity",
+      "name": "WIFI-DONGLE-IONITY-ESP",
+      "slug": "adi-wifi-dongle-ionity-esp",
+      "kind": "product",
+      "description": "WIFI DONGLE + EXSTRAS",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP",
+      "default_branch": "main",
+      "license": "MIT",
+      "pushed_at": "2026-03-14T19:36:30Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 1,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI",
+      "owner": "AntwerpDesignsIonity",
+      "name": "Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI",
+      "slug": "adi-offline-ai-mobile-antwerp-designs-ecosystems-ionity-aedi",
+      "kind": "product",
+      "description": "A collection of extension libraries for Jetpack Compose",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI",
+      "default_branch": "Antwerpdesigns-Seed-Root-Main",
+      "license": null,
+      "pushed_at": "2026-04-30T23:49:52Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 0,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-",
+      "owner": "AntwerpDesignsIonity",
+      "name": "CLI_Ai_ionity-Open-version-_2025-",
+      "slug": "adi-cli_ai_ionity-open-version-_2025-",
+      "kind": "product",
+      "description": "CLI general purpose USAGE ai.",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-",
+      "default_branch": "main",
+      "license": "NOASSERTION",
+      "pushed_at": "2025-12-21T00:24:08Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "licenses/adi-cli_ai_ionity-open-version-_2025-/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 56938,
+          "sha256": "5b518015fafc157e704a85889fd295bfdaea3032a905acf9ec1358fad55a1622"
+        },
+        {
+          "path": "media/images/adi-cli_ai_ionity-open-version-_2025-/Copilot_20250604_081612.png",
+          "source_path": "Copilot_20250604_081612.png",
+          "classification": "media/images",
+          "bytes": 2289561,
+          "sha256": "2cc92910d31416b5b606e71803ef1aa86410d6c3c2e5aa1ff6f36358fb780a19"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 2346499
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/cli_Ionity_Edited_ai",
+      "owner": "AntwerpDesignsIonity",
+      "name": "cli_Ionity_Edited_ai",
+      "slug": "adi-cli_ionity_edited_ai",
+      "kind": "product",
+      "description": "The AI agent script CLI for Programmable Prompt Engine.",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/cli_Ionity_Edited_ai",
+      "default_branch": "main",
+      "license": null,
+      "pushed_at": "2025-10-24T10:11:24Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "metadata/adi-cli_ionity_edited_ai/theme.json",
+          "source_path": "theme.json",
+          "classification": "metadata",
+          "bytes": 547,
+          "sha256": "41c5f14c6c9b84294c9ee4217f28820cc649f6927fff2c5fd6548b789e41f6d7"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 547
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode",
+      "owner": "AntwerpDesignsIonity",
+      "name": "SSH-Setup-Debian---Antwerp-Designs-_-Ezmode",
+      "slug": "adi-ssh-setup-debian---antwerp-designs-_-ezmode",
+      "kind": "product",
+      "description": "SSH Setup Debian - Antwerp Designs _ Ezmode -> Installer with assitance files, guides , info and steps for full system update, upgrade , ssh key placements, and securing. One stop Lifting shop!!  www.ionity.world",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode",
+      "default_branch": "Root-Main",
+      "license": "MIT",
+      "pushed_at": "2025-12-20T23:06:27Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/2662569d15e862c6baeceed25362698b.jpeg",
+          "source_path": "Files/2662569d15e862c6baeceed25362698b.jpeg",
+          "classification": "media/images",
+          "bytes": 15352,
+          "sha256": "1e41d82a2a625dab0456e74d0cab9d3942bf6154f59ce41e572d2605862c2caa"
+        },
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/036adbecdbb3ae405b34205083d6f17f.png",
+          "source_path": "Files/036adbecdbb3ae405b34205083d6f17f.png",
+          "classification": "media/images",
+          "bytes": 42153,
+          "sha256": "985c5f17b43abe3dc22f1f58892743a065aa14f6d0001cb4180e69081d9d4881"
+        },
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/5c9936f4f8edf4c2ea7402d85443cf97.png",
+          "source_path": "Files/5c9936f4f8edf4c2ea7402d85443cf97.png",
+          "classification": "media/images",
+          "bytes": 296382,
+          "sha256": "4c3af8e29ba1b3501536c1aac6c3eeffd552ae7ff71b4d43109f036262bd9923"
+        },
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/e2799a9cb0127c250e2a8b88548b6bc7.png",
+          "source_path": "Files/e2799a9cb0127c250e2a8b88548b6bc7.png",
+          "classification": "media/images",
+          "bytes": 40870,
+          "sha256": "234fe56673e7e4be11e81fc65780c48021407431fa4cff953c899bedcdaa84e4"
+        },
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/Antwerp Designs.jpeg",
+          "source_path": "Files/Antwerp Designs.jpeg",
+          "classification": "media/images",
+          "bytes": 43731,
+          "sha256": "7d83880034d154f8d38d4d678dc50af84d5a8555563d1ebd8518c5cd56724ada"
+        },
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/f37703a83de65ccdc41a4515d4abfa8b.png",
+          "source_path": "Files/f37703a83de65ccdc41a4515d4abfa8b.png",
+          "classification": "media/images",
+          "bytes": 25788,
+          "sha256": "88e20d438d86cb1043deb4a2fdf85fbdf558eb67e5771f902aef85130a8b03d0"
+        },
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/fc304061afde35afbf9ea99a315a961a.png",
+          "source_path": "Files/fc304061afde35afbf9ea99a315a961a.png",
+          "classification": "media/images",
+          "bytes": 135687,
+          "sha256": "3e94448d7987bed4dd0154c109db8cabcd9849364f366a106fea6481014179e6"
+        },
+        {
+          "path": "media/images/adi-ssh-setup-debian---antwerp-designs-_-ezmode/Files/fef1b0cfa75a58cf9ae30af5b99ceec1.jpeg",
+          "source_path": "Files/fef1b0cfa75a58cf9ae30af5b99ceec1.jpeg",
+          "classification": "media/images",
+          "bytes": 27226,
+          "sha256": "c2e7692ba821f53347064aaa1acfa64e1aa704a81717713e46ffa8c823dd0502"
+        },
+        {
+          "path": "licenses/adi-ssh-setup-debian---antwerp-designs-_-ezmode/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 1127,
+          "sha256": "41e1dc94cd91e5b05a54918679f4a32adc13ac83935f95870d8e40acc9d570a4"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 628316
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS",
+      "owner": "AntwerpDesignsIonity",
+      "name": "Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS",
+      "slug": "adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows",
+      "kind": "product",
+      "description": "Installer For Coding Needs Genral and Stack:Npm, powershell, Git-bash, Java, Rust, venv, python, html5, Javascript, html/css, SQL, php, typescript, bash/shell, C$, C++, Go (Golang), Kotlin, lua, flask, ruby, swift , assembly, firebase CLI, SDK Kits [GenAi, Firebase, Google Cloud, Android SDK], CSS, Scala, Object-C,matlab,perl,visual basic, Ada,Dart",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS",
+      "default_branch": "Root-Main",
+      "license": "NOASSERTION",
+      "pushed_at": "2025-12-26T22:41:21Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "licenses/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/LICENSE",
+          "source_path": "LICENSE",
+          "classification": "licenses",
+          "bytes": 1374,
+          "sha256": "ee541d589118cf17037a2eb873112b06673e03fc926c6d4e639761ead3b1d1a6"
+        },
+        {
+          "path": "media/vectors/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/assets/icons/android.svg",
+          "source_path": "assets/icons/android.svg",
+          "classification": "media/vectors",
+          "bytes": 735,
+          "sha256": "89595b443bbadffe9018f42d43bfae90570a4a78d99338a0a6a47d6084e2e349"
+        },
+        {
+          "path": "media/vectors/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/assets/icons/ionity-logo.svg",
+          "source_path": "assets/icons/ionity-logo.svg",
+          "classification": "media/vectors",
+          "bytes": 230,
+          "sha256": "835ca22ec437c14eb7bbd08ecaa16c7033d034e12dbb59209a39a65db056d8a9"
+        },
+        {
+          "path": "media/vectors/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/assets/icons/linux.svg",
+          "source_path": "assets/icons/linux.svg",
+          "classification": "media/vectors",
+          "bytes": 586,
+          "sha256": "e2ccfa5d8cb4190dddd83535573f1e37c95bb87f83071a5614a3b52761ab51e1"
+        },
+        {
+          "path": "media/vectors/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/assets/icons/ios.svg",
+          "source_path": "assets/icons/ios.svg",
+          "classification": "media/vectors",
+          "bytes": 317,
+          "sha256": "a73d05229925368ad550c70c018af6534faa8adc91b00d4f51031414212cebd9"
+        },
+        {
+          "path": "media/vectors/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/assets/icons/macos.svg",
+          "source_path": "assets/icons/macos.svg",
+          "classification": "media/vectors",
+          "bytes": 472,
+          "sha256": "cac93e3bde01fc0169c305f26b103a441f6a2834bc8a53cfdab433594f3ffdc7"
+        },
+        {
+          "path": "media/vectors/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/assets/icons/python.svg",
+          "source_path": "assets/icons/python.svg",
+          "classification": "media/vectors",
+          "bytes": 470,
+          "sha256": "5473eaaae6030c1f3467ae2bd2c799cae5b6964a6ac5a392463b82bd69356bb0"
+        },
+        {
+          "path": "media/vectors/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/assets/icons/windows.svg",
+          "source_path": "assets/icons/windows.svg",
+          "classification": "media/vectors",
+          "bytes": 206,
+          "sha256": "6b96c3a10983e8a6f7afc64ba9127f2ef2bd0f693df7c35677275ca2de4eded0"
+        }
+      ],
+      "deduplicated_files": 0,
+      "imported_bytes": 4390
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/LearningMaterialEngineering",
+      "owner": "AntwerpDesignsIonity",
+      "name": "LearningMaterialEngineering",
+      "slug": "adi-learningmaterialengineering",
+      "kind": "product",
+      "description": "Material basis and INPUTS for Engineering students, development for application learning not limited to cloud or device",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/LearningMaterialEngineering",
+      "default_branch": "main",
+      "license": null,
+      "pushed_at": "2026-02-10T13:43:26Z",
+      "topics": [],
+      "imported_files": [],
+      "deduplicated_files": 0,
+      "imported_bytes": 0
+    },
+    {
+      "full_name": "AntwerpDesignsIonity/AI-Product-Seller",
+      "owner": "AntwerpDesignsIonity",
+      "name": "AI-Product-Seller",
+      "slug": "adi-ai-product-seller",
+      "kind": "product",
+      "description": "",
+      "homepage": "",
+      "url": "https://github.com/AntwerpDesignsIonity/AI-Product-Seller",
+      "default_branch": "main",
+      "license": null,
+      "pushed_at": "2026-08-13T11:40:44Z",
+      "topics": [],
+      "imported_files": [
+        {
+          "path": "media/images/adi-ai-product-seller/backend/uploads/198ea0bf28134fadb48d637b4c70a627.webp",
+          "source_path": "backend/uploads/198ea0bf28134fadb48d637b4c70a627.webp",
+          "classification": "media/images",
+          "bytes": 29784,
+          "sha256": "1f84073183968a8b6b7425efade029548586b93c34547b897064d96fd8a18bdb"
+        },
+        {
+          "path": "media/images/adi-ai-product-seller/backend/uploads/9b7e10a462584838bf262da268963024.png",
+          "source_path": "backend/uploads/9b7e10a462584838bf262da268963024.png",
+          "classification": "media/images",
+          "bytes": 15830,
+          "sha256": "f0d3da036274ae47c956dc7de062dfd624b4a7b762a85fa8d9417329de58c72a"
+        },
+        {
+          "path": "media/images/adi-ai-product-seller/backend/uploads/banner_8204b274be504c11b33bdcf8eb8c284b.jpg",
+          "source_path": "backend/uploads/banner_8204b274be504c11b33bdcf8eb8c284b.jpg",
+          "classification": "media/images",
+          "bytes": 74571,
+          "sha256": "e72f6fa1471d06493a4dc03bb6f5ff4f06f115f4527178e791ce68fcdd31ce0c"
+        },
+        {
+          "path": "media/images/adi-ai-product-seller/backend/uploads/banner_c6658513957646bdad85e7f08df09318.jpg",
+          "source_path": "backend/uploads/banner_c6658513957646bdad85e7f08df09318.jpg",
+          "classification": "media/images",
+          "bytes": 38260,
+          "sha256": "38e03c4f5c7dfb63d9bcb0e1c8acfa0ffc1858ad4a0248a8d36ef9f152004dea"
+        },
+        {
+          "path": "media/images/adi-ai-product-seller/backend/uploads/banner_86032078abec4ffa996f21069375222f.jpg",
+          "source_path": "backend/uploads/banner_86032078abec4ffa996f21069375222f.jpg",
+          "classification": "media/images",
+          "bytes": 51520,
+          "sha256": "6249c8aa4bd703d31b9eb20559e21818f0560af373bd99abcf3061703dd6d9b6"
+        },
+        {
+          "path": "media/images/adi-ai-product-seller/backend/uploads/banner_dc55ad1f35f04c688f24be4ff932b553.jpg",
+          "source_path": "backend/uploads/banner_dc55ad1f35f04c688f24be4ff932b553.jpg",
+          "classification": "media/images",
+          "bytes": 29508,
+          "sha256": "fb84e4519dd9d6d341d719ffaa4cf5174385deda7fdd7986d0ce095f1388962c"
+        },
+        {
+          "path": "media/vectors/adi-ai-product-seller/frontend/public/favicon.svg",
+          "source_path": "frontend/public/favicon.svg",
+          "classification": "media/vectors",
+          "bytes": 207,
+          "sha256": "078ec127857936eb574610dedb8b489fdfe058c1c81c4c0b8fa1146a4cb3faa7"
+        },
+        {
+          "path": "media/images/adi-ai-product-seller/frontend/public/icon-192.png",
+          "source_path": "frontend/public/icon-192.png",
+          "classification": "media/images",
+          "bytes": 804,
+          "sha256": "f6618bba3d87e4c99c4a6d7d6755490a533a97cc27538a7462dfa393e816191a"
+        },
+        {
+          "path": "media/images/adi-ai-product-seller/frontend/public/icon-512.png",
+          "source_path": "frontend/public/icon-512.png",
+          "classification": "media/images",
+          "bytes": 2425,
+          "sha256": "62a93eef93b561706fd79343061023766f6aab18767fa0f12cc40b0606cfccd4"
+        },
+        {
+          "path": "metadata/adi-ai-product-seller/frontend/public/robots.txt",
+          "source_path": "frontend/public/robots.txt",
+          "classification": "metadata",
+          "bytes": 23,
+          "sha256": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95"
+        },
+        {
+          "path": "media/vectors/adi-ai-product-seller/frontend/src/assets/logo.svg",
+          "source_path": "frontend/src/assets/logo.svg",
+          "classification": "media/vectors",
+          "bytes": 329,
+          "sha256": "e587b68d7aaed0fab56244092b287db9327a7e3fe0b43c3dcc1f871754b4e909"
+        },
+        {
+          "path": "media/vectors/adi-ai-product-seller/frontend/src/assets/placeholder.svg",
+          "source_path": "frontend/src/assets/placeholder.svg",
+          "classification": "media/vectors",
+          "bytes": 529,
+          "sha256": "a88e7fec0c88b300144f1d1e0240803eaeed59cba1ff85e3206d4c5e5dfc4a2a"
+        }
+      ],
+      "deduplicated_files": 5,
+      "imported_bytes": 243790
     }
   ]
 }

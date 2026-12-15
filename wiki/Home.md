@@ -2,7 +2,7 @@
 
 > **Brand Disambiguation:** *Ionity* here refers exclusively to **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd** (https://www.ionity.today · https://www.ionity.co.za) in Centurion, Gauteng, South Africa. It is **not affiliated** with the European EV-charging company at `ionity.com`.
 
-Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — consolidating **5 921 indexed files (3.7 GB)** across **23 classified collections** and **35 public Ionity repositories** (1 481 exact duplicates automatically skipped via Git SHA & SHA-256).
+Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — consolidating **6 032 indexed files (3.7 GB)** across **23 classified collections** and **60 public Ionity repositories** (2 388 exact duplicates automatically skipped via Git SHA & SHA-256).
 
 ## Hub at a Glance
 
@@ -11,16 +11,16 @@ Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — c
 | **Hosted Interactive Directory (GitHub Pages)** | https://ionity-global-pty-ltd.github.io/ionity-assets/ |
 | **Indexable HTML Documentation** | https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html |
 | **GitHub Wiki** | https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki |
-| **Full JSON Catalog (`5 921` assets)** | https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json |
+| **Full JSON Catalog (`6 032` assets)** | https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json |
 | **35-Repo Ecosystem Provenance** | https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json |
 | **Digital Business Cards** | https://ionity-global-pty-ltd.github.io/ionity-assets/card/ |
 | **AI Discovery Guide (`llms.txt`)** | https://ionity-global-pty-ltd.github.io/ionity-assets/llms.txt |
 
 ## Wiki Guide Map
 
-- [[Repository-Ecosystem]] — All 35 public Ionity Global repositories audited & consolidated
+- [[Repository-Ecosystem]] — All 60 public Ionity Global repositories audited & consolidated
 - [[Asset-Catalog]] — Full 23-collection folder taxonomy, formats, URLs & `assets.json` schema
-- [[Brand-and-Licensing]] — Official brand colors, logo rules, Policy 986 AED & 46 consolidated licenses
+- [[Brand-and-Licensing]] — Official brand colors, logo rules, Policy 986 AED & 63 consolidated licenses
 - [[AI-and-Agent-Access]] — Programmatic APIs, `assets.json`, `ecosystem-registry.json` & `llms.txt`
 - [[IoT]] — Edge AI, AIoT, IO // WAY gateway & industrial IoT hardware stack
 - [[SEO-and-Indexing]] — Schema.org `@graph`, Open Graph, XML sitemap & Google brand authority

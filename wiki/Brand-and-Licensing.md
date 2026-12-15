@@ -21,7 +21,7 @@
 | Directory UI Code (`index.html`, `app.js`, `styles.css`, `scripts/`) | **MIT License** |
 | Stated Open Code & Brand Media | **Apache License 2.0** / **CC BY-NC-SA 4.0** where explicitly stated |
 
-## Consolidated Licenses Across All Public Repos (46 Unique Files)
+## Consolidated Licenses Across All Public Repos (63 Unique Files)
 
 Full deduplicated index: [`licenses/INDEX.md`](https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/licenses/INDEX.md) · [Browse interactively →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=licenses#catalog)
 

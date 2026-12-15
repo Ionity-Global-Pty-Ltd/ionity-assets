@@ -746,7 +746,7 @@ if (GH_WIKI_DIR && fs.existsSync(GH_WIKI_DIR)) {
   const sidebar = `### Ionity Global Assets Hub
 
 - [[Home]]
-- [[Repository-Ecosystem|Repository Ecosystem (35+ Repos)]]
+- [[Repository-Ecosystem|Repository Ecosystem (${ecosystem.public_repos_audited} Repos)]]
 - [[Asset-Catalog|Asset Catalog & Folders]]
 - [[Brand-and-Licensing|Brand & Policy 986 AED]]
 - [[AI-and-Agent-Access|AI & Agent Access]]

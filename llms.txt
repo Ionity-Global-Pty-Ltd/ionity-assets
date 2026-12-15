@@ -7,7 +7,8 @@
 - Hosted Asset Directory: https://ionity-global-pty-ltd.github.io/ionity-assets/
 - Full JSON Asset Catalog: https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json
 - JSON Schema (2020-12): https://ionity-global-pty-ltd.github.io/ionity-assets/assets.schema.json
-- Public Ecosystem Registry (35 repos): https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json
+- Public Ecosystem Registry (60 repos · 3 orgs): https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json
+- Organizations & Avatars Metadata: https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/organizations.json
 - Source Repository: https://github.com/Ionity-Global-Pty-Ltd/ionity-assets
 - GitHub Wiki: https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki
 - Indexable HTML Documentation: https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html
@@ -19,7 +20,7 @@
 
 - [Home](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html): overview, brand identity, navigation map, citation
 - [Asset Catalog](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.html): classified folder taxonomy, formats, URL patterns, `assets.json` contract
-- [Repository Ecosystem](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html): all 35+ public Ionity Global repositories, descriptions, licenses & deduplicated asset provenance
+- [Repository Ecosystem](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html): all 60 public Ionity Global & AEDI repositories across all 3 orgs, descriptions, licenses & deduplicated asset provenance
 - [Brand and Licensing](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html): colours, logo rules, Policy 986 AED, AED 900 / AED 990, Apache / MIT / CC sections & consolidated `licenses/` index
 - [AI and Agent Access](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/AI-and-Agent-Access.html): programmatic queries, `assets.json`, `ecosystem-registry.json`, curl/JS/Python recipes
 - [IoT Ecosystem](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/IoT.html): Ionity edge AI, AIoT, industrial IoT hardware & software stack

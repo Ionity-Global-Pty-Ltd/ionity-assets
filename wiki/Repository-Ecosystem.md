@@ -2,20 +2,43 @@
 
 Every **public** Ionity-owned repository across `Ionity-Global-Pty-Ltd` and `Ionity-Global` was audited via Git blob SHA and SHA-256 content hashing (strictly excluding private repos and third-party forks):
 
-- **Public repositories audited:** 35
-- **Unique non-duplicate files consolidated:** 560 (283.4 MB)
-- **Exact duplicates skipped:** 1 481
+- **Public repositories audited:** 60
+- **Unique non-duplicate files consolidated:** 666 (311.3 MB)
+- **Exact duplicates skipped:** 2 388
 - **Machine-readable manifest:** [`metadata/ecosystem-registry.json`](https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json)
 
 | Repository | Role | Unique Imported | Duplicates Skipped | Description |
 |---|---|---|---|---|
+| [Antwerp-Ecosystem-Designs-Ionity/ionity-assets](https://github.com/Antwerp-Ecosystem-Designs-Ionity/ionity-assets) | `asset-repo` | 0 (0 B) | 417 | general assets ionity (Pty) Ltd and Ionity Global (Pty) Ltd |
+| [AntwerpDesignsIonity/.ionity-assets](https://github.com/AntwerpDesignsIonity/.ionity-assets) | `asset-repo` | 8 (7 KB) | 52 | Assets public of ionity.today \| Ionity Global (Pty) Ltd and related |
+| [AntwerpDesignsIonity/ionity-assets1](https://github.com/AntwerpDesignsIonity/ionity-assets1) | `asset-repo` | 6 (227 KB) | 215 | Official Ionity Global digital asset directory with human and AI-readable catalogs |
 | [Ionity-Global/ionity-assets-ionity-global-ionity-today](https://github.com/Ionity-Global/ionity-assets-ionity-global-ionity-today) | `asset-repo` | 9 (402 KB) | 436 | Nobify — real-time human-presence detection (24GHz mmWave + WiFi CSI) on ESP32-S3. Node server, live dashboard, tray companion, OTA + browser flasher. By Ionity Global (Pty) Ltd. |
 | [Ionity-Global/ionity-assets-ionity-global-jwva](https://github.com/Ionity-Global/ionity-assets-ionity-global-jwva) | `asset-repo` | 6 (4.6 MB) | 178 | Ionity Assets \| Digital Assets ionity Global |
 | [Ionity-Global/ionity-Mario-windows](https://github.com/Ionity-Global/ionity-Mario-windows) | `asset-repo` | 14 (561 KB) | 71 | Super Mario system-sound theme for Windows/Linux/macOS/Android by Ionity - ionity.today |
+| [Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI](https://github.com/Antwerp-Ecosystem-Designs-Ionity/Meta-Data-AEDI) | `metadata-repo` | 0 (0 B) | 17 | AEDI - Meta-data + Ionity \| JWVA |
+| [AntwerpDesignsIonity/AEDI-METADATAEDITOR](https://github.com/AntwerpDesignsIonity/AEDI-METADATAEDITOR) | `metadata-repo` | 2 (7 KB) | 0 | MAD-Metadata-Antwerp-Designs Web Application  {Version 7(Starting)} |
+| [AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity](https://github.com/AntwerpDesignsIonity/AntwerpEcosystemsDesignsIonity) | `metadata-repo` | 1 (38 B) | 0 | AEDI |
+| [AntwerpDesignsIonity/Metadata](https://github.com/AntwerpDesignsIonity/Metadata) | `metadata-repo` | 18 (24.0 MB) | 54 | METADATA |
 | [Ionity-Global-Pty-Ltd/ionity-metadata](https://github.com/Ionity-Global-Pty-Ltd/ionity-metadata) | `metadata-repo` | 11 (38 KB) | 7 | Ionity Global (Pty) Ltd — AEDI brand metadata, manifests & webpage config. Mirrors Ionity-Global/Meta-Data-AEDI. Policy 986 AED. |
 | [Ionity-Global/Meta-Data-AEDI](https://github.com/Ionity-Global/Meta-Data-AEDI) | `metadata-repo` | 12 (29 KB) | 20 | AEDI - Meta-data + Ionity \| JWVA \| Ionity Global (Pty) Ltd |
 | [Ionity-Global-Pty-Ltd/.github](https://github.com/Ionity-Global-Pty-Ltd/.github) | `org-profile` | 1 (2 KB) | 0 | Ionity Global (Pty) Ltd — organization profile & community health files |
 | [Ionity-Global/.github](https://github.com/Ionity-Global/.github) | `org-profile` | 1 (2 KB) | 0 | Ionity Global — organization profile & community health files |
+| [AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs](https://github.com/AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs) | `policy-repo` | 4 (36 KB) | 0 | Policy 986 AEDi - Creative Commons 4.0 BY-NC-SA ON PERSONAL and NON profit and/or GAIN in anyway. Commercial and  gain and use must be obtained by Author: Johan Wilhelm van Antwerp , Born Rustenburg 1990. In writing PEN.  |
+| [Antwerp-Ecosystem-Designs-Ionity/-i3](https://github.com/Antwerp-Ecosystem-Designs-Ionity/-i3) | `product` | 1 (948 B) | 0 | Break the Cycle \| New AÏoT Browser for all. |
+| [AntwerpDesignsIonity/AI-Product-Seller](https://github.com/AntwerpDesignsIonity/AI-Product-Seller) | `product` | 12 (238 KB) | 5 | Ionity Global public repository |
+| [AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-](https://github.com/AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-) | `product` | 2 (2.2 MB) | 0 | CLI general purpose USAGE ai. |
+| [AntwerpDesignsIonity/cli_Ionity_Edited_ai](https://github.com/AntwerpDesignsIonity/cli_Ionity_Edited_ai) | `product` | 1 (547 B) | 0 | The AI agent script CLI for Programmable Prompt Engine. |
+| [AntwerpDesignsIonity/FANZi](https://github.com/AntwerpDesignsIonity/FANZi) | `product` | 0 (0 B) | 5 | Fan Control and Hardware Monitoring Program \| Cross Platform \| Windows, Linux , Mac, No Adds. Free \| Simple layout , Low System Usage |
+| [AntwerpDesignsIonity/Gate-Flame](https://github.com/AntwerpDesignsIonity/Gate-Flame) | `product` | 28 (347 KB) | 1 | Ionity Global public repository |
+| [AntwerpDesignsIonity/Ionity-CSI](https://github.com/AntwerpDesignsIonity/Ionity-CSI) | `product` | 0 (0 B) | 1 | CSI Metrix and relations to distance over wifi and tracking assistance for devices and Libraries custom by Ionity Global Johan Wilhelm van Antwerp |
+| [AntwerpDesignsIonity/Ionity-Mobile](https://github.com/AntwerpDesignsIonity/Ionity-Mobile) | `product` | 0 (0 B) | 1 | application for Ionity into mobile that is Ionity (Pty) Ltd and Ionity Global (Pty) Ltd |
+| [AntwerpDesignsIonity/IonityFanController](https://github.com/AntwerpDesignsIonity/IonityFanController) | `product` | 0 (0 B) | 0 | Ionity Global public repository |
+| [AntwerpDesignsIonity/LearningMaterialEngineering](https://github.com/AntwerpDesignsIonity/LearningMaterialEngineering) | `product` | 0 (0 B) | 0 | Material basis and INPUTS for Engineering students, development for application learning not limited to cloud or device |
+| [AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI](https://github.com/AntwerpDesignsIonity/Offline-Ai-Mobile-Antwerp-Designs-Ecosystems-Ionity-AEDI) | `product` | 0 (0 B) | 0 | A collection of extension libraries for Jetpack Compose |
+| [AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS](https://github.com/AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS) | `product` | 8 (4 KB) | 0 | Installer For Coding Needs Genral and Stack:Npm, powershell, Git-bash, Java, Rust, venv, python, html5, Javascript, html/css, SQL, php, typescript, bash/shell, C$, C++, Go (Golang), Kotlin, lua, flask, ruby, swift , assembly, firebase CLI, SDK Kits [GenAi, Firebase, Google Cloud, Android SDK], CSS, Scala, Object-C,matlab,perl,visual basic, Ada,Dart |
+| [AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode](https://github.com/AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode) | `product` | 9 (614 KB) | 0 | SSH Setup Debian - Antwerp Designs _ Ezmode -> Installer with assitance files, guides , info and steps for full system update, upgrade , ssh key placements, and securing. One stop Lifting shop!!  www.ionity.world |
+| [AntwerpDesignsIonity/vpn-server](https://github.com/AntwerpDesignsIonity/vpn-server) | `product` | 0 (0 B) | 0 | Ionity VPN server: OpenVPN node bootstrap + Ionity API (Proton-compatible mini-API for the Ionity VPN Windows client) |
+| [AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP](https://github.com/AntwerpDesignsIonity/WIFI-DONGLE-IONITY-ESP) | `product` | 0 (0 B) | 1 | WIFI DONGLE + EXSTRAS |
 | [Ionity-Global-Pty-Ltd/Book-of-Code](https://github.com/Ionity-Global-Pty-Ltd/Book-of-Code) | `product` | 4 (4 KB) | 1 | Ionity Global input and Index opensource code overall  |
 | [Ionity-Global-Pty-Ltd/cach-out-ionity-app](https://github.com/Ionity-Global-Pty-Ltd/cach-out-ionity-app) | `product` | 13 (616 KB) | 6 | CACH OUT Ionity App - privacy reset PWA for IONITY.co.za |
 | [Ionity-Global-Pty-Ltd/FANZi-by-Ionity](https://github.com/Ionity-Global-Pty-Ltd/FANZi-by-Ionity) | `product` | 42 (21.5 MB) | 2 | FANZi by Ionity (v4.8.0) — Official AI Thermal Intelligence, Smart Fan Curves, NetLimiter, RGB Studio, Power & Eco Suite for Windows. By Ionity Global (Pty) Ltd. #OFFICAL |
@@ -39,6 +62,8 @@ Every **public** Ionity-owned repository across `Ionity-Global-Pty-Ltd` and `Ion
 | [Ionity-Global/the-valley-releases](https://github.com/Ionity-Global/the-valley-releases) | `product` | 2 (203 KB) | 0 | The Valley (UE5 MMORPG by Ionity) - release channel: latest.json, patch manifests, auto-updater sources and release CI. Policy 986 AED. |
 | [Ionity-Global/WRC-Record-Combat-Ionity](https://github.com/Ionity-Global/WRC-Record-Combat-Ionity) | `product` | 13 (894 KB) | 1 | WRC - WoW Record Combat by Ionity: WoW addon + Python/FFmpeg recorder that auto-records PvP when the opposite faction appears. |
 | [Ionity-Global/ionity-css-and-theme](https://github.com/Ionity-Global/ionity-css-and-theme) | `theme-repo` | 4 (18 KB) | 2 | Ionity CSS design system & theme — design tokens, components, brand colours, web and app stylesheets. POL-986-AED · ionity.today |
+| [Antwerp-Ecosystem-Designs-Ionity/Hellion-site](https://github.com/Antwerp-Ecosystem-Designs-Ionity/Hellion-site) | `website` | 0 (0 B) | 0 | Hellion website |
+| [Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite](https://github.com/Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite) | `website` | 6 (258 KB) | 138 | Website Ionity \| Ionity (Pty) Ltd \| Johan Wilhelm van Antwerp |
 | [Ionity-Global-Pty-Ltd/ionity-co-za](https://github.com/Ionity-Global-Pty-Ltd/ionity-co-za) | `website` | 8 (223 KB) | 115 | Ionity Global (Pty) Ltd — ionity.co.za website. Mirrors Ionity-Global/ionity-web. Policy 986 AED. |
 | [Ionity-Global-Pty-Ltd/ionity-today](https://github.com/Ionity-Global-Pty-Ltd/ionity-today) | `website` | 18 (1.7 MB) | 28 | Ionity Global (Pty) Ltd — www.ionity.today official website, 2026 Q3+ remaster. Mirrors Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus. Policy 986 AED. |
 | [Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus](https://github.com/Ionity-Global/Ionity-offical-website-2026-remaster-Q3-plus) | `website` | 29 (6.9 MB) | 35 | Ionity Global official website — 2026 Q3+ remaster. Native-AI · AIoT · Cloud · Edge · Audit & Forensics. Immersive build with a live on-device Edge Micro-Audit. www.ionity.today |

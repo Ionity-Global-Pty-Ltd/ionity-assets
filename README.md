@@ -9,7 +9,7 @@ Web: https://www.ionity.today | Ref: https://www.ionity.co.za
 
 # Ionity Global (Pty) Ltd — Official Digital Asset, Metadata & License Hub
 
-Canonical public registry for **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI** — **5,900+ deduplicated, indexed assets** consolidated from **35+ public Ionity repositories**, organized cleanly per classification with a live searchable GitHub Pages directory, full GitHub Wiki, indexable HTML documentation, and machine-readable JSON catalogs. Governed by **Policy 986 AED**.
+Official public registry for **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AEDI** — **6,000+ deduplicated, indexed assets** consolidated from **60 public repositories across all 3 Ionity GitHub organizations & founder account** (`Ionity-Global-Pty-Ltd`, `Ionity-Global`, `Antwerp-Ecosystem-Designs-Ionity`, `AntwerpDesignsIonity`), organized cleanly per classification with a live searchable GitHub Pages directory, full GitHub Wiki, indexable HTML documentation, and machine-readable JSON catalogs. Governed by **Policy 986 AED**.
 
 ## Quick Navigation
 
@@ -26,7 +26,7 @@ Canonical public registry for **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd / AED
 
 ## Classified Folder Architecture
 
-Every file imported from across Ionity Global's public repositories (`Ionity-Global-Pty-Ltd/*` and `Ionity-Global/*`, including other asset & metadata repositories) was SHA-256 deduplicated (1,481 exact duplicates automatically skipped) and stored per classification:
+Every file imported across all 3 Ionity GitHub organizations and founder public repositories was SHA-256 deduplicated (2,388 exact duplicates automatically skipped) and stored per classification:
 
 | Classification Folder | Contents |
 |---|---|
@@ -55,7 +55,7 @@ Every file imported from across Ionity Global's public repositories (`Ionity-Glo
 |---|---|
 | [Home](wiki/Home.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html)) | Hub overview, brand identity, navigation map & citation |
 | [Asset Catalog](wiki/Asset-Catalog.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.html)) | Classification taxonomy, formats, URL contracts & `assets.json` schema |
-| [Repository Ecosystem](wiki/Repository-Ecosystem.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html)) | All 35 public Ionity Global repositories audited & linked |
+| [Repository Ecosystem](wiki/Repository-Ecosystem.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html)) | All 60 public Ionity Global & AEDI repositories across all 3 orgs audited & linked |
 | [Brand and Licensing](wiki/Brand-and-Licensing.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html)) | Brand colors, logo usage rules, Policy 986 AED, AED 900/990 & consolidated licenses |
 | [AI and Agent Access](wiki/AI-and-Agent-Access.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/AI-and-Agent-Access.html)) | Programmatic access via `assets.json`, `ecosystem-registry.json` & `llms.txt` |
 | [IoT Ecosystem](wiki/IoT.md) ([HTML](https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/IoT.html)) | Ionity Edge AI, AIoT, hardware & industrial IoT stack |

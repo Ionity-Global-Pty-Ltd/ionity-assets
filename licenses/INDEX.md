@@ -1,12 +1,29 @@
 # Ionity Global — Consolidated Licenses, Governance & Policy Index
 
-All unique, deduplicated licenses, EULAs, Policy 986 AED documents, security notices, and citation files consolidated from Ionity Global (Pty) Ltd & Ionity-Global public repositories. Exact duplicates (including CRLF/LF variants) are stored once at their canonical path.
+All unique, deduplicated licenses, Policy 986 AED documents, EULAs, security notices, and citation files consolidated across **all 3 Ionity GitHub organizations & founder public repositories** (`Ionity-Global-Pty-Ltd`, `Ionity-Global`, `Antwerp-Ecosystem-Designs-Ionity`, `AntwerpDesignsIonity`). Exact duplicates (including CRLF/LF variants) are stored once at their canonical path.
 
 - **Master Governance:** [Policy 986 AED](../wiki/Brand-and-Licensing.md) · [`License-Ionity Global.txt`](../License-Ionity%20Global.txt) · [`Lisence governing AEDI.txt`](../Lisence%20governing%20AEDI.txt) · [Root MIT `LICENSE`](../LICENSE)
-- **Unique Consolidated Files:** 45
+- **Unique Consolidated Files:** 62
 
 | Source Repository | License / Policy Document | Size |
 |---|---|---|
+| `Antwerp-Ecosystem-Designs-Ionity/-i3` | [`LICENSE`](../licenses/aedi--i3/LICENSE) | 0.9 KB |
+| `Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite` | [`license.html`](../licenses/aedi-ionity-offical-werbsite/license.html) | 93.8 KB |
+| `Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite` | [`privacy.html`](../licenses/aedi-ionity-offical-werbsite/privacy.html) | 38.9 KB |
+| `Antwerp-Ecosystem-Designs-Ionity/Ionity-offical-werbsite` | [`terms.html`](../licenses/aedi-ionity-offical-werbsite/terms.html) | 38.6 KB |
+| `AntwerpDesignsIonity/.ionity-assets` | [`LICENSE`](../licenses/adi-dot-ionity-assets/LICENSE) | 1.1 KB |
+| `AntwerpDesignsIonity/AEDI-METADATAEDITOR` | [`LICENSE`](../licenses/adi-aedi-metadataeditor/LICENSE) | 3.7 KB |
+| `AntwerpDesignsIonity/CLI_Ai_ionity-Open-version-_2025-` | [`LICENSE`](../licenses/adi-cli_ai_ionity-open-version-_2025-/LICENSE) | 55.6 KB |
+| `AntwerpDesignsIonity/Gate-Flame` | [`LICENSE`](../licenses/adi-gate-flame/LICENSE) | 2.1 KB |
+| `AntwerpDesignsIonity/Gate-Flame` | [`SECURITY.md`](../licenses/adi-gate-flame/SECURITY.md) | 4.7 KB |
+| `AntwerpDesignsIonity/Metadata` | [`assets/Images/License-Ionity Global.txt`](../licenses/adi-metadata/assets/Images/License-Ionity%20Global.txt) | 5.7 KB |
+| `AntwerpDesignsIonity/Metadata` | [`license.html`](../licenses/adi-metadata/license.html) | 13.9 KB |
+| `AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs` | [`index.html`](../licenses/adi-policy-986-aed---antwerp-designs/index.html) | 15.4 KB |
+| `AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs` | [`LICENSE`](../licenses/adi-policy-986-aed---antwerp-designs/LICENSE) | 11.1 KB |
+| `AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs` | [`META-DATA-Complete.md`](../licenses/adi-policy-986-aed---antwerp-designs/META-DATA-Complete.md) | 4.5 KB |
+| `AntwerpDesignsIonity/POLICY-986-AED---Antwerp-Designs` | [`README.md`](../licenses/adi-policy-986-aed---antwerp-designs/README.md) | 4.5 KB |
+| `AntwerpDesignsIonity/Software-Stack-2025-Coding-S-lang-Needed-for-General-Coders-WINDOWS` | [`LICENSE`](../licenses/adi-software-stack-2025-coding-s-lang-needed-for-general-coders-windows/LICENSE) | 1.3 KB |
+| `AntwerpDesignsIonity/SSH-Setup-Debian---Antwerp-Designs-_-Ezmode` | [`LICENSE`](../licenses/adi-ssh-setup-debian---antwerp-designs-_-ezmode/LICENSE) | 1.1 KB |
 | `Ionity-Global-Pty-Ltd/Book-of-Code` | [`LICENSE`](../licenses/book-of-code/LICENSE) | 1.1 KB |
 | `Ionity-Global-Pty-Ltd/FANZi-by-Ionity` | [`LICENSE`](../licenses/fanzi-by-ionity/LICENSE) | 1.1 KB |
 | `Ionity-Global-Pty-Ltd/FANZi-IO-nity` | [`SECURITY.md`](../licenses/fanzi-io-nity/SECURITY.md) | 0.7 KB |
