@@ -4,9 +4,9 @@
   "description": "Official public digital asset, metadata, license, and brand directory for Ionity Global (Pty) Ltd / AEDI.",
   "repository": "https://github.com/Ionity-Global-Pty-Ltd/ionity-assets",
   "homepage": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
-  "generated_at": "2026-12-15T16:24:10.558Z",
-  "asset_count": 6032,
-  "total_bytes": 3966155426,
+  "generated_at": "2026-12-20T00:25:33.576Z",
+  "asset_count": 6033,
+  "total_bytes": 3974550454,
   "counts": {
     "archive": 22,
     "audio": 29,
@@ -15,7 +15,7 @@
     "image": 4498,
     "metadata": 554,
     "other": 266,
-    "video": 222
+    "video": 223
   },
   "collections": {
     "derivatives": {
@@ -39,8 +39,8 @@
       "bytes": 203979033
     },
     "assets": {
-      "count": 197,
-      "bytes": 414991571
+      "count": 198,
+      "bytes": 423357766
     },
     "root": {
       "count": 113,
@@ -76,7 +76,7 @@
     },
     "wiki": {
       "count": 19,
-      "bytes": 173887
+      "bytes": 202720
     },
     "data": {
       "count": 18,
@@ -124,7 +124,7 @@
     "avif": 137,
     "ico": 79,
     "jpg": 70,
-    "mp4": 60,
+    "mp4": 61,
     "jpeg": 54,
     "html": 48,
     "json": 27,
@@ -857,6 +857,7 @@
     {"id":"assets-text-0f9618673fb644b9b2767ca592a39673","name":"0f9618673fb644b9b2767ca592a39673","path":"assets/text/0f9618673fb644b9b2767ca592a39673","collection":"assets","category":"other","format":"file","bytes":32,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/assets/text/0f9618673fb644b9b2767ca592a39673","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/assets/text/0f9618673fb644b9b2767ca592a39673","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/assets/text/0f9618673fb644b9b2767ca592a39673"},
     {"id":"assets-text-txt","name":"txt","path":"assets/text/txt","collection":"assets","category":"other","format":"file","bytes":0,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/assets/text/txt","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/assets/text/txt","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/assets/text/txt"},
     {"id":"assets-videos-clip-ecosystem-1-mp4","name":"Clip_Ecosystem_1.mp4","path":"assets/videos/Clip_Ecosystem_1.mp4","collection":"assets","category":"video","format":"mp4","bytes":2536400,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/assets/videos/Clip_Ecosystem_1.mp4","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/assets/videos/Clip_Ecosystem_1.mp4","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/assets/videos/Clip_Ecosystem_1.mp4"},
+    {"id":"assets-videos-ionity-global-ai-2027-onboarding-and-services-mp4","name":"Ionity_Global___Ai_2027+___Onboarding_and_Services.mp4","path":"assets/videos/Ionity_Global___Ai_2027+___Onboarding_and_Services.mp4","collection":"assets","category":"video","format":"mp4","bytes":8366195,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/assets/videos/Ionity_Global___Ai_2027%2B___Onboarding_and_Services.mp4","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/assets/videos/Ionity_Global___Ai_2027%2B___Onboarding_and_Services.mp4","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/assets/videos/Ionity_Global___Ai_2027%2B___Onboarding_and_Services.mp4"},
     {"id":"assets-videos-ionity-intro-implosion-nodes-networks-202605101118-mp4","name":"Ionity_intro_implosion_nodes_networks_202605101118.mp4","path":"assets/videos/Ionity_intro_implosion_nodes_networks_202605101118.mp4","collection":"assets","category":"video","format":"mp4","bytes":5928281,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/assets/videos/Ionity_intro_implosion_nodes_networks_202605101118.mp4","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/assets/videos/Ionity_intro_implosion_nodes_networks_202605101118.mp4","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/assets/videos/Ionity_intro_implosion_nodes_networks_202605101118.mp4"},
     {"id":"assets-videos-ionity-co-za-ionity-global-q3-2026-wifi-swireless-policy-986-aed-mp4","name":"ionity-co-za-ionity-global-q3-2026-wifi-swireless-policy-986-aed.mp4","path":"assets/videos/ionity-co-za-ionity-global-q3-2026-wifi-swireless-policy-986-aed.mp4","collection":"assets","category":"video","format":"mp4","bytes":94931917,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/assets/videos/ionity-co-za-ionity-global-q3-2026-wifi-swireless-policy-986-aed.mp4","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/assets/videos/ionity-co-za-ionity-global-q3-2026-wifi-swireless-policy-986-aed.mp4","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/assets/videos/ionity-co-za-ionity-global-q3-2026-wifi-swireless-policy-986-aed.mp4"},
     {"id":"banner-ionity-yt-png","name":"Banner_ionity_YT.png","path":"Banner_ionity_YT.png","collection":"root","category":"image","format":"png","bytes":627390,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/Banner_ionity_YT.png","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/Banner_ionity_YT.png","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/Banner_ionity_YT.png"},
@@ -6172,9 +6173,9 @@
     {"id":"uuid-ionity-global","name":"UUID-IONITY-GLOBAL","path":"UUID-IONITY-GLOBAL","collection":"root","category":"other","format":"file","bytes":37,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/UUID-IONITY-GLOBAL","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/UUID-IONITY-GLOBAL","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/UUID-IONITY-GLOBAL"},
     {"id":"wiki-ai-and-agent-access-html","name":"AI-and-Agent-Access.html","path":"wiki/AI-and-Agent-Access.html","collection":"wiki","category":"code","format":"html","bytes":9852,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/AI-and-Agent-Access.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/AI-and-Agent-Access.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/AI-and-Agent-Access.html"},
     {"id":"wiki-ai-and-agent-access-md","name":"AI-and-Agent-Access.md","path":"wiki/AI-and-Agent-Access.md","collection":"wiki","category":"document","format":"md","bytes":1264,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/AI-and-Agent-Access.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/AI-and-Agent-Access.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/AI-and-Agent-Access.md"},
-    {"id":"wiki-asset-catalog-html","name":"Asset-Catalog.html","path":"wiki/Asset-Catalog.html","collection":"wiki","category":"code","format":"html","bytes":20018,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Asset-Catalog.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Asset-Catalog.html"},
-    {"id":"wiki-asset-catalog-md","name":"Asset-Catalog.md","path":"wiki/Asset-Catalog.md","collection":"wiki","category":"document","format":"md","bytes":5947,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Asset-Catalog.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Asset-Catalog.md"},
-    {"id":"wiki-brand-and-licensing-html","name":"Brand-and-Licensing.html","path":"wiki/Brand-and-Licensing.html","collection":"wiki","category":"code","format":"html","bytes":35297,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Brand-and-Licensing.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Brand-and-Licensing.html"},
+    {"id":"wiki-asset-catalog-html","name":"Asset-Catalog.html","path":"wiki/Asset-Catalog.html","collection":"wiki","category":"code","format":"html","bytes":20020,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Asset-Catalog.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Asset-Catalog.html"},
+    {"id":"wiki-asset-catalog-md","name":"Asset-Catalog.md","path":"wiki/Asset-Catalog.md","collection":"wiki","category":"document","format":"md","bytes":5949,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Asset-Catalog.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Asset-Catalog.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Asset-Catalog.md"},
+    {"id":"wiki-brand-and-licensing-html","name":"Brand-and-Licensing.html","path":"wiki/Brand-and-Licensing.html","collection":"wiki","category":"code","format":"html","bytes":44656,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Brand-and-Licensing.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Brand-and-Licensing.html"},
     {"id":"wiki-brand-and-licensing-md","name":"Brand-and-Licensing.md","path":"wiki/Brand-and-Licensing.md","collection":"wiki","category":"document","format":"md","bytes":1809,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Brand-and-Licensing.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Brand-and-Licensing.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Brand-and-Licensing.md"},
     {"id":"wiki-home-html","name":"Home.html","path":"wiki/Home.html","collection":"wiki","category":"code","format":"html","bytes":11764,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Home.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Home.html"},
     {"id":"wiki-home-md","name":"Home.md","path":"wiki/Home.md","collection":"wiki","category":"document","format":"md","bytes":2714,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Home.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Home.md"},
@@ -6184,8 +6185,8 @@
     {"id":"wiki-official-links-html","name":"Official-Links.html","path":"wiki/Official-Links.html","collection":"wiki","category":"code","format":"html","bytes":11549,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Official-Links.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Official-Links.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Official-Links.html"},
     {"id":"wiki-official-links-md","name":"Official-Links.md","path":"wiki/Official-Links.md","collection":"wiki","category":"document","format":"md","bytes":1959,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Official-Links.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Official-Links.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Official-Links.md"},
     {"id":"wiki-readme-md","name":"README.md","path":"wiki/README.md","collection":"wiki","category":"document","format":"md","bytes":1283,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/README.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/README.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/README.md"},
-    {"id":"wiki-repository-ecosystem-html","name":"Repository-Ecosystem.html","path":"wiki/Repository-Ecosystem.html","collection":"wiki","category":"code","format":"html","bytes":28224,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Repository-Ecosystem.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Repository-Ecosystem.html"},
-    {"id":"wiki-repository-ecosystem-md","name":"Repository-Ecosystem.md","path":"wiki/Repository-Ecosystem.md","collection":"wiki","category":"document","format":"md","bytes":9947,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Repository-Ecosystem.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Repository-Ecosystem.md"},
+    {"id":"wiki-repository-ecosystem-html","name":"Repository-Ecosystem.html","path":"wiki/Repository-Ecosystem.html","collection":"wiki","category":"code","format":"html","bytes":41865,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Repository-Ecosystem.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Repository-Ecosystem.html"},
+    {"id":"wiki-repository-ecosystem-md","name":"Repository-Ecosystem.md","path":"wiki/Repository-Ecosystem.md","collection":"wiki","category":"document","format":"md","bytes":15776,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/Repository-Ecosystem.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Repository-Ecosystem.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/Repository-Ecosystem.md"},
     {"id":"wiki-seo-and-indexing-html","name":"SEO-and-Indexing.html","path":"wiki/SEO-and-Indexing.html","collection":"wiki","category":"code","format":"html","bytes":10763,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/SEO-and-Indexing.html","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/SEO-and-Indexing.html","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/SEO-and-Indexing.html"},
     {"id":"wiki-seo-and-indexing-md","name":"SEO-and-Indexing.md","path":"wiki/SEO-and-Indexing.md","collection":"wiki","category":"document","format":"md","bytes":1887,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/SEO-and-Indexing.md","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/SEO-and-Indexing.md","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/SEO-and-Indexing.md"},
     {"id":"wiki-wiki-css","name":"wiki.css","path":"wiki/wiki.css","collection":"wiki","category":"code","format":"css","bytes":8010,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/wiki/wiki.css","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/wiki.css","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/wiki/wiki.css"},

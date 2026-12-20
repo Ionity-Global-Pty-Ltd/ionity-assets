@@ -1,6 +1,6 @@
 # Asset Catalog & Classification Folder Map
 
-Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-Global-Pty-Ltd/ionity-assets) is classified and indexed in [`assets.json`](https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json) (**6 032 files · 3.7 GB**).
+Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-Global-Pty-Ltd/ionity-assets) is classified and indexed in [`assets.json`](https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json) (**6 033 files · 3.7 GB**).
 
 ## Classified Collections (23)
 
@@ -11,7 +11,7 @@ Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-
 | `ansi/` | 425 | 30.4 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=ansi#catalog) | ANSI & ASCII terminal art banners, logos & shell scripts. |
 | `media/images/` | 403 | 109.7 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fimages#catalog) | Non-duplicate PNG, JPG, WEBP & AVIF product logos, artwork, banners & screenshots across 35 public repos. |
 | `business-pack/` | 343 | 194.5 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=business-pack#catalog) | Curated 12-folder press & partner kit (logos, marks, favicons, social, team, portfolios, motion, brand system, terminal, vectors, modern formats). |
-| `assets/` | 197 | 395.8 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=assets#catalog) | Core web media, videos, audio clips & governance texts. |
+| `assets/` | 198 | 403.7 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=assets#catalog) | Core web media, videos, audio clips & governance texts. |
 | `/` | 113 | 478.6 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=root#catalog) | Top-level portfolios, software standards PDFs, animated cards, banners & icons. |
 | `brand/` | 105 | 150.9 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=brand#catalog) | Canonical Ionity Global & AEDI logos, marks, product marks, swatches, design tokens, music & brand clips. |
 | `metadata/` | 74 | 859 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=metadata#catalog) | Consolidated manifests, ionity-metadata, Meta-Data-AEDI, org profiles, SEO snippets & ecosystem-registry.json. |
@@ -20,7 +20,7 @@ Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-
 | `media/vectors/` | 44 | 12.9 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fvectors#catalog) | Non-duplicate SVG vector graphics, icons & diagrams across public Ionity repos. |
 | `card/` | 40 | 8.9 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=card#catalog) | Interactive digital business cards, QR codes, signatures & vCards for Johan, Ian, Dennis, Robin & William. |
 | `4k Walls/` | 29 | 386.0 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=4k%20Walls#catalog) | High-resolution 4K Ionity wallpapers & desktop backdrops. |
-| `wiki/` | 19 | 170 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=wiki#catalog) | Indexable HTML & Markdown documentation mirroring the GitHub Wiki. |
+| `wiki/` | 19 | 198 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=wiki#catalog) | Indexable HTML & Markdown documentation mirroring the GitHub Wiki. |
 | `data/` | 18 | 131 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=data#catalog) | Official link registries & mirror JSON catalog. |
 | `media/icons/` | 16 | 529 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Ficons#catalog) | Non-duplicate Windows .ico icons & web favicons across public Ionity apps. |
 | `media/documents/` | 12 | 17.2 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fdocuments#catalog) | Non-duplicate PDF & DOCX standards, guides & specifications. |

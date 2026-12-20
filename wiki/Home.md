@@ -2,7 +2,7 @@
 
 > **Brand Disambiguation:** *Ionity* here refers exclusively to **Ionity Global (Pty) Ltd / Ionity (Pty) Ltd** (https://www.ionity.today · https://www.ionity.co.za) in Centurion, Gauteng, South Africa. It is **not affiliated** with the European EV-charging company at `ionity.com`.
 
-Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — consolidating **6 032 indexed files (3.7 GB)** across **23 classified collections** and **60 public Ionity repositories** (2 388 exact duplicates automatically skipped via Git SHA & SHA-256).
+Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — consolidating **6 033 indexed files (3.7 GB)** across **23 classified collections** and **60 public Ionity repositories** (2 388 exact duplicates automatically skipped via Git SHA & SHA-256).
 
 ## Hub at a Glance
 
@@ -11,7 +11,7 @@ Welcome to the canonical public hub for **Ionity Global (Pty) Ltd / AEDI** — c
 | **Hosted Interactive Directory (GitHub Pages)** | https://ionity-global-pty-ltd.github.io/ionity-assets/ |
 | **Indexable HTML Documentation** | https://ionity-global-pty-ltd.github.io/ionity-assets/wiki/Home.html |
 | **GitHub Wiki** | https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/wiki |
-| **Full JSON Catalog (`6 032` assets)** | https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json |
+| **Full JSON Catalog (`6 033` assets)** | https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json |
 | **35-Repo Ecosystem Provenance** | https://ionity-global-pty-ltd.github.io/ionity-assets/metadata/ecosystem-registry.json |
 | **Digital Business Cards** | https://ionity-global-pty-ltd.github.io/ionity-assets/card/ |
 | **AI Discovery Guide (`llms.txt`)** | https://ionity-global-pty-ltd.github.io/ionity-assets/llms.txt |
