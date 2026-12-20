@@ -4,15 +4,15 @@
   "description": "Official public digital asset, metadata, license, and brand directory for Ionity Global (Pty) Ltd / AEDI.",
   "repository": "https://github.com/Ionity-Global-Pty-Ltd/ionity-assets",
   "homepage": "https://ionity-global-pty-ltd.github.io/ionity-assets/",
-  "generated_at": "2026-12-20T00:25:33.576Z",
-  "asset_count": 6033,
-  "total_bytes": 3974550454,
+  "generated_at": "2026-12-20T00:25:58.887Z",
+  "asset_count": 6037,
+  "total_bytes": 3976229040,
   "counts": {
     "archive": 22,
     "audio": 29,
     "code": 101,
     "document": 340,
-    "image": 4498,
+    "image": 4502,
     "metadata": 554,
     "other": 266,
     "video": 223
@@ -43,8 +43,8 @@
       "bytes": 423357766
     },
     "root": {
-      "count": 113,
-      "bytes": 501899279
+      "count": 117,
+      "bytes": 503577865
     },
     "brand": {
       "count": 105,
@@ -125,7 +125,7 @@
     "ico": 79,
     "jpg": 70,
     "mp4": 61,
-    "jpeg": 54,
+    "jpeg": 58,
     "html": 48,
     "json": 27,
     "wav": 23,
@@ -159,6 +159,7 @@
     "wastickers": 1
   },
   "assets": [
+    {"id":"ionity-global-sally-jpeg","name":"_ ionity global_Sally.jpeg","path":"_ ionity global_Sally.jpeg","collection":"root","category":"image","format":"jpeg","bytes":798681,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/_%20ionity%20global_Sally.jpeg","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/_%20ionity%20global_Sally.jpeg","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/_%20ionity%20global_Sally.jpeg"},
     {"id":"0f9618673fb644b9b2767ca592a39673","name":"0f9618673fb644b9b2767ca592a39673","path":"0f9618673fb644b9b2767ca592a39673","collection":"root","category":"other","format":"file","bytes":32,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/0f9618673fb644b9b2767ca592a39673","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/0f9618673fb644b9b2767ca592a39673","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/0f9618673fb644b9b2767ca592a39673"},
     {"id":"0f9618673fb644b9b2767ca592a39673-copy","name":"0f9618673fb644b9b2767ca592a39673 - Copy","path":"0f9618673fb644b9b2767ca592a39673 - Copy","collection":"root","category":"other","format":"file","bytes":32,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/0f9618673fb644b9b2767ca592a39673%20-%20Copy","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/0f9618673fb644b9b2767ca592a39673%20-%20Copy","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/0f9618673fb644b9b2767ca592a39673%20-%20Copy"},
     {"id":"12312312312-png","name":"12312312312.png","path":"12312312312.png","collection":"root","category":"image","format":"png","bytes":62020028,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/12312312312.png","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/12312312312.png","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/12312312312.png"},
@@ -6164,6 +6165,9 @@
     {"id":"robin-mary-du-toit-business-card-animated-gif","name":"Robin-Mary-du-Toit-Business-Card-ANIMATED.gif","path":"Robin-Mary-du-Toit-Business-Card-ANIMATED.gif","collection":"root","category":"image","format":"gif","bytes":2032057,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/Robin-Mary-du-Toit-Business-Card-ANIMATED.gif","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/Robin-Mary-du-Toit-Business-Card-ANIMATED.gif","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/Robin-Mary-du-Toit-Business-Card-ANIMATED.gif"},
     {"id":"robin-gif","name":"Robin.gif","path":"Robin.gif","collection":"root","category":"image","format":"gif","bytes":106283,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/Robin.gif","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/Robin.gif","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/Robin.gif"},
     {"id":"robin-png","name":"Robin.png","path":"Robin.png","collection":"root","category":"image","format":"png","bytes":726030,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/Robin.png","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/Robin.png","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/Robin.png"},
+    {"id":"sally-1-jpeg","name":"Sally (1).jpeg","path":"Sally (1).jpeg","collection":"root","category":"image","format":"jpeg","bytes":195201,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/Sally%20(1).jpeg","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/Sally%20(1).jpeg","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/Sally%20(1).jpeg"},
+    {"id":"sally-2-jpeg","name":"Sally (2).jpeg","path":"Sally (2).jpeg","collection":"root","category":"image","format":"jpeg","bytes":37665,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/Sally%20(2).jpeg","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/Sally%20(2).jpeg","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/Sally%20(2).jpeg"},
+    {"id":"sally-3-jpeg","name":"Sally (3).jpeg","path":"Sally (3).jpeg","collection":"root","category":"image","format":"jpeg","bytes":647039,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/Sally%20(3).jpeg","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/Sally%20(3).jpeg","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/Sally%20(3).jpeg"},
     {"id":"themes-ig-ionity-css-and-theme-brand-ionity-brand-colors-css","name":"ionity-brand-colors.css","path":"themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css","collection":"themes","category":"code","format":"css","bytes":2265,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/themes/ig-ionity-css-and-theme/brand/ionity-brand-colors.css"},
     {"id":"themes-ig-ionity-css-and-theme-theme-ionity-theme-css","name":"ionity-theme.css","path":"themes/ig-ionity-css-and-theme/theme/ionity-theme.css","collection":"themes","category":"code","format":"css","bytes":7249,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/themes/ig-ionity-css-and-theme/theme/ionity-theme.css","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/themes/ig-ionity-css-and-theme/theme/ionity-theme.css","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/themes/ig-ionity-css-and-theme/theme/ionity-theme.css"},
     {"id":"themes-ig-ionity-css-and-theme-theme-variables-css","name":"variables.css","path":"themes/ig-ionity-css-and-theme/theme/variables.css","collection":"themes","category":"code","format":"css","bytes":4857,"raw_url":"https://raw.githubusercontent.com/Ionity-Global-Pty-Ltd/ionity-assets/main/themes/ig-ionity-css-and-theme/theme/variables.css","pages_url":"https://ionity-global-pty-ltd.github.io/ionity-assets/themes/ig-ionity-css-and-theme/theme/variables.css","github_url":"https://github.com/Ionity-Global-Pty-Ltd/ionity-assets/blob/main/themes/ig-ionity-css-and-theme/theme/variables.css"},

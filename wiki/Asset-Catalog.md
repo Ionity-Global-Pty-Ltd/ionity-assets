@@ -1,6 +1,6 @@
 # Asset Catalog & Classification Folder Map
 
-Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-Global-Pty-Ltd/ionity-assets) is classified and indexed in [`assets.json`](https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json) (**6 033 files · 3.7 GB**).
+Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-Global-Pty-Ltd/ionity-assets) is classified and indexed in [`assets.json`](https://ionity-global-pty-ltd.github.io/ionity-assets/assets.json) (**6 037 files · 3.7 GB**).
 
 ## Classified Collections (23)
 
@@ -12,7 +12,7 @@ Every file in [`Ionity-Global-Pty-Ltd/ionity-assets`](https://github.com/Ionity-
 | `media/images/` | 403 | 109.7 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=media%2Fimages#catalog) | Non-duplicate PNG, JPG, WEBP & AVIF product logos, artwork, banners & screenshots across 35 public repos. |
 | `business-pack/` | 343 | 194.5 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=business-pack#catalog) | Curated 12-folder press & partner kit (logos, marks, favicons, social, team, portfolios, motion, brand system, terminal, vectors, modern formats). |
 | `assets/` | 198 | 403.7 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=assets#catalog) | Core web media, videos, audio clips & governance texts. |
-| `/` | 113 | 478.6 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=root#catalog) | Top-level portfolios, software standards PDFs, animated cards, banners & icons. |
+| `/` | 117 | 480.2 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=root#catalog) | Top-level portfolios, software standards PDFs, animated cards, banners & icons. |
 | `brand/` | 105 | 150.9 MB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=brand#catalog) | Canonical Ionity Global & AEDI logos, marks, product marks, swatches, design tokens, music & brand clips. |
 | `metadata/` | 74 | 859 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=metadata#catalog) | Consolidated manifests, ionity-metadata, Meta-Data-AEDI, org profiles, SEO snippets & ecosystem-registry.json. |
 | `licenses/` | 63 | 802 KB | [Filter →](https://ionity-global-pty-ltd.github.io/ionity-assets/?col=licenses#catalog) | Deduplicated licenses, Policy 986 AED, AED 900/990, EULAs, SECURITY.md, PRIVACY.md & CITATION.cff from all public repos. |
