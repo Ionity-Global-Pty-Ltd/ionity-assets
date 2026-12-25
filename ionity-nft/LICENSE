@@ -1,0 +1,36 @@
+IONITY NFT — nft.ionity.co.za
+Copyright (c) 2026 Johan Wilhelm van Antwerp // Antwerp Designs ~ Ionity Global (Pty) Ltd
+
+===============================================================================
+1. THIRD-PARTY OPEN-SOURCE NOTICES (MIT)
+===============================================================================
+The following third-party components are used under the MIT License. The MIT terms
+apply ONLY to these components:
+
+- OpenZeppelin Contracts v5.1.0 — MIT License
+  Copyright (c) OpenZeppelin
+  https://github.com/OpenZeppelin/openzeppelin-contracts/blob/v5.1.0/LICENSE
+  (IonityNFT.sol imports ERC721, ERC721URIStorage, Ownable, ReentrancyGuard,
+   IERC2981, IERC165)
+- Inter, Space Grotesk, JetBrains Mono — SIL Open Font License 1.1 (Google Fonts)
+
+===============================================================================
+2. IONITY GLOBAL EXPANSION & BRAND GOVERNANCE
+   LICENSE AED 900 · POLICY 986 AED v7.3.1 · RULES 991 · RTP-NFT (Pol986-NFT-2024)
+   ALL RIGHTS RESERVED
+===============================================================================
+All other software, source code, design system, brand assets (wordmarks, node marks,
+crests, the IONITY NFT emblem, icon pack), site content, API definitions and the
+Neumathway neuro-symbolic structures are licensed under License AED 900 and governed
+by Policy 986 AED v7.3.1. No copying, modification, redistribution, commercial
+exploitation, watermark/attribution stripping, or metadata removal in whole or in part
+is permitted without prior written consent from Ionity Global (Pty) Ltd.
+
+Attribution requirement: every token metadata record and derivative work must retain
+visible author credit to Johan Wilhelm van Antwerp / Antwerp Designs ~ Ionity Global
+(Pty) Ltd and reference License AED 900 · Policy 986 AED.
+
+Reg. 2026/276325/07 · Antwerp Designs Est. 2018 (2018/649581/07) · ORCID 0009-0005-7181-0347
+Terms & contact: https://www.ionity.co.za · ai@ionity.today · +27 646 999 877
+
+BUILDING TOMORROW, TODAY. PROUDLY SOUTH AFRICAN.
