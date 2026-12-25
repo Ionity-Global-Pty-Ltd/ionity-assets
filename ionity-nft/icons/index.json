@@ -1,0 +1,123 @@
+{
+  "name": "IONITY UI Icons",
+  "version": "1.0.0",
+  "owner": "Ionity Global (Pty) Ltd / Johan Wilhelm van Antwerp",
+  "license": "Policy 986 AED v7.3.1 · RNE-Pack · AEDI 900",
+  "grid": "24",
+  "stroke": 1.75,
+  "cap": "round",
+  "join": "round",
+  "count": 22,
+  "icons": [
+    {
+      "name": "mint",
+      "file": "mint.svg",
+      "sprite": "ionity-i-mint"
+    },
+    {
+      "name": "collection",
+      "file": "collection.svg",
+      "sprite": "ionity-i-collection"
+    },
+    {
+      "name": "brand",
+      "file": "brand.svg",
+      "sprite": "ionity-i-brand"
+    },
+    {
+      "name": "explorer",
+      "file": "explorer.svg",
+      "sprite": "ionity-i-explorer"
+    },
+    {
+      "name": "docs",
+      "file": "docs.svg",
+      "sprite": "ionity-i-docs"
+    },
+    {
+      "name": "wallet",
+      "file": "wallet.svg",
+      "sprite": "ionity-i-wallet"
+    },
+    {
+      "name": "globe",
+      "file": "globe.svg",
+      "sprite": "ionity-i-globe"
+    },
+    {
+      "name": "shield",
+      "file": "shield.svg",
+      "sprite": "ionity-i-shield"
+    },
+    {
+      "name": "key",
+      "file": "key.svg",
+      "sprite": "ionity-i-key"
+    },
+    {
+      "name": "search",
+      "file": "search.svg",
+      "sprite": "ionity-i-search"
+    },
+    {
+      "name": "refresh",
+      "file": "refresh.svg",
+      "sprite": "ionity-i-refresh"
+    },
+    {
+      "name": "plus",
+      "file": "plus.svg",
+      "sprite": "ionity-i-plus"
+    },
+    {
+      "name": "x",
+      "file": "x.svg",
+      "sprite": "ionity-i-x"
+    },
+    {
+      "name": "external",
+      "file": "external.svg",
+      "sprite": "ionity-i-external"
+    },
+    {
+      "name": "sun",
+      "file": "sun.svg",
+      "sprite": "ionity-i-sun"
+    },
+    {
+      "name": "moon",
+      "file": "moon.svg",
+      "sprite": "ionity-i-moon"
+    },
+    {
+      "name": "cpu",
+      "file": "cpu.svg",
+      "sprite": "ionity-i-cpu"
+    },
+    {
+      "name": "link",
+      "file": "link.svg",
+      "sprite": "ionity-i-link"
+    },
+    {
+      "name": "coins",
+      "file": "coins.svg",
+      "sprite": "ionity-i-coins"
+    },
+    {
+      "name": "tag",
+      "file": "tag.svg",
+      "sprite": "ionity-i-tag"
+    },
+    {
+      "name": "spark",
+      "file": "spark.svg",
+      "sprite": "ionity-i-spark"
+    },
+    {
+      "name": "send",
+      "file": "send.svg",
+      "sprite": "ionity-i-send"
+    }
+  ]
+}
