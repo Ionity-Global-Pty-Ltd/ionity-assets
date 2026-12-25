@@ -1,0 +1,31 @@
+{
+  "productUrl": "https://taxpilot.co.za",
+  "license": "Licence AED 900 | Policy 986 AED | All Rights Reserved - TM",
+  "updated": "2026-12-25",
+  "files": [
+    "doors/internal-bg.png",
+    "doors/internal-bg.webp",
+    "doors/internal-icon.png",
+    "doors/onboard-bg.png",
+    "doors/onboard-bg.webp",
+    "doors/onboard-icon.png",
+    "hub/books.png",
+    "hub/calcs.png",
+    "hub/comply.png",
+    "hub/law.png",
+    "hub/onboard.png",
+    "hub/tax.png",
+    "hub/tools.png",
+    "ionity/ionity-node-mark.svg",
+    "ionity/ionity-wordmark-dark.svg",
+    "ionity/ionity-wordmark-light.svg",
+    "taxpilot-badge.svg",
+    "taxpilot-logo-512.png",
+    "taxpilot-logo.svg",
+    "taxpilot-maskable.svg"
+  ],
+  "product": "TaxPilot with AEDi",
+  "count": 20,
+  "owner": "Ionity Global (Pty) Ltd",
+  "cdn": "https://assets.ionity.co.za/taxpilot/"
+}
