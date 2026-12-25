@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" fill="none" role="img" aria-label="IONITY NFT — Ethereum Mainnet Brand Asset Minting">
+  <title>IONITY NFT — Building Tomorrow, Today</title>
+  <defs>
+    <radialGradient id="bgA" cx="80%" cy="22%" r="60%">
+      <stop offset="0%" stop-color="#00D2FF" stop-opacity="0.28"/>
+      <stop offset="60%" stop-color="#0079E3" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#07080D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="bgB" cx="15%" cy="85%" r="55%">
+      <stop offset="0%" stop-color="#FF9500" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#07080D" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0079E3"/>
+      <stop offset="58%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#FF9500"/>
+    </linearGradient>
+    <radialGradient id="core" cx="42%" cy="38%" r="55%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="40%" stop-color="#00D2FF"/>
+      <stop offset="100%" stop-color="#0079E3"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#07080D"/>
+  <rect width="1200" height="630" fill="url(#bgA)"/>
+  <rect width="1200" height="630" fill="url(#bgB)"/>
+  <rect x="0" y="0" width="1200" height="5" fill="url(#accent)"/>
+  <!-- Subtle technical grid -->
+  <g stroke="#00A8FF" stroke-opacity="0.07" stroke-width="1">
+    <path d="M0 105H1200M0 210H1200M0 315H1200M0 420H1200M0 525H1200"/>
+    <path d="M150 0V630M300 0V630M450 0V630M600 0V630M750 0V630M900 0V630M1050 0V630"/>
+  </g>
+  <!-- Left brand & headline -->
+  <rect x="78" y="88" width="286" height="36" rx="18" fill="#00D2FF" fill-opacity="0.12" stroke="#00D2FF" stroke-opacity="0.4"/>
+  <circle cx="102" cy="106" r="5" fill="#2BE5A0"/>
+  <text x="118" y="111" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.6" fill="#00D2FF">NFT.IONITY.CO.ZA · CHAIN 1</text>
+  <text x="78" y="218" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="74" font-weight="700" fill="#EEF2FB">Own your brand</text>
+  <text x="78" y="302" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="74" font-weight="700" fill="url(#accent)">on Ethereum.</text>
+  <text x="78" y="366" font-family="Inter, system-ui, sans-serif" font-size="24" fill="#B9C6DF">ERC-721 brand assets minted directly to your wallet.</text>
+  <text x="78" y="402" font-family="Inter, system-ui, sans-serif" font-size="24" fill="#B9C6DF">Cloud infrastructure · RAG · MCP · AI-Native Engineering.</text>
+  <text x="78" y="542" font-family="JetBrains Mono, monospace" font-size="15" letter-spacing="2" fill="#8E9BB5">IONITY GLOBAL (PTY) LTD · BUILDING TOMORROW, TODAY · PROUDLY SOUTH AFRICAN</text>
+  <text x="78" y="572" font-family="JetBrains Mono, monospace" font-size="14" fill="#00D2FF">www.ionity.co.za · ai@ionity.today · +27 646 999 877</text>
+  <!-- Right orbital node -->
+  <g transform="translate(948 308)">
+    <circle r="175" stroke="#00D2FF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="8 8"/>
+    <circle r="132" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1.5"/>
+    <ellipse rx="146" ry="58" stroke="url(#accent)" stroke-width="6" transform="rotate(28)"/>
+    <ellipse rx="146" ry="58" stroke="url(#accent)" stroke-width="6" transform="rotate(-28)"/>
+    <circle cx="126" cy="68" r="12" fill="#00D2FF"/>
+    <circle cx="-126" cy="-68" r="11" fill="#0079E3"/>
+    <circle cx="126" cy="-68" r="11" fill="#FF9500"/>
+    <circle r="38" fill="url(#core)"/>
+  </g>
+</svg>
